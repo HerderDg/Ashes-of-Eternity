@@ -1,15 +1,15 @@
-stockholm = { topography = flatland vegetation = grasslands climate = continental religion = norse culture = gutnish raw_material = clay natural_harbor_suitability = 0.75}
-norrtalje = { topography = flatland vegetation = forest climate = continental religion = norse culture = gutnish raw_material = fish natural_harbor_suitability = 0.00}
+stockholm = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = swedish raw_material = clay natural_harbor_suitability = 0.75}
+norrtalje = { topography = flatland vegetation = forest climate = continental religion = wealdism culture = swedish raw_material = fish natural_harbor_suitability = 0.00}
 enkoping = { topography = flatland vegetation = grasslands climate = continental religion = norse culture = gutnish raw_material = millet}
 uppsala = { topography = flatland vegetation = farmland climate = continental religion = norse culture = gutnish raw_material = wheat}
-kastelholm = { topography = flatland vegetation = grasslands climate = continental religion = norse culture = gutnish raw_material = fish natural_harbor_suitability = 0.25}
-tierp = { topography = flatland vegetation = woods climate = continental religion = norse culture = gutnish raw_material = fish natural_harbor_suitability = 0.00}
+kastelholm = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = swedish raw_material = fish natural_harbor_suitability = 0.25}
+tierp = { topography = flatland vegetation = woods climate = continental religion = wealdism culture = swedish raw_material = fish natural_harbor_suitability = 0.00}
 heby = { topography = flatland vegetation = grasslands climate = continental religion = norse culture = gutnish raw_material = lumber}
-nykoping = { topography = flatland vegetation = grasslands climate = continental religion = norse culture = gutnish raw_material = fish natural_harbor_suitability = 0.25}
-kolmarden = { topography = flatland vegetation = forest climate = continental religion = norse culture = gutnish raw_material = marble natural_harbor_suitability = 0.00}
-strangnas = { topography = flatland vegetation = woods climate = continental religion = norse culture = gutnish raw_material = sand}
+nykoping = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = swedish raw_material = fish natural_harbor_suitability = 0.25}
+kolmarden = { topography = flatland vegetation = forest climate = continental religion = wealdism culture = swedish raw_material = marble natural_harbor_suitability = 0.00}
+strangnas = { topography = flatland vegetation = woods climate = continental religion = wealdism culture = swedish raw_material = sand}
 oppunda = { topography = wetlands vegetation = woods climate = continental religion = norse culture = gutnish raw_material = lumber}
-sodertalje = { topography = flatland vegetation = grasslands climate = continental religion = norse culture = gutnish raw_material = clay natural_harbor_suitability = 0.00}
+sodertalje = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = swedish raw_material = clay natural_harbor_suitability = 0.00}
 malaren = { topography = lakes climate = continental}
 hjalmaren_lake = { topography = lakes climate = continental}
 arboga = { topography = flatland vegetation = woods climate = continental religion = norse culture = gutnish raw_material = lumber}
@@ -23,44 +23,44 @@ orebro = { topography = flatland vegetation = woods climate = continental religi
 riseberga = { topography = flatland vegetation = forest climate = continental religion = norse culture = gutnish raw_material = lumber}
 goksholm = { topography = flatland vegetation = woods climate = continental religion = norse culture = gutnish raw_material = medicaments}
 varnum = { topography = flatland vegetation = forest climate = continental religion = norse culture = gutnish raw_material = lumber}
-tingvalla = { topography = flatland vegetation = forest climate = continental religion = norse culture = gutnish raw_material = wild_game}
-nas = { topography = flatland vegetation = forest climate = continental religion = norse culture = gutnish raw_material = fish}
-nordmark = { topography = plateau vegetation = forest climate = continental religion = norse culture = gutnish raw_material = beeswax}
-gillberg = { topography = wetlands vegetation = forest climate = continental religion = norse culture = gutnish raw_material = lumber}
-farnebo = { topography = flatland vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = lumber}
-fryksdal = { topography = wetlands vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = wild_game}
-josse = { topography = wetlands vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = lumber}
+tingvalla = { topography = flatland vegetation = forest climate = continental religion = megharic culture = sineigo_domain raw_material = wild_game}
+nas = { topography = flatland vegetation = forest climate = continental religion = megharic culture = sineigo_domain raw_material = fish}
+nordmark = { topography = plateau vegetation = forest climate = continental religion = norse culture = norwegian raw_material = beeswax}
+gillberg = { topography = wetlands vegetation = forest climate = continental religion = norse culture = norwegian raw_material = lumber}
+farnebo = { topography = flatland vegetation = forest climate = arctic religion = megharic culture = sineigo_domain raw_material = lumber}
+fryksdal = { topography = wetlands vegetation = forest climate = arctic religion = megharic culture = sineigo_domain raw_material = wild_game}
+josse = { topography = wetlands vegetation = forest climate = arctic religion = megharic culture = sineigo_domain raw_material = lumber}
 vanern = { topography = lakes climate = continental}
 avesta = { topography = flatland vegetation = woods climate = arctic religion = norse culture = gutnish raw_material = iron}
-falun = { modifier = falun_base topography = plateau vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = copper}
-leksand = { topography = plateau vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = lumber}
+falun = { modifier = falun_base topography = plateau vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = copper}
+leksand = { topography = plateau vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = lumber}
 grange = { topography = flatland vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = iron}
-malung = { topography = plateau vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = lumber}
-mora = { topography = hills vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = wild_game}
-idre = { topography = hills vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = lumber}
+malung = { topography = plateau vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = lumber}
+mora = { topography = hills vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = wild_game}
+idre = { topography = hills vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = lumber}
 hedemora = { topography = flatland vegetation = woods climate = arctic religion = norse culture = gutnish raw_material = horses}
-orsa = { topography = plateau vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = wild_game}
+orsa = { topography = plateau vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = wild_game}
 soderbarke = { topography = flatland vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = lumber}
-stora_tuna = { topography = plateau vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = lumber}
-floda = { topography = plateau vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = lumber}
+stora_tuna = { topography = plateau vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = lumber}
+floda = { topography = plateau vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = lumber}
 siljan = { topography = lakes climate = continental}
 gefle = { topography = flatland vegetation = woods climate = continental religion = norse culture = gutnish raw_material = fish natural_harbor_suitability = 0.00}
 hedesunda = { topography = flatland vegetation = forest climate = continental religion = norse culture = gutnish raw_material = beeswax}
-hamrange = { topography = flatland vegetation = woods climate = continental religion = norse culture = gutnish raw_material = fish natural_harbor_suitability = 0.00}
-ockelbo = { topography = flatland vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = lumber}
+hamrange = { topography = flatland vegetation = woods climate = continental religion = norse culture = norn_culture raw_material = fish natural_harbor_suitability = 0.00}
+ockelbo = { topography = flatland vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = lumber}
 linkoping = { topography = flatland vegetation = farmland climate = continental religion = norse culture = gutnish raw_material = millet}
 soderkoping = { topography = flatland vegetation = forest climate = continental religion = norse culture = gutnish raw_material = fish natural_harbor_suitability = 0.00}
 norrkoping = { topography = flatland vegetation = grasslands climate = continental religion = norse culture = gutnish raw_material = wool natural_harbor_suitability = 0.50}
 alvastra = { topography = flatland vegetation = farmland climate = continental religion = norse culture = gutnish raw_material = millet}
 vadstena = { topography = flatland vegetation = grasslands climate = continental religion = norse culture = gutnish raw_material = horses}
 vattern = { topography = lakes climate = continental}
-kalmar = { topography = flatland vegetation = woods climate = continental religion = norse culture = gutnish raw_material = stone natural_harbor_suitability = 0.25}
-tjust = { topography = flatland vegetation = woods climate = continental religion = norse culture = gutnish raw_material = fish natural_harbor_suitability = 0.00}
-sevede = { topography = flatland vegetation = woods climate = continental religion = norse culture = gutnish raw_material = lumber natural_harbor_suitability = 0.00}
-handbord = { topography = flatland vegetation = woods climate = continental religion = norse culture = gutnish raw_material = fish natural_harbor_suitability = 0.00}
+kalmar = { topography = flatland vegetation = woods climate = continental religion = wealdism culture = swedish raw_material = stone natural_harbor_suitability = 0.25}
+tjust = { topography = flatland vegetation = woods climate = continental religion = wealdism culture = swedish raw_material = fish natural_harbor_suitability = 0.00}
+sevede = { topography = flatland vegetation = woods climate = continental religion = wealdism culture = swedish raw_material = lumber natural_harbor_suitability = 0.00}
+handbord = { topography = flatland vegetation = woods climate = continental religion = wealdism culture = swedish raw_material = fish natural_harbor_suitability = 0.00}
 kinda = { topography = wetlands vegetation = forest climate = continental religion = norse culture = gutnish raw_material = lumber}
 jonkoping = { topography = flatland vegetation = grasslands climate = continental religion = norse culture = gutnish raw_material = livestock}
-oland = { topography = flatland vegetation = grasslands climate = continental religion = norse culture = gutnish raw_material = livestock natural_harbor_suitability = 0.00}
+oland = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = swedish raw_material = livestock natural_harbor_suitability = 0.00}
 skara = { topography = flatland vegetation = farmland climate = continental religion = norse culture = gutnish raw_material = wool}
 hjo = { topography = flatland vegetation = grasslands climate = continental religion = norse culture = gutnish raw_material = fiber_crops}
 tiveden = { topography = flatland vegetation = forest climate = continental religion = norse culture = gutnish raw_material = lumber}
@@ -73,21 +73,21 @@ allingsas = { topography = flatland vegetation = grasslands climate = continenta
 bogesund = { topography = flatland vegetation = woods climate = continental religion = norse culture = gutnish raw_material = livestock}
 lidkoping = { topography = flatland vegetation = grasslands climate = continental religion = norse culture = gutnish raw_material = clay}
 skene = { topography = flatland vegetation = woods climate = continental religion = norse culture = gutnish raw_material = millet}
-vaxjo = { topography = flatland vegetation = forest climate = continental religion = norse culture = gutnish raw_material = lumber}
+vaxjo = { topography = flatland vegetation = forest climate = continental religion = wealdism culture = icelandic raw_material = lumber}
 vallsjo = { topography = flatland vegetation = forest climate = continental religion = norse culture = gutnish raw_material = wild_game}
 vetlanda = { topography = flatland vegetation = forest climate = continental religion = norse culture = gutnish raw_material = beeswax}
-albo = { topography = flatland vegetation = forest climate = continental religion = norse culture = gutnish raw_material = wild_game}
-konga = { topography = flatland vegetation = forest climate = continental religion = norse culture = gutnish raw_material = lumber}
-uppvidinge = { topography = flatland vegetation = woods climate = continental religion = norse culture = gutnish raw_material = beeswax}
-ljungby = { topography = wetlands vegetation = forest climate = continental religion = norse culture = gutnish raw_material = lumber}
+albo = { topography = flatland vegetation = forest climate = continental religion = wealdism culture = icelandic raw_material = wild_game}
+konga = { topography = flatland vegetation = forest climate = continental religion = wealdism culture = icelandic raw_material = lumber}
+uppvidinge = { topography = flatland vegetation = woods climate = continental religion = wealdism culture = icelandic raw_material = beeswax}
+ljungby = { topography = wetlands vegetation = forest climate = continental religion = wealdism culture = icelandic raw_material = lumber}
 trollaborg = { topography = wetlands vegetation = forest climate = continental religion = norse culture = gutnish raw_material = fur}
 waestbo = { topography = wetlands vegetation = forest climate = continental religion = norse culture = gutnish raw_material = lumber}
-slite = { topography = flatland vegetation = grasslands climate = continental religion = norse culture = gutnish raw_material = fish natural_harbor_suitability = 0.20}
-visby = { topography = flatland vegetation = grasslands climate = continental religion = norse culture = gutnish raw_material = wool natural_harbor_suitability = 0.25}
-hoborg = { topography = flatland vegetation = grasslands climate = continental religion = norse culture = gutnish raw_material = wool natural_harbor_suitability = 0.00}
-dalaborg = { topography = flatland vegetation = woods climate = continental religion = norse culture = gutnish raw_material = livestock}
-amal = { topography = wetlands vegetation = forest climate = continental religion = norse culture = gutnish raw_material = wild_game}
-vedbo = { topography = wetlands vegetation = woods climate = continental religion = norse culture = gutnish raw_material = wild_game}
+slite = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = swedish raw_material = fish natural_harbor_suitability = 0.20}
+visby = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = swedish raw_material = wool natural_harbor_suitability = 0.25}
+hoborg = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = swedish raw_material = wool natural_harbor_suitability = 0.00}
+dalaborg = { topography = flatland vegetation = woods climate = continental religion = norse culture = norwegian raw_material = livestock}
+amal = { topography = wetlands vegetation = forest climate = continental religion = norse culture = norwegian raw_material = wild_game}
+vedbo = { topography = wetlands vegetation = woods climate = continental religion = norse culture = norwegian raw_material = wild_game}
 ribe = { topography = wetlands vegetation = grasslands climate = oceanic religion = wealdism culture = danish raw_material = fish natural_harbor_suitability = 0.00}
 haderslev = { topography = flatland vegetation = grasslands climate = oceanic religion = wealdism culture = danish raw_material = horses natural_harbor_suitability = 0.00}
 aabenraa = { topography = flatland vegetation = grasslands climate = oceanic religion = wealdism culture = danish raw_material = legumes natural_harbor_suitability = 0.00}
@@ -109,16 +109,16 @@ thisted = { topography = wetlands vegetation = grasslands climate = oceanic reli
 skagen = { topography = flatland vegetation = grasslands climate = oceanic religion = wealdism culture = danish raw_material = salt natural_harbor_suitability = 0.00}
 hjorring = { topography = wetlands vegetation = grasslands climate = oceanic religion = wealdism culture = danish raw_material = sand natural_harbor_suitability = 0.00}
 roskilde = { topography = flatland vegetation = farmland climate = continental religion = wealdism culture = danish raw_material = wheat natural_harbor_suitability = 0.50}
-ringsted = { topography = flatland vegetation = grasslands climate = oceanic religion = wealdism culture = danish raw_material = wheat natural_harbor_suitability = 0.00}
-kalundborg = { topography = wetlands vegetation = grasslands climate = oceanic religion = wealdism culture = danish raw_material = medicaments natural_harbor_suitability = 0.00}
-helsingor = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = danish raw_material = wheat natural_harbor_suitability = 0.25}
+ringsted = { topography = flatland vegetation = grasslands climate = oceanic religion = wealdism culture = icelandic raw_material = wheat natural_harbor_suitability = 0.00}
+kalundborg = { topography = wetlands vegetation = grasslands climate = oceanic religion = wealdism culture = icelandic raw_material = medicaments natural_harbor_suitability = 0.00}
+helsingor = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = icelandic raw_material = wheat natural_harbor_suitability = 0.25}
 hammershus = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = icelandic raw_material = fish natural_harbor_suitability = 0.00}
-kobenhavn = { topography = flatland vegetation = farmland climate = continental religion = wealdism culture = danish raw_material = wheat natural_harbor_suitability = 1.00}
-slagelse = { topography = wetlands vegetation = grasslands climate = oceanic religion = wealdism culture = danish raw_material = medicaments natural_harbor_suitability = 0.00}
-vordingborg = { topography = flatland vegetation = farmland climate = oceanic religion = wealdism culture = danish raw_material = wheat natural_harbor_suitability = 0.00}
+kobenhavn = { topography = flatland vegetation = farmland climate = continental religion = wealdism culture = icelandic raw_material = wheat natural_harbor_suitability = 1.00}
+slagelse = { topography = wetlands vegetation = grasslands climate = oceanic religion = wealdism culture = icelandic raw_material = medicaments natural_harbor_suitability = 0.00}
+vordingborg = { topography = flatland vegetation = farmland climate = oceanic religion = wealdism culture = icelandic raw_material = wheat natural_harbor_suitability = 0.00}
 odense = { topography = flatland vegetation = farmland climate = oceanic religion = wealdism culture = danish raw_material = wheat natural_harbor_suitability = 0.50}
-navskov = { topography = flatland vegetation = farmland climate = oceanic religion = wealdism culture = danish raw_material = legumes natural_harbor_suitability = 0.00}
-falster = { topography = flatland vegetation = grasslands climate = oceanic religion = wealdism culture = danish raw_material = fish natural_harbor_suitability = 0.00}
+navskov = { topography = flatland vegetation = farmland climate = oceanic religion = wealdism culture = icelandic raw_material = legumes natural_harbor_suitability = 0.00}
+falster = { topography = flatland vegetation = grasslands climate = oceanic religion = wealdism culture = icelandic raw_material = fish natural_harbor_suitability = 0.00}
 assens = { topography = flatland vegetation = grasslands climate = oceanic religion = wealdism culture = danish raw_material = wheat natural_harbor_suitability = 0.00}
 svendborg = { topography = flatland vegetation = grasslands climate = oceanic religion = wealdism culture = danish raw_material = wheat natural_harbor_suitability = 0.00}
 slesvig = { topography = flatland vegetation = woods climate = oceanic religion = spring_kin culture = holsatian raw_material = clay natural_harbor_suitability = 0.00}
@@ -126,101 +126,101 @@ flensburg = { topography = flatland vegetation = grasslands climate = oceanic re
 eckernforde = { topography = flatland vegetation = woods climate = oceanic religion = spring_kin culture = holsatian raw_material = lumber natural_harbor_suitability = 0.50}
 amrum_island_wasteland = { topography = wetlands vegetation = grasslands climate = oceanic}
 husum = { topography = wetlands vegetation = grasslands climate = oceanic religion = wotanism culture = frisian raw_material = millet natural_harbor_suitability = 0.00}
-helsingborg = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = danish raw_material = wheat natural_harbor_suitability = 0.25}
-lund = { topography = flatland vegetation = farmland climate = continental religion = wealdism culture = danish raw_material = wheat}
-malmo = { topography = flatland vegetation = farmland climate = continental religion = wealdism culture = danish raw_material = fish natural_harbor_suitability = 0.25}
-gladsax = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = danish raw_material = amber natural_harbor_suitability = 0.00}
-osby = { topography = flatland vegetation = forest climate = continental religion = wealdism culture = danish raw_material = clay}
-asbo = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = danish raw_material = horses natural_harbor_suitability = 0.00}
+helsingborg = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = icelandic raw_material = wheat natural_harbor_suitability = 0.25}
+lund = { topography = flatland vegetation = farmland climate = continental religion = wealdism culture = icelandic raw_material = wheat}
+malmo = { topography = flatland vegetation = farmland climate = continental religion = wealdism culture = icelandic raw_material = fish natural_harbor_suitability = 0.25}
+gladsax = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = icelandic raw_material = amber natural_harbor_suitability = 0.00}
+osby = { topography = flatland vegetation = forest climate = continental religion = wealdism culture = icelandic raw_material = clay}
+asbo = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = icelandic raw_material = horses natural_harbor_suitability = 0.00}
 varberg = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = danish raw_material = sand natural_harbor_suitability = 0.00}
 laholm = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = danish raw_material = fish natural_harbor_suitability = 0.00}
 halmstad = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = danish raw_material = wheat natural_harbor_suitability = 0.00}
 kungsbacka = { topography = flatland vegetation = woods climate = continental religion = wealdism culture = danish raw_material = fish natural_harbor_suitability = 0.00}
-ronneby = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = danish raw_material = wheat natural_harbor_suitability = 0.00}
-bregne = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = danish raw_material = livestock natural_harbor_suitability = 1.00}
-solvesborg = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = danish raw_material = wheat natural_harbor_suitability = 0.25}
-hudiksvall = { topography = flatland vegetation = woods climate = arctic religion = norse culture = gutnish raw_material = fish natural_harbor_suitability = 0.00}
-alfta = { topography = flatland vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = lumber}
-soderala = { topography = flatland vegetation = woods climate = arctic religion = norse culture = gutnish raw_material = wild_game natural_harbor_suitability = 0.00}
-hogdal = { topography = flatland vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = wild_game}
-havero = { topography = flatland vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = lumber}
-selanger = { topography = flatland vegetation = woods climate = arctic religion = norse culture = gutnish raw_material = medicaments natural_harbor_suitability = 0.00}
-harnosand = { topography = flatland vegetation = woods climate = arctic religion = norse culture = gutnish raw_material = fish natural_harbor_suitability = 0.00}
-solatunum = { topography = flatland vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = lumber}
-ramsele = { topography = wetlands vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = wild_game}
-sjalevad = { topography = flatland vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = lumber natural_harbor_suitability = 0.00}
-anundsjo = { topography = flatland vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = lumber}
-grundsunda = { topography = flatland vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = lumber natural_harbor_suitability = 0.00}
-umea = { topography = flatland vegetation = woods climate = arctic religion = norse culture = gutnish raw_material = wild_game natural_harbor_suitability = 0.25}
-vindeln = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game}
-skelleftea = { topography = flatland vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = lumber natural_harbor_suitability = 0.00}
-tornea = { topography = flatland vegetation = woods climate = arctic religion = muinaisusko culture = finnish raw_material = fish natural_harbor_suitability = 0.00}
-bygdea = { topography = flatland vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = fish natural_harbor_suitability = 0.00}
-pitea = { topography = flatland vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = lumber natural_harbor_suitability = 0.25}
-lulea = { topography = flatland vegetation = woods climate = arctic religion = norse culture = gutnish raw_material = lumber natural_harbor_suitability = 0.25}
-ranea = { topography = flatland vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = fish natural_harbor_suitability = 0.00}
-gratesk = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game}
-hienatiemi = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = lumber}
-branna = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game}
-byske = { topography = flatland vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = fish natural_harbor_suitability = 0.00}
-bodebyn = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = lumber}
-alvsby = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game}
-kiemi = { topography = flatland vegetation = woods climate = arctic religion = muinaisusko culture = finnish raw_material = lumber natural_harbor_suitability = 0.00}
-pajala = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game}
-kittila = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = fur}
-rovaniemi = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = wild_game}
-simo = { topography = flatland vegetation = woods climate = arctic religion = muinaisusko culture = finnish raw_material = fur natural_harbor_suitability = 0.00}
-uleaborg = { topography = flatland vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = lumber natural_harbor_suitability = 0.75}
+ronneby = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = icelandic raw_material = wheat natural_harbor_suitability = 0.00}
+bregne = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = swedish raw_material = livestock natural_harbor_suitability = 1.00}
+solvesborg = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = icelandic raw_material = wheat natural_harbor_suitability = 0.25}
+hudiksvall = { topography = flatland vegetation = woods climate = arctic religion = norse culture = norn_culture raw_material = fish natural_harbor_suitability = 0.00}
+alfta = { topography = flatland vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = lumber}
+soderala = { topography = flatland vegetation = woods climate = arctic religion = norse culture = norn_culture raw_material = wild_game natural_harbor_suitability = 0.00}
+hogdal = { topography = flatland vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = wild_game}
+havero = { topography = flatland vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = lumber}
+selanger = { topography = flatland vegetation = woods climate = arctic religion = norse culture = norn_culture raw_material = medicaments natural_harbor_suitability = 0.00}
+harnosand = { topography = flatland vegetation = woods climate = arctic religion = norse culture = norn_culture raw_material = fish natural_harbor_suitability = 0.00}
+solatunum = { topography = flatland vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = lumber}
+ramsele = { topography = wetlands vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = wild_game}
+sjalevad = { topography = flatland vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = lumber natural_harbor_suitability = 0.00}
+anundsjo = { topography = flatland vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = lumber}
+grundsunda = { topography = flatland vegetation = forest climate = arctic religion = sapmi_shamanism culture = kvens raw_material = lumber natural_harbor_suitability = 0.00}
+umea = { topography = flatland vegetation = woods climate = arctic religion = sapmi_shamanism culture = kvens raw_material = wild_game natural_harbor_suitability = 0.25}
+vindeln = { topography = flatland vegetation = forest climate = arctic religion = sapmi_shamanism culture = kvens raw_material = wild_game}
+skelleftea = { topography = flatland vegetation = forest climate = arctic religion = sapmi_shamanism culture = kvens raw_material = lumber natural_harbor_suitability = 0.00}
+tornea = { topography = flatland vegetation = woods climate = arctic religion = sapmi_shamanism culture = kvens raw_material = fish natural_harbor_suitability = 0.00}
+bygdea = { topography = flatland vegetation = forest climate = arctic religion = sapmi_shamanism culture = kvens raw_material = fish natural_harbor_suitability = 0.00}
+pitea = { topography = flatland vegetation = forest climate = arctic religion = sapmi_shamanism culture = kvens raw_material = lumber natural_harbor_suitability = 0.25}
+lulea = { topography = flatland vegetation = woods climate = arctic religion = sapmi_shamanism culture = kvens raw_material = lumber natural_harbor_suitability = 0.25}
+ranea = { topography = flatland vegetation = forest climate = arctic religion = sapmi_shamanism culture = kvens raw_material = fish natural_harbor_suitability = 0.00}
+gratesk = { topography = flatland vegetation = forest climate = arctic religion = sapmi_shamanism culture = kvens raw_material = wild_game}
+hienatiemi = { topography = wetlands vegetation = forest climate = arctic religion = sapmi_shamanism culture = kvens raw_material = lumber}
+branna = { topography = flatland vegetation = forest climate = arctic religion = sapmi_shamanism culture = kvens raw_material = wild_game}
+byske = { topography = flatland vegetation = forest climate = arctic religion = sapmi_shamanism culture = kvens raw_material = fish natural_harbor_suitability = 0.00}
+bodebyn = { topography = flatland vegetation = forest climate = arctic religion = sapmi_shamanism culture = kvens raw_material = lumber}
+alvsby = { topography = flatland vegetation = forest climate = arctic religion = sapmi_shamanism culture = kvens raw_material = wild_game}
+kiemi = { topography = flatland vegetation = woods climate = arctic religion = sapmi_shamanism culture = kvens raw_material = lumber natural_harbor_suitability = 0.00}
+pajala = { topography = wetlands vegetation = forest climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = wild_game}
+kittila = { topography = wetlands vegetation = forest climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = fur}
+rovaniemi = { topography = wetlands vegetation = forest climate = arctic religion = sapmi_shamanism culture = kvens raw_material = wild_game}
+simo = { topography = flatland vegetation = woods climate = arctic religion = sapmi_shamanism culture = kvens raw_material = fur natural_harbor_suitability = 0.00}
+uleaborg = { topography = flatland vegetation = forest climate = arctic religion = sapmi_shamanism culture = kvens raw_material = lumber natural_harbor_suitability = 0.75}
 brahestad = { topography = flatland vegetation = woods climate = arctic religion = norse culture = gutnish raw_material = fish natural_harbor_suitability = 0.00}
 utajarvi = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = lumber}
 siikalatva = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = fur}
 taivalkoski = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = wild_game}
-kuivaniemi = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = kvens raw_material = fish natural_harbor_suitability = 0.00}
+kuivaniemi = { topography = flatland vegetation = forest climate = arctic religion = sapmi_shamanism culture = kvens raw_material = fish natural_harbor_suitability = 0.00}
 ranua = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = lumber}
 pudasjarvi = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = fur}
 posio = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = fish}
-asele = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = lumber}
-lycksele = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = lumber}
-arvidsjaur = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = lumber}
-volgsjo = { topography = hills vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game}
-stensele = { topography = plateau vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = lumber}
-tarna = { topography = mountains vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = lumber}
-ortrask = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game}
-akkajaur = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = lumber}
-arjeplog = { topography = plateau vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game}
-silbojock = { topography = mountains vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = lumber}
-sorsele = { topography = plateau vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game}
+asele = { topography = wetlands vegetation = forest climate = arctic religion = sapmi_shamanism culture = kvens raw_material = lumber}
+lycksele = { topography = flatland vegetation = forest climate = arctic religion = sapmi_shamanism culture = kvens raw_material = lumber}
+arvidsjaur = { topography = flatland vegetation = forest climate = arctic religion = sapmi_shamanism culture = kvens raw_material = lumber}
+volgsjo = { topography = hills vegetation = forest climate = arctic religion = norse culture = northern_ogres raw_material = wild_game}
+stensele = { topography = plateau vegetation = forest climate = arctic religion = norse culture = northern_ogres raw_material = lumber}
+tarna = { topography = mountains vegetation = forest climate = arctic religion = norse culture = northern_ogres raw_material = lumber}
+ortrask = { topography = flatland vegetation = forest climate = arctic religion = sapmi_shamanism culture = kvens raw_material = wild_game}
+akkajaur = { topography = flatland vegetation = forest climate = arctic religion = sapmi_shamanism culture = kvens raw_material = lumber}
+arjeplog = { topography = plateau vegetation = forest climate = arctic religion = norse culture = northern_ogres raw_material = wild_game}
+silbojock = { topography = mountains vegetation = forest climate = arctic religion = norse culture = northern_ogres raw_material = lumber}
+sorsele = { topography = plateau vegetation = forest climate = arctic religion = norse culture = northern_ogres raw_material = wild_game}
 storavan = { topography = lakes climate = arctic}
 uddjaur = { topography = lakes climate = arctic}
-socksjock = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = lumber}
-jokkmokk = { topography = plateau vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = lumber}
-kvikkjock = { topography = mountains vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = fur}
-porjus = { topography = plateau vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game}
-gellivaara = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = lumber}
-sarek = { topography = mountains vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = stone}
-nikkaluokta = { topography = hills vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = fur}
-kasivarren = { topography = plateau vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = stone}
+socksjock = { topography = flatland vegetation = forest climate = arctic religion = sapmi_shamanism culture = kvens raw_material = lumber}
+jokkmokk = { topography = plateau vegetation = forest climate = arctic religion = norse culture = northern_ogres raw_material = lumber}
+kvikkjock = { topography = mountains vegetation = forest climate = arctic religion = norse culture = northern_ogres raw_material = fur}
+porjus = { topography = plateau vegetation = forest climate = arctic religion = norse culture = northern_ogres raw_material = wild_game}
+gellivaara = { topography = flatland vegetation = forest climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = lumber}
+sarek = { topography = mountains vegetation = sparse climate = arctic religion = norse culture = northern_ogres raw_material = stone}
+nikkaluokta = { topography = hills vegetation = forest climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = fur}
+kasivarren = { topography = plateau vegetation = sparse climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = stone}
 torne_trask = { topography = lakes climate = arctic}
 vastenjaure = { topography = lakes climate = arctic}
 akkajaure = { topography = lakes climate = arctic}
-abisko = { topography = mountains vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = stone}
-raunala = { topography = plateau vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = fur}
-mourionska = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = lumber}
-enontakis = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = lumber}
-nunnanen = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = lumber}
-korpilombo = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = lumber}
-juckasjarvi = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = iron}
+abisko = { topography = mountains vegetation = sparse climate = arctic religion = megharic culture = sineigo_domain raw_material = stone}
+raunala = { topography = plateau vegetation = sparse climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = fur}
+mourionska = { topography = wetlands vegetation = forest climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = lumber}
+enontakis = { topography = wetlands vegetation = forest climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = lumber}
+nunnanen = { topography = wetlands vegetation = forest climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = lumber}
+korpilombo = { topography = flatland vegetation = forest climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = lumber}
+juckasjarvi = { topography = flatland vegetation = forest climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = iron}
 salla = { topography = hills vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = fur}
 kemijarvi = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = wild_game}
 korvala = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = medicaments}
 oulujarvi = { topography = lakes climate = arctic}
 yli_kitka = { topography = lakes climate = arctic}
 muojarvi = { topography = lakes climate = arctic}
-enare = { topography = hills vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = fur}
-sodankyla = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game}
-savukoski = { topography = hills vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = fur}
-ivalo = { topography = hills vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = fish}
-utsjoki = { topography = hills vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game}
+enare = { topography = hills vegetation = sparse climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = fur}
+sodankyla = { topography = wetlands vegetation = forest climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = wild_game}
+savukoski = { topography = hills vegetation = forest climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = fur}
+ivalo = { topography = hills vegetation = sparse climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = fish}
+utsjoki = { topography = hills vegetation = sparse climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = wild_game}
 enare_trask = { topography = lakes climate = arctic}
 north_skanderna = { topography = hills_wasteland vegetation = sparse climate = arctic}
 lapland_taiga1 = { topography = wetlands vegetation = forest climate = arctic}
@@ -230,37 +230,37 @@ sotkamo = { topography = wetlands vegetation = forest climate = arctic religion 
 kuhmo = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = karelian raw_material = lumber}
 suomussalmi = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = fur}
 kuusamo = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = lumber}
-korsholm = { topography = flatland vegetation = woods climate = arctic religion = norse culture = gutnish raw_material = fish natural_harbor_suitability = 0.00}
-koppo = { topography = flatland vegetation = woods climate = arctic religion = norse culture = gutnish raw_material = lumber natural_harbor_suitability = 0.00}
+korsholm = { topography = flatland vegetation = woods climate = arctic religion = muinaisusko culture = finnish raw_material = fish natural_harbor_suitability = 0.00}
+koppo = { topography = flatland vegetation = woods climate = arctic religion = muinaisusko culture = finnish raw_material = lumber natural_harbor_suitability = 0.00}
 pedersore = { topography = flatland vegetation = woods climate = arctic religion = norse culture = gutnish raw_material = fish natural_harbor_suitability = 0.00}
-storkyro = { topography = wetlands vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = wild_game}
+storkyro = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = wild_game}
 karleby = { topography = flatland vegetation = woods climate = arctic religion = norse culture = gutnish raw_material = lumber natural_harbor_suitability = 0.00}
-kaustby = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = wild_game}
-lappo = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = fur}
-vora = { topography = flatland vegetation = woods climate = arctic religion = norse culture = gutnish raw_material = livestock natural_harbor_suitability = 0.00}
-abo = { topography = flatland vegetation = woods climate = continental religion = norse culture = gutnish raw_material = wheat natural_harbor_suitability = 0.50}
-nystad = { topography = flatland vegetation = forest climate = continental religion = norse culture = gutnish raw_material = fish natural_harbor_suitability = 0.00}
+kaustby = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = tavastian raw_material = wild_game}
+lappo = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = tavastian raw_material = fur}
+vora = { topography = flatland vegetation = woods climate = arctic religion = muinaisusko culture = finnish raw_material = livestock natural_harbor_suitability = 0.00}
+abo = { topography = flatland vegetation = woods climate = continental religion = muinaisusko culture = finnish raw_material = wheat natural_harbor_suitability = 0.50}
+nystad = { topography = flatland vegetation = forest climate = continental religion = muinaisusko culture = finnish raw_material = fish natural_harbor_suitability = 0.00}
 poytis = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = wild_game}
-sauvo = { topography = flatland vegetation = forest climate = continental religion = norse culture = gutnish raw_material = millet natural_harbor_suitability = 0.00}
-helsinge = { topography = flatland vegetation = woods climate = continental religion = norse culture = gutnish raw_material = livestock natural_harbor_suitability = 0.75}
-ekenas = { topography = flatland vegetation = forest climate = continental religion = norse culture = gutnish raw_material = fish natural_harbor_suitability = 0.00}
-sjundea = { topography = flatland vegetation = forest climate = continental religion = norse culture = gutnish raw_material = lumber natural_harbor_suitability = 0.00}
+sauvo = { topography = flatland vegetation = forest climate = continental religion = muinaisusko culture = finnish raw_material = millet natural_harbor_suitability = 0.00}
+helsinge = { topography = flatland vegetation = woods climate = continental religion = muinaisusko culture = finnish raw_material = livestock natural_harbor_suitability = 0.75}
+ekenas = { topography = flatland vegetation = forest climate = continental religion = muinaisusko culture = finnish raw_material = fish natural_harbor_suitability = 0.00}
+sjundea = { topography = flatland vegetation = forest climate = continental religion = muinaisusko culture = finnish raw_material = lumber natural_harbor_suitability = 0.00}
 porvoo = { topography = flatland vegetation = woods climate = continental religion = muinaisusko culture = finnish raw_material = millet natural_harbor_suitability = 0.00}
-liljendal = { topography = flatland vegetation = woods climate = arctic religion = muinaisusko culture = tavastian raw_material = lumber}
+liljendal = { topography = flatland vegetation = woods climate = arctic religion = muinaisusko culture = finnish raw_material = lumber}
 ikalis = { topography = wetlands vegetation = forest climate = arctic religion = norse culture = gutnish raw_material = lumber}
-raumo = { topography = flatland vegetation = woods climate = continental religion = norse culture = gutnish raw_material = horses natural_harbor_suitability = 0.00}
-bjorneborg = { topography = flatland vegetation = woods climate = arctic religion = norse culture = gutnish raw_material = livestock natural_harbor_suitability = 0.00}
+raumo = { topography = flatland vegetation = woods climate = continental religion = muinaisusko culture = finnish raw_material = horses natural_harbor_suitability = 0.00}
+bjorneborg = { topography = flatland vegetation = woods climate = arctic religion = muinaisusko culture = finnish raw_material = livestock natural_harbor_suitability = 0.00}
 hvittis = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = lumber}
-sastmola = { topography = wetlands vegetation = woods climate = arctic religion = norse culture = gutnish raw_material = fish natural_harbor_suitability = 0.00}
-birkala = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = wild_game}
+sastmola = { topography = wetlands vegetation = woods climate = arctic religion = muinaisusko culture = finnish raw_material = fish natural_harbor_suitability = 0.00}
+birkala = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = tavastian raw_material = wild_game}
 sastamala = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = millet}
-orivesi = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = lumber}
+orivesi = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = tavastian raw_material = lumber}
 nasisalki = { topography = lakes climate = arctic}
 hollola = { topography = wetlands vegetation = woods climate = arctic religion = muinaisusko culture = tavastian raw_material = fish}
-lohja = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = tavastian raw_material = fur}
+lohja = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = fur}
 tavastehus = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = tavastian raw_material = millet}
-janakkala = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = tavastian raw_material = medicaments}
-forssa = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = tavastian raw_material = fish}
+janakkala = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = medicaments}
+forssa = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = fish}
 itis = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = tavastian raw_material = livestock}
 jyvaskyla = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = tavastian raw_material = fur}
 jamsa = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = tavastian raw_material = lumber}
@@ -286,10 +286,10 @@ puula = { topography = lakes climate = arctic}
 kyyvesi = { topography = lakes climate = arctic}
 kymi_fi = { topography = flatland vegetation = woods climate = continental religion = muinaisusko culture = finnish raw_material = horses natural_harbor_suitability = 0.00}
 vyborg = { topography = flatland vegetation = woods climate = continental religion = muinaisusko culture = karelian raw_material = livestock natural_harbor_suitability = 0.75}
-villmanstrand = { topography = wetlands vegetation = woods climate = arctic religion = muinaisusko culture = finnish raw_material = fish}
+villmanstrand = { topography = wetlands vegetation = woods climate = arctic religion = muinaisusko culture = karelian raw_material = fish}
 veckelax = { topography = flatland vegetation = woods climate = continental religion = muinaisusko culture = finnish raw_material = millet natural_harbor_suitability = 0.00}
 elimaki = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = finnish raw_material = wild_game}
-vederlax = { topography = flatland vegetation = woods climate = continental religion = muinaisusko culture = finnish raw_material = stone natural_harbor_suitability = 0.00}
+vederlax = { topography = flatland vegetation = woods climate = continental religion = muinaisusko culture = karelian raw_material = stone natural_harbor_suitability = 0.00}
 valkeasaari = { topography = flatland vegetation = woods climate = continental religion = votian_religion culture = ingrian raw_material = wild_game natural_harbor_suitability = 0.00}
 kyyrola = { topography = flatland vegetation = woods climate = arctic religion = votian_religion culture = ingrian raw_material = horses}
 beryozovskoye = { topography = flatland vegetation = woods climate = continental religion = votian_religion culture = ingrian raw_material = fish natural_harbor_suitability = 0.00}
@@ -300,11 +300,11 @@ puruvesi = { topography = lakes climate = arctic}
 saima = { topography = lakes climate = arctic}
 konghalla = { topography = flatland vegetation = grasslands climate = continental religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.75}
 uddevalla = { topography = flatland vegetation = grasslands climate = continental religion = norse culture = norwegian raw_material = sand natural_harbor_suitability = 0.00}
-stromstad = { topography = flatland vegetation = forest climate = continental religion = norse culture = norwegian raw_material = stone natural_harbor_suitability = 0.00}
+stromstad = { topography = flatland vegetation = forest climate = continental religion = megharic culture = sineigo_domain raw_material = stone natural_harbor_suitability = 0.00}
 hornborg = { topography = flatland vegetation = grasslands climate = continental religion = norse culture = norwegian raw_material = sand natural_harbor_suitability = 0.00}
-borg = { topography = flatland vegetation = forest climate = continental religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-halden = { topography = flatland vegetation = forest climate = continental religion = norse culture = norwegian raw_material = lumber}
-moss = { topography = flatland vegetation = forest climate = continental religion = norse culture = norwegian raw_material = wild_game natural_harbor_suitability = 0.00}
+borg = { topography = flatland vegetation = forest climate = continental religion = megharic culture = sineigo_domain raw_material = fish natural_harbor_suitability = 0.00}
+halden = { topography = flatland vegetation = forest climate = continental religion = megharic culture = sineigo_domain raw_material = lumber}
+moss = { topography = flatland vegetation = forest climate = continental religion = megharic culture = sineigo_domain raw_material = wild_game natural_harbor_suitability = 0.00}
 trogstad = { topography = plateau vegetation = forest climate = continental religion = norse culture = norwegian raw_material = lumber}
 tonsberg = { topography = flatland vegetation = woods climate = continental religion = norse culture = norwegian raw_material = stone natural_harbor_suitability = 0.00}
 skien = { topography = flatland vegetation = grasslands climate = continental religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
@@ -312,8 +312,8 @@ sande = { topography = flatland vegetation = grasslands climate = continental re
 grenland = { topography = mountains vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = lumber}
 stavanger = { topography = flatland vegetation = grasslands climate = oceanic religion = norse culture = norwegian raw_material = livestock natural_harbor_suitability = 0.75}
 ryfylke = { topography = hills vegetation = woods climate = arctic religion = norse culture = norwegian raw_material = millet natural_harbor_suitability = 0.00}
-suledal = { topography = mountains vegetation = woods climate = arctic religion = norse culture = norwegian raw_material = lumber natural_harbor_suitability = 0.00}
-haugalandet = { topography = flatland vegetation = grasslands climate = oceanic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.25}
+suledal = { topography = mountains vegetation = woods climate = arctic religion = merzud culture = norwegian raw_material = lumber natural_harbor_suitability = 0.00}
+haugalandet = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = fish natural_harbor_suitability = 0.25}
 jaeren = { topography = hills vegetation = grasslands climate = oceanic religion = norse culture = norwegian raw_material = beeswax natural_harbor_suitability = 0.00}
 flekkefjord = { topography = hills vegetation = grasslands climate = oceanic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
 sirudal = { topography = hills vegetation = woods climate = arctic religion = norse culture = norwegian raw_material = medicaments natural_harbor_suitability = 0.00}
@@ -325,118 +325,118 @@ sondeled = { topography = flatland vegetation = grasslands climate = continental
 amli = { topography = hills vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = lumber}
 kongsberg = { topography = hills vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = silver}
 ringerike = { topography = hills vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = livestock}
-hallingdal = { topography = mountains vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = lumber}
-numedal = { topography = mountains vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = stone}
-sigdal = { topography = mountains vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = lumber}
+hallingdal = { topography = mountains vegetation = forest climate = arctic religion = norse culture = northern_ogres raw_material = lumber}
+numedal = { topography = mountains vegetation = sparse climate = arctic religion = norse culture = northern_ogres raw_material = stone}
+sigdal = { topography = mountains vegetation = forest climate = arctic religion = norse culture = northern_ogres raw_material = lumber}
 bragernes = { topography = flatland vegetation = woods climate = continental religion = norse culture = norwegian raw_material = millet natural_harbor_suitability = 0.60}
 flesberg = { topography = hills vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = lumber}
-bergen = { topography = hills vegetation = grasslands climate = oceanic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.75}
-fana = { topography = hills vegetation = grasslands climate = oceanic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-kvinnherad = { topography = mountains vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-ullensvang = { topography = hills vegetation = woods climate = arctic religion = norse culture = norwegian raw_material = fruit natural_harbor_suitability = 0.00}
-moster = { topography = hills vegetation = grasslands climate = oceanic religion = norse culture = norwegian raw_material = marble natural_harbor_suitability = 0.00}
-eidfjord = { topography = mountains vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = stone natural_harbor_suitability = 0.00}
-nordhordland = { topography = hills vegetation = grasslands climate = oceanic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-voss = { topography = mountains vegetation = woods climate = arctic religion = norse culture = norwegian raw_material = wild_game natural_harbor_suitability = 0.00}
+bergen = { topography = hills vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = fish natural_harbor_suitability = 0.75}
+fana = { topography = hills vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
+kvinnherad = { topography = mountains vegetation = sparse climate = arctic religion = merzud culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
+ullensvang = { topography = hills vegetation = woods climate = arctic religion = merzud culture = norwegian raw_material = fruit natural_harbor_suitability = 0.00}
+moster = { topography = hills vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = marble natural_harbor_suitability = 0.00}
+eidfjord = { topography = mountains vegetation = sparse climate = arctic religion = merzud culture = norwegian raw_material = stone natural_harbor_suitability = 0.00}
+nordhordland = { topography = hills vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
+voss = { topography = mountains vegetation = woods climate = arctic religion = merzud culture = norwegian raw_material = wild_game natural_harbor_suitability = 0.00}
 hardangervidda = { topography = mountain_wasteland vegetation = sparse climate = arctic}
-eid = { topography = mountains vegetation = sparse climate = oceanic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-stryn = { topography = mountains vegetation = sparse climate = oceanic religion = norse culture = norwegian raw_material = beeswax natural_harbor_suitability = 0.00}
-sunnfjord = { topography = mountains vegetation = sparse climate = oceanic religion = norse culture = norwegian raw_material = wild_game natural_harbor_suitability = 0.00}
-sogndal = { topography = hills vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = fiber_crops natural_harbor_suitability = 0.00}
-aurland = { topography = hills vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = millet natural_harbor_suitability = 0.00}
+eid = { topography = mountains vegetation = sparse climate = oceanic religion = merzud culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
+stryn = { topography = mountains vegetation = sparse climate = oceanic religion = merzud culture = norwegian raw_material = beeswax natural_harbor_suitability = 0.00}
+sunnfjord = { topography = mountains vegetation = sparse climate = oceanic religion = merzud culture = norwegian raw_material = wild_game natural_harbor_suitability = 0.00}
+sogndal = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = norwegian raw_material = fiber_crops natural_harbor_suitability = 0.00}
+aurland = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = norwegian raw_material = millet natural_harbor_suitability = 0.00}
 norway_wasteland_c = { topography = mountain_wasteland vegetation = desert climate = arctic}
-vik = { topography = hills vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = millet natural_harbor_suitability = 0.00}
-laerdal = { topography = hills vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = legumes natural_harbor_suitability = 0.00}
+vik = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = norwegian raw_material = millet natural_harbor_suitability = 0.00}
+laerdal = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = norwegian raw_material = legumes natural_harbor_suitability = 0.00}
 jotunheim = { topography = mountain_wasteland vegetation = desert climate = arctic}
 oslo = { topography = flatland vegetation = woods climate = continental religion = norse culture = norwegian raw_material = wheat natural_harbor_suitability = 0.75}
 ski = { topography = flatland vegetation = woods climate = continental religion = norse culture = norwegian raw_material = millet natural_harbor_suitability = 0.60}
 eidsvoll = { topography = hills vegetation = woods climate = arctic religion = norse culture = norwegian raw_material = livestock}
 vardal = { topography = hills vegetation = woods climate = arctic religion = norse culture = norwegian raw_material = livestock}
 lillehammer = { topography = hills vegetation = woods climate = arctic religion = norse culture = norwegian raw_material = millet}
-valdres = { topography = mountains vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = lumber}
-otta = { topography = mountains vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = lumber}
-imsdalen = { topography = mountains vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = lumber}
+valdres = { topography = mountains vegetation = forest climate = arctic religion = all_hammer_creed culture = dhwerkin_clan raw_material = lumber}
+otta = { topography = mountains vegetation = forest climate = arctic religion = all_hammer_creed culture = dhwerkin_clan raw_material = lumber}
+imsdalen = { topography = mountains vegetation = forest climate = arctic religion = all_hammer_creed culture = dhwerkin_clan raw_material = lumber}
 hedmarksvidda = { topography = flatland vegetation = grasslands climate = arctic religion = norse culture = norwegian raw_material = horses}
 norway_wasteland_b = { topography = mountain_wasteland vegetation = desert climate = arctic}
 hamar = { topography = flatland vegetation = grasslands climate = arctic religion = norse culture = norwegian raw_material = legumes}
 kongsvinger = { topography = plateau vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = legumes}
-elverum = { topography = plateau vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = lumber}
+elverum = { topography = plateau vegetation = forest climate = arctic religion = megharic culture = sineigo_domain raw_material = lumber}
 glommadal = { topography = plateau vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = lumber}
-trysil = { topography = hills vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = lumber}
-amot = { topography = hills vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = lumber}
-tynset = { topography = mountains vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = lumber}
+trysil = { topography = hills vegetation = forest climate = arctic religion = megharic culture = sineigo_domain raw_material = lumber}
+amot = { topography = hills vegetation = forest climate = arctic religion = all_hammer_creed culture = dhwerkin_clan raw_material = lumber}
+tynset = { topography = mountains vegetation = forest climate = arctic religion = all_hammer_creed culture = dhwerkin_clan raw_material = lumber}
 mjosa = { topography = lakes climate = arctic}
 norway_wasteland_a = { topography = mountain_wasteland vegetation = desert climate = arctic}
-nidaros = { topography = plateau vegetation = grasslands climate = arctic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.75}
-roros = { topography = hills vegetation = woods climate = arctic religion = norse culture = norwegian raw_material = copper}
-stjordal = { topography = hills vegetation = grasslands climate = arctic religion = norse culture = norwegian raw_material = wool natural_harbor_suitability = 0.25}
-oppdal = { topography = mountains vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = wild_game}
-orkdal = { topography = hills vegetation = grasslands climate = oceanic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-skaun = { topography = plateau vegetation = grasslands climate = arctic religion = norse culture = norwegian raw_material = wild_game natural_harbor_suitability = 0.00}
-storen = { topography = hills vegetation = woods climate = arctic religion = norse culture = norwegian raw_material = wild_game}
-holtalen = { topography = hills vegetation = woods climate = arctic religion = norse culture = norwegian raw_material = stone}
-meraker = { topography = hills vegetation = woods climate = arctic religion = norse culture = norwegian raw_material = wild_game}
-alvdal = { topography = mountains vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = lumber}
-levanger = { topography = hills vegetation = grasslands climate = arctic religion = norse culture = norwegian raw_material = wool natural_harbor_suitability = 0.00}
-namdal = { topography = hills vegetation = grasslands climate = arctic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-orland = { topography = hills vegetation = grasslands climate = arctic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-snasa = { topography = hills vegetation = woods climate = arctic religion = norse culture = norwegian raw_material = wild_game}
-lierne = { topography = mountains vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = wild_game}
-steinkjer = { topography = hills vegetation = grasslands climate = arctic religion = norse culture = norwegian raw_material = wild_game natural_harbor_suitability = 0.00}
-molde = { topography = hills vegetation = grasslands climate = oceanic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.50}
-fosna = { topography = hills vegetation = grasslands climate = oceanic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-sunndal = { topography = mountains vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = wild_game natural_harbor_suitability = 0.00}
-rauma = { topography = mountains vegetation = woods climate = arctic religion = norse culture = norwegian raw_material = wild_game natural_harbor_suitability = 0.00}
-sunnmore = { topography = mountains vegetation = sparse climate = continental religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-borgund = { topography = hills vegetation = grasslands climate = continental religion = norse culture = norwegian raw_material = wild_game natural_harbor_suitability = 0.25}
-stordal = { topography = mountains vegetation = woods climate = arctic religion = norse culture = norwegian raw_material = wild_game natural_harbor_suitability = 0.00}
-tofte = { topography = mountains vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = wild_game}
-troms = { topography = mountains vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-trondenes = { topography = mountains vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-senja = { topography = hills vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-bardodalen = { topography = mountains vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = stone natural_harbor_suitability = 0.00}
-raisa = { topography = mountains vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game natural_harbor_suitability = 0.00}
-hammerdal = { topography = hills vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = wild_game}
-offerdal = { topography = mountains vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = wild_game}
-berg = { topography = plateau vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = lumber}
-froso = { topography = wetlands vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = wild_game}
-ragunda = { topography = plateau vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = stone}
-sveg = { topography = plateau vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = lumber}
-hede = { topography = mountains vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = stone}
-oviken = { topography = mountains vegetation = forest climate = arctic religion = norse culture = norwegian raw_material = wild_game}
+nidaros = { topography = plateau vegetation = grasslands climate = arctic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = 0.75}
+roros = { topography = hills vegetation = woods climate = arctic religion = merzud culture = orkiz_culture raw_material = copper}
+stjordal = { topography = hills vegetation = grasslands climate = arctic religion = merzud culture = orkiz_culture raw_material = wool natural_harbor_suitability = 0.25}
+oppdal = { topography = mountains vegetation = sparse climate = arctic religion = dhwerkin_clan culture = all_hammer_creed raw_material = wild_game}
+orkdal = { topography = hills vegetation = grasslands climate = oceanic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = 0.00}
+skaun = { topography = plateau vegetation = grasslands climate = arctic religion = merzud culture = orkiz_culture raw_material = wild_game natural_harbor_suitability = 0.00}
+storen = { topography = hills vegetation = woods climate = arctic religion = merzud culture = orkiz_culture raw_material = wild_game}
+holtalen = { topography = hills vegetation = woods climate = arctic religion = merzud culture = orkiz_culture raw_material = stone}
+meraker = { topography = hills vegetation = woods climate = arctic religion = merzud culture = orkiz_culture raw_material = wild_game}
+alvdal = { topography = mountains vegetation = forest climate = arctic religion = all_hammer_creed culture = dhwerkin_clan raw_material = lumber}
+levanger = { topography = hills vegetation = grasslands climate = arctic religion = merzud culture = orkiz_culture raw_material = wool natural_harbor_suitability = 0.00}
+namdal = { topography = hills vegetation = grasslands climate = arctic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = 0.00}
+orland = { topography = hills vegetation = grasslands climate = arctic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = 0.00}
+snasa = { topography = hills vegetation = woods climate = arctic religion = merzud culture = orkiz_culture raw_material = wild_game}
+lierne = { topography = mountains vegetation = sparse climate = arctic religion = dhwerkin_clan culture = all_hammer_creed raw_material = wild_game}
+steinkjer = { topography = hills vegetation = grasslands climate = arctic religion = merzud culture = orkiz_culture raw_material = wild_game natural_harbor_suitability = 0.00}
+molde = { topography = hills vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = fish natural_harbor_suitability = 0.50}
+fosna = { topography = hills vegetation = grasslands climate = oceanic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = 0.00}
+sunndal = { topography = mountains vegetation = sparse climate = arctic religion = all_hammer_creed culture = dhwerkin_clan raw_material = wild_game natural_harbor_suitability = 0.00}
+rauma = { topography = mountains vegetation = woods climate = arctic religion = merzud culture = norwegian raw_material = wild_game natural_harbor_suitability = 0.00}
+sunnmore = { topography = mountains vegetation = sparse climate = continental religion = merzud culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
+borgund = { topography = hills vegetation = grasslands climate = continental religion = merzud culture = norwegian raw_material = wild_game natural_harbor_suitability = 0.25}
+stordal = { topography = mountains vegetation = woods climate = arctic religion = merzud culture = norwegian raw_material = wild_game natural_harbor_suitability = 0.00}
+tofte = { topography = mountains vegetation = forest climate = arctic religion = all_hammer_creed culture = dhwerkin_clan raw_material = wild_game}
+troms = { topography = mountains vegetation = sparse climate = arctic religion = megharic culture = sineigo_domain raw_material = fish natural_harbor_suitability = 0.00}
+trondenes = { topography = mountains vegetation = sparse climate = arctic religion = megharic culture = sineigo_domain raw_material = fish natural_harbor_suitability = 0.00}
+senja = { topography = hills vegetation = sparse climate = arctic religion = megharic culture = sineigo_domain raw_material = fish natural_harbor_suitability = 0.00}
+bardodalen = { topography = mountains vegetation = sparse climate = arctic religion = megharic culture = sineigo_domain raw_material = stone natural_harbor_suitability = 0.00}
+raisa = { topography = mountains vegetation = sparse climate = arctic religion = megharic culture = sineigo_domain raw_material = wild_game natural_harbor_suitability = 0.00}
+hammerdal = { topography = hills vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = wild_game}
+offerdal = { topography = mountains vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = wild_game}
+berg = { topography = plateau vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = lumber}
+froso = { topography = wetlands vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = wild_game}
+ragunda = { topography = plateau vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = stone}
+sveg = { topography = plateau vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = lumber}
+hede = { topography = mountains vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = stone}
+oviken = { topography = mountains vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = wild_game}
 storsjon = { topography = lakes climate = arctic}
 s_jamtland_wasteland = { topography = mountain_wasteland vegetation = sparse climate = arctic}
 n_jamtland_wasteland = { topography = mountain_wasteland vegetation = sparse climate = arctic}
-bodo = { topography = hills vegetation = woods climate = arctic religion = norse culture = norwegian raw_material = marble natural_harbor_suitability = 0.25}
-birndal = { topography = hills vegetation = grasslands climate = arctic religion = norse culture = norwegian raw_material = stone natural_harbor_suitability = 0.00}
-hattfjelldal = { topography = mountains vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game}
-rana = { topography = mountains vegetation = sparse climate = arctic religion = muinaisusko culture = norwegian raw_material = wild_game}
-alstahaug = { topography = hills vegetation = woods climate = arctic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-gildeskal = { topography = mountains vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-steigen = { topography = mountains vegetation = woods climate = arctic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-langenes = { topography = hills vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-lofotr = { topography = hills vegetation = sparse climate = oceanic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-hamaroy = { topography = mountains vegetation = woods climate = arctic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-ofoti = { topography = mountains vegetation = woods climate = arctic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.40}
+bodo = { topography = hills vegetation = woods climate = arctic religion = dhwerkin_clan culture = all_hammer_creed raw_material = marble natural_harbor_suitability = 0.25}
+birndal = { topography = hills vegetation = grasslands climate = arctic religion = dhwerkin_clan culture = all_hammer_creed raw_material = stone natural_harbor_suitability = 0.00}
+hattfjelldal = { topography = mountains vegetation = sparse climate = arctic religion = dhwerkin_clan culture = all_hammer_creed raw_material = wild_game}
+rana = { topography = mountains vegetation = sparse climate = arctic religion = dhwerkin_clan culture = all_hammer_creed raw_material = wild_game}
+alstahaug = { topography = hills vegetation = woods climate = arctic religion = dhwerkin_clan culture = all_hammer_creed raw_material = fish natural_harbor_suitability = 0.00}
+gildeskal = { topography = mountains vegetation = sparse climate = arctic religion = dhwerkin_clan culture = all_hammer_creed raw_material = fish natural_harbor_suitability = 0.00}
+steigen = { topography = mountains vegetation = woods climate = arctic religion = dhwerkin_clan culture = all_hammer_creed raw_material = fish natural_harbor_suitability = 0.00}
+langenes = { topography = hills vegetation = sparse climate = arctic religion = megharic culture = sineigo_domain raw_material = fish natural_harbor_suitability = 0.00}
+lofotr = { topography = hills vegetation = sparse climate = oceanic religion = megharic culture = sineigo_domain raw_material = fish natural_harbor_suitability = 0.00}
+hamaroy = { topography = mountains vegetation = woods climate = arctic religion = dhwerkin_clan culture = all_hammer_creed raw_material = fish natural_harbor_suitability = 0.00}
+ofoti = { topography = mountains vegetation = woods climate = arctic religion = dhwerkin_clan culture = all_hammer_creed raw_material = fish natural_harbor_suitability = 0.40}
 skanderna = { topography = mountain_wasteland vegetation = desert climate = arctic}
-kautokeino = { topography = hills vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game}
-varanger = { topography = hills vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-vardo = { topography = hills vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.25}
-deatnu = { topography = hills vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = fish natural_harbor_suitability = 0.00}
-porsanger = { topography = hills vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-karasjok = { topography = hills vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game}
-hammerfest = { topography = hills vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.75}
-alta = { topography = hills vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = wild_game natural_harbor_suitability = 0.00}
-kirkenes = { topography = hills vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-lebesby = { topography = hills vegetation = sparse climate = arctic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.00}
-olonets = { topography = flatland vegetation = forest climate = arctic religion = winter_kin culture = novgorodian raw_material = sand}
-kinerma = { topography = flatland vegetation = forest climate = arctic religion = winter_kin culture = novgorodian raw_material = fish}
+kautokeino = { topography = hills vegetation = sparse climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = wild_game}
+varanger = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = ice_trolls raw_material = fish natural_harbor_suitability = 0.00}
+vardo = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = ice_trolls raw_material = fish natural_harbor_suitability = 0.25}
+deatnu = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = ice_trolls raw_material = fish natural_harbor_suitability = 0.00}
+porsanger = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = ice_trolls raw_material = fish natural_harbor_suitability = 0.00}
+karasjok = { topography = hills vegetation = sparse climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = wild_game}
+hammerfest = { topography = hills vegetation = sparse climate = arctic religion = megharic culture = sineigo_domain raw_material = fish natural_harbor_suitability = 0.75}
+alta = { topography = hills vegetation = sparse climate = arctic religion = megharic culture = sineigo_domain raw_material = wild_game natural_harbor_suitability = 0.00}
+kirkenes = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = ice_trolls raw_material = fish natural_harbor_suitability = 0.00}
+lebesby = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = ice_trolls raw_material = fish natural_harbor_suitability = 0.00}
+olonets = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = vepsian raw_material = sand}
+kinerma = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = karelian raw_material = fish}
 kondpoga = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = karelian raw_material = wild_game}
-ostrechiny = { topography = flatland vegetation = forest climate = arctic religion = winter_kin culture = novgorodian raw_material = fiber_crops}
-pryazha = { topography = wetlands vegetation = forest climate = arctic religion = winter_kin culture = novgorodian raw_material = lumber}
-shuya_karelia = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = karelian raw_material = fur}
-shyoltozero = { topography = flatland vegetation = forest climate = arctic religion = winter_kin culture = novgorodian raw_material = iron}
-vazhiny = { topography = flatland vegetation = forest climate = arctic religion = winter_kin culture = novgorodian raw_material = wild_game}
+ostrechiny = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = vepsian raw_material = fiber_crops}
+pryazha = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = vepsian raw_material = lumber}
+shuya_karelia = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = vepsian raw_material = fur}
+shyoltozero = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = vepsian raw_material = iron}
+vazhiny = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = vepsian raw_material = wild_game}
 lake_konchozero = { topography = lakes climate = arctic}
 lake_lizhmozero = { topography = lakes climate = arctic}
 lake_onega = { topography = lakes climate = arctic}
@@ -445,12 +445,12 @@ lake_sandal = { topography = lakes climate = arctic}
 lake_shotozero = { topography = lakes climate = arctic}
 lake_syamozero = { topography = lakes climate = arctic}
 lake_vedlozero = { topography = lakes climate = arctic}
-repola = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = fur}
+repola = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = karelian raw_material = fur}
 karhumagi = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = karelian raw_material = copper}
 kizhi = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = karelian raw_material = fish}
 lindjarvi = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = karelian raw_material = medicaments}
-nadvoitsy = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game}
-pieninka = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game}
+nadvoitsy = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = karelian raw_material = wild_game}
+pieninka = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = karelian raw_material = wild_game}
 puatane = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = karelian raw_material = fur}
 sellinkyla = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = karelian raw_material = fish}
 semcojarvi = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = karelian raw_material = lumber}
@@ -460,13 +460,13 @@ lake_seletsy = { topography = lakes climate = arctic}
 lake_tulos = { topography = lakes climate = arctic}
 lake_zegoserskoje = { topography = lakes climate = arctic}
 rukajarvi = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = karelian raw_material = medicaments}
-jyskyjarvi = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = iron}
-kiestinki = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = fur}
-ontajarvi = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = lumber}
-paanajarvi = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = lumber}
-suikujarvi = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game}
+jyskyjarvi = { topography = wetlands vegetation = forest climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = iron}
+kiestinki = { topography = wetlands vegetation = forest climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = fur}
+ontajarvi = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = karelian raw_material = lumber}
+paanajarvi = { topography = wetlands vegetation = forest climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = lumber}
+suikujarvi = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = karelian raw_material = wild_game}
 tunkuo = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = karelian raw_material = copper}
-uhtuo = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = fish}
+uhtuo = { topography = wetlands vegetation = forest climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = fish}
 lake_bolshoye_rovkulskoye = { topography = lakes climate = arctic}
 lake_engozero = { topography = lakes climate = arctic}
 lake_kamennoye = { topography = lakes climate = arctic}
@@ -510,20 +510,20 @@ koitere = { topography = lakes climate = arctic}
 nurmes = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = karelian raw_material = lumber}
 lake_ladoga = { topography = lakes climate = arctic}
 kem = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = karelian raw_material = fish natural_harbor_suitability = 0.00}
-keret = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = pearls natural_harbor_suitability = 0.00}
-kovda = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = lumber natural_harbor_suitability = 0.00}
-kriitina = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = livestock natural_harbor_suitability = 0.00}
+keret = { topography = wetlands vegetation = forest climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = pearls natural_harbor_suitability = 0.00}
+kovda = { topography = wetlands vegetation = forest climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = lumber natural_harbor_suitability = 0.00}
+kriitina = { topography = wetlands vegetation = forest climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = livestock natural_harbor_suitability = 0.00}
 saarijoki = { topography = flatland vegetation = forest climate = arctic religion = muinaisusko culture = karelian raw_material = lumber natural_harbor_suitability = 0.00}
 lake_lindozero = { topography = lakes climate = arctic}
 lake_vygozero = { topography = lakes climate = arctic}
-kola = { topography = wetlands vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = salt natural_harbor_suitability = 1.00}
-dalniye_zelentsy = { topography = wetlands vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game natural_harbor_suitability = 0.00}
-kiltina = { topography = wetlands vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = livestock natural_harbor_suitability = -0.25}
-luujarvi = { topography = hills vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = fur}
-maaselka = { topography = hills vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = medicaments}
-ponoi = { topography = wetlands vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game natural_harbor_suitability = 0.00}
-semiostrov = { topography = wetlands vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = fish natural_harbor_suitability = 0.00}
-svyatoy_nos = { topography = wetlands vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = livestock natural_harbor_suitability = 0.00}
+kola = { topography = wetlands vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = salt natural_harbor_suitability = 1.00}
+dalniye_zelentsy = { topography = wetlands vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = wild_game natural_harbor_suitability = 0.00}
+kiltina = { topography = wetlands vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = livestock natural_harbor_suitability = -0.25}
+luujarvi = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = fur}
+maaselka = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = medicaments}
+ponoi = { topography = wetlands vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = wild_game natural_harbor_suitability = 0.00}
+semiostrov = { topography = wetlands vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = 0.00}
+svyatoy_nos = { topography = wetlands vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = livestock natural_harbor_suitability = 0.00}
 lake_chudzjavr = { topography = lakes climate = arctic}
 lake_lovozero = { topography = lakes climate = arctic}
 lake_umbozero = { topography = lakes climate = arctic}
@@ -531,27 +531,27 @@ lake_vyalozero = { topography = lakes climate = arctic}
 lake_yenozero = { topography = lakes climate = arctic}
 kola_taiga = { topography = wetlands vegetation = forest climate = arctic}
 lapland_taiga4 = { topography = wetlands vegetation = forest climate = arctic}
-umba = { topography = wetlands vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = fur natural_harbor_suitability = 0.00}
-kantalahti = { topography = hills vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = pearls natural_harbor_suitability = 0.00}
-kashkarantsy = { topography = wetlands vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game natural_harbor_suitability = 0.00}
-olenitsa = { topography = wetlands vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = fish natural_harbor_suitability = 0.00}
-pyalitsa = { topography = wetlands vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = fish natural_harbor_suitability = 0.00}
-raivke = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = fish natural_harbor_suitability = 0.00}
-tetrino = { topography = flatland vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = fish natural_harbor_suitability = 0.00}
-varzuga = { topography = flatland vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = fur natural_harbor_suitability = 0.00}
+umba = { topography = wetlands vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = fur natural_harbor_suitability = 0.00}
+kantalahti = { topography = hills vegetation = forest climate = arctic religion = merzud culture = orkiz_culture raw_material = pearls natural_harbor_suitability = 0.00}
+kashkarantsy = { topography = wetlands vegetation = sparse climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = wild_game natural_harbor_suitability = 0.00}
+olenitsa = { topography = wetlands vegetation = sparse climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = fish natural_harbor_suitability = 0.00}
+pyalitsa = { topography = wetlands vegetation = sparse climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = fish natural_harbor_suitability = 0.00}
+raivke = { topography = wetlands vegetation = forest climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = fish natural_harbor_suitability = 0.00}
+tetrino = { topography = flatland vegetation = sparse climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = fish natural_harbor_suitability = 0.00}
+varzuga = { topography = flatland vegetation = sparse climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = fur natural_harbor_suitability = 0.00}
 lake_imandra = { topography = lakes climate = arctic}
 lake_kanozero = { topography = lakes climate = arctic}
 lake_kolozero = { topography = lakes climate = arctic}
 lake_kolvitskoye = { topography = lakes climate = arctic}
 lake_sergozero = { topography = lakes climate = arctic}
-pechenga = { topography = wetlands vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game natural_harbor_suitability = 0.50}
-akkala = { topography = wetlands vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = livestock}
-alakurti = { topography = wetlands vegetation = forest climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game}
-koliskoj = { topography = wetlands vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = copper}
-mootka = { topography = wetlands vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = fish natural_harbor_suitability = -0.10}
-nuorttijarvi = { topography = wetlands vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = clay}
-prirechnyi = { topography = flatland vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = livestock}
-suonikyla = { topography = hills vegetation = sparse climate = arctic religion = muinaisusko culture = sapmi raw_material = wild_game}
+pechenga = { topography = wetlands vegetation = sparse climate = arctic religion = merzud culture = ice_trolls raw_material = wild_game natural_harbor_suitability = 0.50}
+akkala = { topography = wetlands vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = livestock}
+alakurti = { topography = wetlands vegetation = forest climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = wild_game}
+koliskoj = { topography = wetlands vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = copper}
+mootka = { topography = wetlands vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = -0.10}
+nuorttijarvi = { topography = wetlands vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = clay}
+prirechnyi = { topography = flatland vegetation = sparse climate = arctic religion = merzud culture = ice_trolls raw_material = livestock}
+suonikyla = { topography = hills vegetation = sparse climate = arctic religion = sapmi_shamanism culture = sapmi raw_material = wild_game}
 lapland_taiga2 = { topography = wetlands vegetation = forest climate = arctic}
 lapland_taiga3 = { topography = wetlands vegetation = forest climate = arctic}
 lyngen = { topography = coastal_ocean climate = arctic}
@@ -627,27 +627,27 @@ inner_onega_bay = { topography = inland_sea climate = arctic}
 intsi_cape = { topography = inland_sea climate = arctic}
 orlov_cape = { topography = coastal_ocean climate = arctic}
 varzuga_estuary = { topography = inland_sea climate = arctic}
-holar = { topography = hills vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = livestock natural_harbor_suitability = 0.00}
-husavik = { topography = flatland vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = stone natural_harbor_suitability = 0.00}
-akureyri = { topography = mountains vegetation = woods climate = arctic religion = norse culture = icelandic raw_material = lumber natural_harbor_suitability = 0.00}
-blonduos = { topography = hills vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = fish natural_harbor_suitability = 0.00}
-torshofn = { topography = flatland vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = fish natural_harbor_suitability = 0.00}
-vopnafjordur = { topography = hills vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = fish natural_harbor_suitability = 0.00}
-egilsstadir = { topography = hills vegetation = woods climate = arctic religion = norse culture = icelandic raw_material = lumber}
-seydisfjordur = { topography = mountains vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = stone natural_harbor_suitability = 0.00}
-reydarfjordur = { topography = mountains vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = fish natural_harbor_suitability = 0.00}
-holmur = { topography = mountains vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = stone natural_harbor_suitability = 0.00}
-kirkjubaejar = { topography = wetlands vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = fish natural_harbor_suitability = 0.00}
-borgarnes = { topography = hills vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = stone natural_harbor_suitability = 0.00}
-olavsvik = { topography = hills vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = ivory natural_harbor_suitability = 0.00}
-isafjordur = { topography = hills vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = fish natural_harbor_suitability = 0.00}
-hvamstangi = { topography = flatland vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = livestock natural_harbor_suitability = 0.00}
-skalholt = { topography = hills vegetation = grasslands climate = arctic religion = norse culture = icelandic raw_material = wool}
-selfoss = { topography = flatland vegetation = grasslands climate = arctic religion = norse culture = icelandic raw_material = horses natural_harbor_suitability = 0.00}
-keflavik = { topography = flatland vegetation = sparse climate = oceanic religion = norse culture = icelandic raw_material = ivory natural_harbor_suitability = 0.20}
-reikjavik = { topography = hills vegetation = grasslands climate = arctic religion = norse culture = icelandic raw_material = fish natural_harbor_suitability = 0.20}
-thingvellir = { topography = hills vegetation = grasslands climate = arctic religion = norse culture = icelandic raw_material = wool}
-hvolsvollur = { topography = flatland vegetation = grasslands climate = oceanic religion = norse culture = icelandic raw_material = wool natural_harbor_suitability = 0.00}
+holar = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = livestock natural_harbor_suitability = 0.00}
+husavik = { topography = flatland vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = stone natural_harbor_suitability = 0.00}
+akureyri = { topography = mountains vegetation = woods climate = arctic religion = merzud culture = orkiz_culture raw_material = lumber natural_harbor_suitability = 0.00}
+blonduos = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = 0.00}
+torshofn = { topography = flatland vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = 0.00}
+vopnafjordur = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = 0.00}
+egilsstadir = { topography = hills vegetation = woods climate = arctic religion = merzud culture = orkiz_culture raw_material = lumber}
+seydisfjordur = { topography = mountains vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = stone natural_harbor_suitability = 0.00}
+reydarfjordur = { topography = mountains vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = 0.00}
+holmur = { topography = mountains vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = stone natural_harbor_suitability = 0.00}
+kirkjubaejar = { topography = wetlands vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = 0.00}
+borgarnes = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = stone natural_harbor_suitability = 0.00}
+olavsvik = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = ivory natural_harbor_suitability = 0.00}
+isafjordur = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = 0.00}
+hvamstangi = { topography = flatland vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = livestock natural_harbor_suitability = 0.00}
+skalholt = { topography = hills vegetation = grasslands climate = arctic religion = merzud culture = orkiz_culture raw_material = wool}
+selfoss = { topography = flatland vegetation = grasslands climate = arctic religion = merzud culture = orkiz_culture raw_material = horses natural_harbor_suitability = 0.00}
+keflavik = { topography = flatland vegetation = sparse climate = oceanic religion = merzud culture = orkiz_culture raw_material = ivory natural_harbor_suitability = 0.20}
+reikjavik = { topography = hills vegetation = grasslands climate = arctic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = 0.20}
+thingvellir = { topography = hills vegetation = grasslands climate = arctic religion = merzud culture = orkiz_culture raw_material = wool}
+hvolsvollur = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = orkiz_culture raw_material = wool natural_harbor_suitability = 0.00}
 vattnajokull = { topography = mountain_wasteland vegetation = desert climate = arctic}
 icelandic_highlands = { topography = plateau_wasteland vegetation = desert climate = arctic}
 hofsjokull = { topography = mountain_wasteland vegetation = desert climate = arctic}
@@ -655,28 +655,28 @@ langjokull = { topography = mountain_wasteland vegetation = desert climate = arc
 eyjafjallajokull = { topography = mountain_wasteland vegetation = desert climate = arctic}
 bear_island = { topography = hills vegetation = sparse climate = arctic}
 jan_mayen = { topography = hills vegetation = sparse climate = arctic}
-gardr = { topography = hills vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = ivory natural_harbor_suitability = 0.50}
-brattahlid = { topography = hills vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = wool natural_harbor_suitability = -0.10}
-dyrnes = { topography = hills vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = fish natural_harbor_suitability = 0.20}
-hvalsey = { topography = flatland vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = ivory natural_harbor_suitability = 0.20}
-einarsfjord = { topography = flatland vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = fish natural_harbor_suitability = 0.10}
-vatnahverfi = { topography = hills vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = stone natural_harbor_suitability = 0.20}
-herjolfsnes = { topography = plateau vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = fish natural_harbor_suitability = -0.10}
-petursvik = { topography = flatland vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = fish natural_harbor_suitability = -0.10}
-lundey = { topography = plateau vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = fish natural_harbor_suitability = 0.20}
-altafjord = { topography = mountains vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = wild_game natural_harbor_suitability = -0.10}
-ketilsfjord = { topography = hills vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = wool natural_harbor_suitability = -0.10}
-siglufjord = { topography = hills vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = stone natural_harbor_suitability = 0.20}
-eggers_o = { topography = hills vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = stone natural_harbor_suitability = -0.10}
-arsuk = { topography = hills vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = stone natural_harbor_suitability = -0.10}
-gronnedal = { topography = plateau vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = fish natural_harbor_suitability = -0.10}
-ivituut = { topography = hills vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = lead natural_harbor_suitability = 0.10}
-sandnes = { topography = plateau vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = wool natural_harbor_suitability = -0.10}
-lysufjord = { topography = hills vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = fish natural_harbor_suitability = -0.10}
-godthab = { topography = hills vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = stone natural_harbor_suitability = 0.30}
-kapisillit = { topography = hills vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = fish natural_harbor_suitability = -0.10}
-anavik = { topography = plateau vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = wool natural_harbor_suitability = -0.10}
-kangeq = { topography = flatland vegetation = sparse climate = arctic religion = norse culture = icelandic raw_material = ivory natural_harbor_suitability = -0.10}
+gardr = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = ivory natural_harbor_suitability = 0.50}
+brattahlid = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = wool natural_harbor_suitability = -0.10}
+dyrnes = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = 0.20}
+hvalsey = { topography = flatland vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = ivory natural_harbor_suitability = 0.20}
+einarsfjord = { topography = flatland vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = 0.10}
+vatnahverfi = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = stone natural_harbor_suitability = 0.20}
+herjolfsnes = { topography = plateau vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = -0.10}
+petursvik = { topography = flatland vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = -0.10}
+lundey = { topography = plateau vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = 0.20}
+altafjord = { topography = mountains vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = wild_game natural_harbor_suitability = -0.10}
+ketilsfjord = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = wool natural_harbor_suitability = -0.10}
+siglufjord = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = stone natural_harbor_suitability = 0.20}
+eggers_o = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = stone natural_harbor_suitability = -0.10}
+arsuk = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = stone natural_harbor_suitability = -0.10}
+gronnedal = { topography = plateau vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = -0.10}
+ivituut = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = lead natural_harbor_suitability = 0.10}
+sandnes = { topography = plateau vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = wool natural_harbor_suitability = -0.10}
+lysufjord = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = -0.10}
+godthab = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = stone natural_harbor_suitability = 0.30}
+kapisillit = { topography = hills vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = -0.10}
+anavik = { topography = plateau vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = wool natural_harbor_suitability = -0.10}
+kangeq = { topography = flatland vegetation = sparse climate = arctic religion = merzud culture = orkiz_culture raw_material = ivory natural_harbor_suitability = -0.10}
 eiriksfjord = { topography = mountain_wasteland vegetation = sparse climate = arctic}
 prins_christianssund_coast = { topography = coastal_ocean climate = arctic}
 kangaamiut_coast = { topography = coastal_ocean climate = arctic}

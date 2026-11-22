@@ -129,7 +129,7 @@ avogrun_culture = { #stepowe ogry
 ice_trolls = { #lodowe trolle                 
 	language = inuit_language
 	
-	color = map_luba
+	color = rgb { 77 219 200 }
 	
 	tags = { native_american_tag north_american_gfx american_gfx }
 

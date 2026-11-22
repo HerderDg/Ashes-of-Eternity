@@ -2,8 +2,8 @@
 	color = map_golden_horde
 	color2 = rgb { 16 41 202 }
 
-	culture_definition = mongolian_culture
-	religion_definition = tengri
+	culture_definition = plethis_domain
+	religion_definition = mertic
 
 	description_category = military
 	difficulty = 4

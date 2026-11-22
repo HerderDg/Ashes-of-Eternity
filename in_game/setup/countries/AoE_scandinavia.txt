@@ -5,10 +5,210 @@
 	religion_definition = norse
 }
 
-KRL = {
+KRL = { #Karelia
 	color = map_karelian
 	color2 = rgb { 16 41 202 }
 
 	culture_definition = karelian
 	religion_definition = muinaisusko
+}
+
+TAV = { #Tavasteland
+	color = map_tavastian
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = tavastian
+	religion_definition = muinaisusko
+}
+
+KVE = { #Kainur
+	color = map_kvens
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = kvens
+	religion_definition = sapmi_shamanism
+}
+
+
+SVO = { #Savonia
+	color = map_savonian
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = savonian
+	religion_definition = muinaisusko	
+}
+
+FIN = { #Vainola
+	color = map_finnish
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = finnish
+	religion_definition = norse
+	
+	unit_color0 = hsv360 {	0	0	50	} 
+	unit_color1 = hsv360 {	216	75	35	} 
+	unit_color2 = hsv360 	{	30	80	85	}	
+}
+
+
+ICE = { #Utunma
+	color = map_icelandic
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = orkiz_culture
+	religion_definition = merzud
+}
+
+NEL = { #Ulddamar
+    color = rgb { 180 140 190 }
+    culture_definition = sineigo_domain
+    religion_definition = megharic
+}
+
+SMI = { #Sami
+	color = map_sapmi
+	color2 = rgb { 16 41 202 }
+	
+	unit_color0 = blue
+	unit_color1 = red
+	unit_color2 = yellow
+
+	culture_definition = sapmi
+	religion_definition = sapmi_shamanism
+
+}
+
+HNA = { #Aivnaheim
+	color = rgb { 205 186 214 }
+
+	culture_definition = dhwerkin_clan
+	religion_definition = all_hammer_creed
+}
+
+
+DPH = { #Orkhoymz
+	color = rgb { 80 110 54 }
+
+	culture_definition = orkiz_culture
+	religion_definition = merzud
+}
+
+LPP = { #Jamtland
+	color = rgb { 21 83 149 }
+
+	culture_definition = norn_culture
+	religion_definition = norse
+}
+
+SWE = {
+	color = map_swedish
+	color2 = rgb { 208 9 9 }
+	
+	unit_color0 = hsv360 {	216 89 54	} 
+	unit_color1 = hsv360 {	47	91	78	} 
+	unit_color2 = hsv360 	{	0	0	50	}	
+
+	#unit_color0 = blue
+	#unit_color1 = yellow
+	#unit_color2 = hsv360 {	0	0	50	} 
+
+	culture_definition = swedish
+	religion_definition = wealdism
+
+	description_category = diplomatic
+	difficulty = 2	
+}
+
+DAN = {
+	color = map_danish
+	color2 = rgb { 255 223 0 }
+
+	unit_color0 = rgb {	202 28 46 }
+	unit_color1 = rgb {	60 132 197 }
+	unit_color2 = rgb {	252 230 11 }
+
+	culture_definition = icelandic
+	religion_definition = wealdism
+
+	description_category = administrative
+	difficulty = 3
+}
+
+SKE = {
+	color = map_skane
+	color2 = rgb { 255 223 0 }
+
+	culture_definition = icelandic
+	religion_definition = wealdism
+}
+
+
+NOR = {
+	color = map_norwegian
+	color2 = rgb { 208 9 9 }
+
+	culture_definition = norwegian
+	religion_definition = norse
+
+	description_category = diplomatic
+	difficulty = 3
+}
+
+
+BJA = {
+	color = map_bjarmian
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = bjarmian
+	religion_definition = wealdism
+}
+
+NHS = { #Sterndala
+	color = rgb { 200 200 62 }
+
+	culture_definition = dhwerkin_clan
+	religion_definition = all_hammer_creed
+}
+
+SHS = { #Yutanheim
+	color = rgb { 198 210 222 }
+
+	culture_definition = northern_ogres
+	religion_definition = norse
+}
+
+RZB = { #Alfheim
+	color = rgb { 255 249 116 }
+
+	culture_definition = norwegian
+	religion_definition = norse
+}
+
+HOY = { #Hordafylke
+	color = rgb { 140 43 68 }
+
+	culture_definition = norwegian
+	religion_definition = merzud
+}
+
+BBG = { #Gautarike
+	color = rgb { 75 39 97 }
+
+	culture_definition = gutnish
+	religion_definition = norse
+}
+
+EWY = { #Eastrice
+	color = hsv360 { 30 85 95 }
+	color2 = hsv { 0 0 0.38 }
+
+	culture_definition = danish
+	religion_definition = wealdism
+}
+
+SLV = { #England
+	color = hsv360 { 2 80 95 }
+	
+	culture_definition = danish
+	religion_definition = wealdism
 }

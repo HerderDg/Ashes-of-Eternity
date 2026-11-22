@@ -13,9 +13,17 @@ samandos_domain: "Samandosic Elven" #desert elves - arabia/sahara/gobi - sand ma
 plethis_domain: "Plethisic Elven" #steppe elves - eurasian steppe - wind magic - mertic faith (cosmic) 
 vaekos_domain: "Vaecosic Elven" #wild elves - equatorial africa/brazil - plant magic - artaic faith (elemental)
 
-country_rank_elven: "Archonty"
-country_rank_elven_ruler_male: "Archont"
-country_rank_elven_ruler_female: "Archontess"
+country_rank_elven: "Arcetony"
+country_rank_elven_ruler_male: "Arceton"
+country_rank_elven_ruler_female: "Arcetona"
+
+country_rank_orkid: "Warhorde"
+country_rank_orkid_ruler_male: "Warchief"
+country_rank_orkid_ruler_female: "Warchieftess"
+
+country_rank_elven_minor: "Albhomeny"
+country_rank_elven_minor_ruler_male: "Albhomen"
+country_rank_elven_minor_ruler_female: "Albhomena"
 
 dwarven_group: "Dwarven"
 dwarven_group_desc: ""

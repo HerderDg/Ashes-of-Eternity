@@ -15,8 +15,8 @@ ANC	= { #ancona
 
 AQU	= { #aquileia
 	color = rgb { 77 150 110 }
-	culture_definition = friulian
-	religion_definition = aisaru
+	culture_definition = horkz_culture
+	religion_definition = merzud
 }
 
 

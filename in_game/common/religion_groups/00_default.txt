@@ -34,6 +34,12 @@ animist_faith = {
 	allow_slaves_of_same_group = no		
 }
 
+uralic_group = {
+	color = map_tavastian
+	convert_slaves_at_start = no
+	allow_slaves_of_same_group = no		
+}
+
 ###VANILLA###
 
 christian = {

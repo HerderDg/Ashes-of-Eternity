@@ -182,7 +182,6 @@ norse_gael = {
 	opinions = {
 		irish = positive
 		highland = positive
-		norn_culture = kindred
 		norwegian = positive
 		icelandic = positive
 		english = negative

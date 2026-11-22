@@ -3069,29 +3069,18 @@ BBD = { # Brandenburg Bis.
 	}	
 }
 
-BBG = { # Blankenburg
+BBG = { # Gautarike
 	pattern = "pattern_solid.dds"
-	color1 = "white"
-	color2 = "black"
-	color3 = "red"
+
+	color1 = "blue_dark"
+	color2 = "white"
+	color3 = "white"
 
 	colored_emblem = {
-		texture = "ce_divider_quarterly.dds"
-		color1 = color2
-	}
-	colored_emblem = {
-		texture = "ce_antler_in_pale.dds"
+		texture = "ce_norse_triquetra.dds"
 		color1 = color2
 		color2 = color2
-		instance = { position = { 0.75 0.75 } scale = { 0.525 0.525 } }
-		instance = { position = { 0.25 0.25 } scale = { 0.525 0.525 } }
-	}
-	colored_emblem = {
-		texture = "ce_antler_in_pale.dds"
-		color1 = color3
-		color2 = color3
-		instance = { position = { 0.75 0.25 } scale = { 0.525 0.525 } }
-		instance = { position = { 0.25 0.75 } scale = { 0.525 0.525 } }	
+		instance = { position = { 0.5 0.495 } scale = { 0.85 0.85 } }					
 	}	
 }
 
@@ -10965,7 +10954,7 @@ DOM = { # Dompu
 	}				
 }
 
-DPH = { # Diepholz
+DPH = { # Orkhoymz
 	pattern = "pattern_solid.dds"
 	color1 = "blue"
 	color2 = "yellow"
@@ -16354,10 +16343,10 @@ HMD = { # Hamidids
 	}	
 }
 
-HNA = { # Hanau
+HNA = { # Aivnaheim
 	pattern = "pattern_solid.dds"
-	color1 = "yellow"
-	color2 = "red"
+	color1 = "white"
+	color2 = "blue"
 	
 	colored_emblem = {
 		texture = "ce_chevrons_03.dds"
@@ -16593,8 +16582,8 @@ HOX = { # Corvey
 
 HOY = { # Hoya
 	pattern = "pattern_solid.dds"
-	color1 = "yellow"
-	color2 = "black"
+	color1 = "black"
+	color2 = "red_light"
 	color3 = "red"
 
 	colored_emblem = {
@@ -27515,7 +27504,7 @@ NEK = { # Nekok Yaotl
 	}		
 }
 
-NEL = { # Nellenburg
+NEL = { # Ulddamar
 	pattern = "pattern_solid.dds"
 	color1 = "yellow"
 	color2 = "blue"
@@ -33865,7 +33854,7 @@ RYU = { # Ryuku
 	}	
 }
 
-RZB = { # Ratzeburg
+RZB = { # Alfheim
 	pattern = "pattern_solid.dds"
 	color1 = "yellow"
 	color2 = "blue"
@@ -35099,7 +35088,7 @@ SHM = { # Jabal Shammar
 	}	
 }
 
-SHS = { # Sondershausen
+SHS = { # Yutanheim
 	pattern = "pattern_solid.dds"
 	color1 = "red"
 	color2 = "white"

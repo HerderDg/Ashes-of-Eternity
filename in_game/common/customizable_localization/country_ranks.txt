@@ -5,6 +5,33 @@
 		localization_key = country_rank_elven
 		trigger = {
 			culture ?= { has_culture_group = culture_group:elven_group }
+			NOT = {
+				OR = {
+					country_rank_is_duchy = yes
+					country_rank_is_county = yes
+				}
+			}
+		}
+	}	
+
+	text = {
+		localization_key = country_rank_orkid
+		trigger = {
+			culture ?= { has_culture_group = culture_group:orkid_group }
+			NOT = {
+				country_rank_is_empire = yes
+			}
+		}
+	}	
+
+	text = {
+		localization_key = country_rank_elven_minor
+		trigger = {
+			culture ?= { has_culture_group = culture_group:elven_group }
+			OR = {
+				country_rank_is_duchy = yes
+				country_rank_is_county = yes
+			}
 		}
 	}	
 

@@ -75,10 +75,17 @@
  circle_brythonic_desc: "The $common_folk_religion_desc$"
 
  celtic: "Celtic Faith"
+ celtic_ADJ: "Celtic"
  slavic: "Slavic Faith"
+ slavic_ADJ: "Slavic"
  germanic: "Germanic Faith"
+ germanic_ADJ: "Germanic"
  elven_faith: "Elven Pantheon"
+ elven_faith_ADJ: "Elven"
  dwarven_faith: "Dwarven Pantheon"
+ dwarven_faith_ADJ: "Dwarven"
+ uralic_group: "Uralic Faith"
+ uralic_group_ADJ: "Uralic"
 
  spring_kin: "Spring Kin" #cult of Rod, magic of nature, fertility and creation
  spring_kin_ADJ: "Vesnorodic"

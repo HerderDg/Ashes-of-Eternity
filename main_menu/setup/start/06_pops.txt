@@ -3,11 +3,10 @@ locations={
 stockholm = {
 	define_pop = {	type = nobles	size = 0.031	culture = gutnish	religion = norse }
 	define_pop = {	type = clergy	size = 0.096	culture = gutnish	religion = norse }
-	define_pop = {	type = burghers	size = 0.910	culture = gutnish	religion = norse }
-	define_pop = {	type = burghers	size = 0.740	culture = holsatian	religion = spring_kin }
-	define_pop = {	type = burghers	size = 0.440	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 18.908	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.691	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.740	culture = gutnish	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.440	culture = swedish	religion = wealdism }
+	define_pop = {	type = peasants	size = 6.908	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 7.691	culture = swedish	religion = wealdism }
 }
 norrtalje = {
 	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
@@ -15,20 +14,24 @@ norrtalje = {
 }
 enkoping = {
 	define_pop = {	type = nobles	size = 0.008	culture = gutnish	religion = norse }
+	define_pop = {	type = burghers	size = 0.910	culture = gutnish	religion = norse }
 	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 13.644	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 21.644	culture = gutnish	religion = norse }
 }
 uppsala = {
-	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 16.600	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.044	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 14.600	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 2.600	culture = swedish	religion = wealdism }
 }
 kastelholm = {
 	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 5.077	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 4.077	culture = swedish	religion = wealdism }
+	define_pop = {	type = peasants	size = 0.444	culture = gutnish	religion = norse }
 }
 tierp = {
 	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 8.954	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 4.954	culture = swedish	religion = wealdism }
+	define_pop = {	type = peasants	size = 2.000	culture = gutnish	religion = norse }
 }
 heby = {
 	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
@@ -36,23 +39,30 @@ heby = {
 }
 nykoping = {
 	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 11.754	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 6.754	culture = swedish	religion = wealdism }
+	define_pop = {	type = peasants	size = 3.221	culture = gutnish	religion = norse }
 }
 kolmarden = {
 	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 9.000	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 6.000	culture = sweidsh	religion = wealdism }
+	define_pop = {	type = peasants	size = 2.000	culture = gutnish	religion = norse }
 }
 strangnas = {
 	define_pop = {	type = clergy	size = 0.023	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 9.044	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 5.044	culture = swedish	religion = wealdism }
+	define_pop = {	type = peasants	size = 2.298	culture = gutnish	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.111	culture = merfolk_culture	religion = artaic }
 }
 oppunda = {
 	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 7.903	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 4.139	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 2.903	culture = swedish	religion = wealdism }
+	define_pop = {	type = tribesmen	size = 0.111	culture = merfolk_culture	religion = artaic }	
 }
 sodertalje = {
 	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 9.786	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 4.786	culture = swedish	religion = wealdism }
+	define_pop = {	type = peasants	size = 2.146	culture = gutnish	religion = norse }
 }
 malaren = {
 }
@@ -61,16 +71,18 @@ hjalmaren_lake = {
 arboga = {
 	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
 	define_pop = {	type = peasants	size = 5.810	culture = gutnish	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.240	culture = merfolk_culture	religion = artaic }
 }
 vasteras = {
 	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
 	define_pop = {	type = peasants	size = 7.762	culture = gutnish	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.362	culture = merfolk_culture	religion = artaic }
 }
 nora = {
 	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
 	define_pop = {	type = peasants	size = 3.934	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.029	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.032	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 0.029	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.032	culture = feytouched	religion = artaic }
 }
 sala = {
 	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
@@ -79,20 +91,20 @@ sala = {
 skinskatteberg = {
 	define_pop = {	type = clergy	size = 0.007	culture = gutnish	religion = norse }
 	define_pop = {	type = peasants	size = 3.555	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.200	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.218	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 0.200	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.218	culture = feytouched	religion = artaic }
 }
 linde = {
 	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
 	define_pop = {	type = peasants	size = 1.243	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.142	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.612	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 0.142	culture = norwegian	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.612	culture = sineigo_domain	religion = megharic }
 }
 grythyttan = {
 	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
 	define_pop = {	type = peasants	size = 1.882	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.017	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.118	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 0.017	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.118	culture = sineigo_domain	religion = megharic }
 }
 orebro = {
 	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
@@ -101,44 +113,47 @@ orebro = {
 riseberga = {
 	define_pop = {	type = clergy	size = 0.205	culture = gutnish	religion = norse }
 	define_pop = {	type = peasants	size = 4.987	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 0.233	culture = forest_gnomes_culture	religion = artaic }
 }
 goksholm = {
 	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
 	define_pop = {	type = peasants	size = 7.833	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 0.433	culture = forest_gnomes_culture	religion = artaic }
 }
 varnum = {
 	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
 	define_pop = {	type = peasants	size = 2.951	culture = gutnish	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.451	culture = gutnish	religion = norse }
 }
 tingvalla = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 2.951	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = peasants	size = 2.951	culture = sineigo_domain	religion = megharic }
 }
 nas = {
-	define_pop = {	type = clergy	size = 0.007	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 3.000	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.007	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = peasants	size = 3.000	culture = sineigo_domain	religion = megharic }
 }
 nordmark = {
-	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 2.000	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
+	define_pop = {	type = peasants	size = 6.999	culture = norwegian	religion = norse }
 }
 gillberg = {
-	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 2.000	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
+	define_pop = {	type = peasants	size = 4.000	culture = norwegian	religion = norse }
 }
 farnebo = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.781	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.095	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.123	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = peasants	size = 0.781	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = peasants	size = 0.095	culture = norwegian	religion = norse }
+	define_pop = {	type = peasants	size = 0.123	culture = gutnish	religion = norse }
 }
 fryksdal = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 1.000	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = peasants	size = 1.000	culture = sineigo_domain	religion = megharic }
 }
 josse = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 1.000	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = peasants	size = 1.000	culture = sineigo_domain	religion = megharic }
 }
 vanern = {
 }
@@ -147,74 +162,79 @@ avesta = {
 	define_pop = {	type = peasants	size = 6.857	culture = gutnish	religion = norse }
 }
 falun = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 4.904	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 3.904	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 1.001	culture = dhwerkin_clan	religion = all_hammer_creed }
 }
 leksand = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 4.904	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 4.904	culture = norn_culture	religion = norse }
 }
 grange = {
 	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
 	define_pop = {	type = peasants	size = 1.208	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 0.222	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.299	culture = sineigo_domain	religion = megharic }	
 }
 malung = {
-	define_pop = {	type = peasants	size = 0.754	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.302	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.150	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 0.754	culture = norn_culture	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.333	culture = sineigo_domain	religion = megharic }
 }
 mora = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 1.489	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 1.489	culture = norn_culture	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.330	culture = sineigo_domain	religion = megharic }
 }
 idre = {
-	define_pop = {	type = clergy	size = 0.003	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.181	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.030	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.003	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 0.181	culture = norn_culture	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.130	culture = sineigo_domain	religion = megharic }
 }
 hedemora = {
 	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 4.904	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 3.904	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 1.004	culture = norn_culture	religion = norse }
 }
 orsa = {
-	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 1.208	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 1.208	culture = norn_culture	religion = norse }
 }
 soderbarke = {
 	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
 	define_pop = {	type = peasants	size = 2.746	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.085	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.129	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 0.085	culture = norn_culture	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.129	culture = sineigo_domain	religion = megharic }
 }
 stora_tuna = {
 	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 3.928	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.423	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.552	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 3.928	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 0.923	culture = gutnish	religion = norse }
 }
 floda = {
 	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 1.952	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 1.952	culture = norn_culture	religion = norse }
 	define_pop = {	type = peasants	size = 0.400	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.597	culture = gutnish	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.597	culture = sineigo_domain	religion = megharic }
 }
 siljan = {
 }
 gefle = {
 	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 7.931	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 6.931	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 0.731	culture = norn_culture	religion = norse }
 }
 hedesunda = {
 	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 5.002	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 4.002	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 0.302	culture = norn_culture	religion = norse }
 }
 hamrange = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 5.978	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 5.978	culture = norn_culture	religion = norse }
 }
 ockelbo = {
-	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 4.073	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 4.073	culture = norn_culture	religion = norse }
 }
 linkoping = {
 	define_pop = {	type = nobles	size = 0.031	culture = gutnish	religion = norse }
@@ -225,7 +245,8 @@ linkoping = {
 soderkoping = {
 	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
 	define_pop = {	type = burghers	size = 1.074	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 8.338	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 5.338	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 3.001	culture = swedish	religion = wealdism }
 }
 norrkoping = {
 	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
@@ -243,34 +264,35 @@ vadstena = {
 vattern = {
 }
 kalmar = {
-	define_pop = {	type = nobles	size = 0.012	culture = gutnish	religion = norse }
-	define_pop = {	type = clergy	size = 0.087	culture = gutnish	religion = norse }
-	define_pop = {	type = burghers	size = 1.074	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 7.068	culture = gutnish	religion = norse }
+	define_pop = {	type = nobles	size = 0.012	culture = swedish	religion = wealdism }
+	define_pop = {	type = clergy	size = 0.087	culture = swedish	religion = wealdism }
+	define_pop = {	type = burghers	size = 1.074	culture = swedish	religion = wealdism }
+	define_pop = {	type = peasants	size = 7.068	culture = swedish	religion = wealdism }
 }
 tjust = {
-	define_pop = {	type = clergy	size = 0.007	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 7.903	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.007	culture = swedish	religion = wealdism }
+	define_pop = {	type = peasants	size = 7.903	culture = swedish	religion = wealdism }
 }
 sevede = {
-	define_pop = {	type = clergy	size = 0.007	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 8.927	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.007	culture = swedish	religion = wealdism }
+	define_pop = {	type = peasants	size = 8.927	culture = swedish	religion = wealdism }
 }
 handbord = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 5.881	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = swedish	religion = wealdism }
+	define_pop = {	type = peasants	size = 5.881	culture = swedish	religion = wealdism }
 }
 kinda = {
 	define_pop = {	type = clergy	size = 0.007	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 6.903	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 5.903	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 0.999	culture = swedish	religion = wealdism }
 }
 jonkoping = {
 	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
 	define_pop = {	type = peasants	size = 4.927	culture = gutnish	religion = norse }
 }
 oland = {
-	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 2.000	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = swedish	religion = wealdism }
+	define_pop = {	type = peasants	size = 2.000	culture = swedish	religion = wealdism }
 }
 skara = {
 	define_pop = {	type = nobles	size = 0.040	culture = gutnish	religion = norse }
@@ -281,14 +303,17 @@ skara = {
 hjo = {
 	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
 	define_pop = {	type = peasants	size = 4.785	culture = gutnish	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.133	culture = ice_trolls	religion = merzud }
 }
 tiveden = {
 	define_pop = {	type = clergy	size = 0.007	culture = gutnish	religion = norse }
 	define_pop = {	type = peasants	size = 5.000	culture = gutnish	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.248	culture = merfolk_culture	religion = artaic }
 }
 vartofta = {
 	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
 	define_pop = {	type = peasants	size = 6.762	culture = gutnish	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.221	culture = ice_trolls	religion = merzud }
 }
 utlandet = {
 	define_pop = {	type = clergy	size = 0.007	culture = gutnish	religion = norse }
@@ -301,6 +326,7 @@ lodose = {
 ekholm = {
 	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
 	define_pop = {	type = peasants	size = 7.785	culture = gutnish	religion = norse }
+	define_pop = {	type = tribesmen	size = 2.111	culture = ice_trolls	religion = merzud }
 }
 falkoping = {
 	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
@@ -317,14 +343,15 @@ bogesund = {
 lidkoping = {
 	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
 	define_pop = {	type = peasants	size = 7.715	culture = gutnish	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.199	culture = ice_trolls	religion = merzud }
 }
 skene = {
 	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
 	define_pop = {	type = peasants	size = 4.904	culture = gutnish	religion = norse }
 }
 vaxjo = {
-	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 4.927	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = icelandic	religion = wealdism }
+	define_pop = {	type = peasants	size = 4.927	culture = icelandic	religion = wealdism }
 }
 vallsjo = {
 	define_pop = {	type = clergy	size = 0.006	culture = gutnish	religion = norse }
@@ -332,61 +359,67 @@ vallsjo = {
 }
 vetlanda = {
 	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 4.927	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 3.727	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 1.229	culture = swedish	religion = wealdism }
 }
 albo = {
-	define_pop = {	type = clergy	size = 0.007	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 5.927	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.007	culture = icelandic	religion = wealdism }
+	define_pop = {	type = peasants	size = 5.927	culture = icelandic	religion = wealdism }
 }
 konga = {
-	define_pop = {	type = clergy	size = 0.007	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 5.927	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.007	culture = icelandic	religion = wealdism }
+	define_pop = {	type = peasants	size = 5.927	culture = icelandic	religion = wealdism }
 }
 uppvidinge = {
-	define_pop = {	type = clergy	size = 0.007	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 5.927	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.007	culture = icelandic	religion = wealdism }
+	define_pop = {	type = peasants	size = 3.927	culture = icelandic	religion = wealdism }
+	define_pop = {	type = peasants	size = 1.999	culture = swedish	religion = wealdism }
 }
 ljungby = {
-	define_pop = {	type = clergy	size = 0.007	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 5.950	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.007	culture = icelandic	religion = wealdism }
+	define_pop = {	type = peasants	size = 5.950	culture = icelandic	religion = wealdism }
 }
 trollaborg = {
 	define_pop = {	type = clergy	size = 0.007	culture = gutnish	religion = norse }
 	define_pop = {	type = peasants	size = 4.976	culture = gutnish	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.444	culture = ice_trolls	religion = merzud }
 }
 waestbo = {
 	define_pop = {	type = clergy	size = 0.007	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 4.976	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 3.976	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 1.001	culture = icelandic	religion = wealdism }
 }
 slite = {
-	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 4.427	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = swedish	religion = wealdism }
+	define_pop = {	type = peasants	size = 4.427	culture = swedish	religion = wealdism }
+	define_pop = {	type = tribesmen	size = 0.127	culture = feytouched	religion = artaic }
+	define_pop = {	type = peasants	size = 0.433	culture = forest_gnomes_culture	religion = artaic }
 }
 visby = {
-	define_pop = {	type = nobles	size = 0.011	culture = gutnish	religion = norse }
-	define_pop = {	type = clergy	size = 0.086	culture = gutnish	religion = norse }
-	define_pop = {	type = burghers	size = 2.020	culture = gutnish	religion = norse }
-	define_pop = {	type = burghers	size = 0.730	culture = holsatian	religion = spring_kin }
-	define_pop = {	type = burghers	size = 0.520	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 3.382	culture = gutnish	religion = norse }
+	define_pop = {	type = nobles	size = 0.011	culture = swedish	religion = wealdism }
+	define_pop = {	type = clergy	size = 0.086	culture = swedish	religion = wealdism }
+	define_pop = {	type = burghers	size = 3.220	culture = swedish	religion = wealdism }
+	define_pop = {	type = peasants	size = 3.382	culture = swedish	religion = wealdism }
 }
 hoborg = {
-	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 4.427	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = swedish	religion = wealdism }
+	define_pop = {	type = peasants	size = 4.427	culture = swedish	religion = wealdism }
+	define_pop = {	type = tribesmen	size = 0.111	culture = feytouched	religion = artaic }
+	define_pop = {	type = peasants	size = 0.475	culture = forest_gnomes_culture	religion = artaic }
 }
 dalaborg = {
-	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 4.963	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.005	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.005	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
+	define_pop = {	type = peasants	size = 4.963	culture = norwegian	religion = norse }
+	define_pop = {	type = peasants	size = 0.405	culture = gutnish	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.205	culture = ice_trolls	religion = merzud }
 }
 amal = {
-	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 3.976	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
+	define_pop = {	type = peasants	size = 3.976	culture = norwegian	religion = norse }
 }
 vedbo = {
-	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 2.976	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
+	define_pop = {	type = peasants	size = 2.976	culture = norwegian	religion = norse }
 }
 ribe = {
 	define_pop = {	type = clergy	size = 0.008	culture = danish	religion = wealdism }
@@ -480,38 +513,44 @@ hjorring = {
 roskilde = {
 	define_pop = {	type = nobles	size = 0.021	culture = danish	religion = wealdism }
 	define_pop = {	type = clergy	size = 0.081	culture = danish	religion = wealdism }
-	define_pop = {	type = burghers	size = 1.801	culture = danish	religion = wealdism }
-	define_pop = {	type = peasants	size = 32.754	culture = danish	religion = wealdism }
+	define_pop = {	type = burghers	size = 0.999	culture = danish	religion = wealdism }
+	define_pop = {	type = burghers	size = 0.577	culture = icelandic	religion = wealdism }
+	define_pop = {	type = peasants	size = 17.754	culture = danish	religion = wealdism }
+	define_pop = {	type = peasants	size = 14.022	culture = icelandic	religion = wealdism }
 }
 ringsted = {
 	define_pop = {	type = clergy	size = 0.008	culture = danish	religion = wealdism }
-	define_pop = {	type = peasants	size = 18.056	culture = danish	religion = wealdism }
+	define_pop = {	type = peasants	size = 15.056	culture = icelandic	religion = wealdism }
+	define_pop = {	type = peasants	size = 3.333	culture = danish	religion = wealdism }
 }
 kalundborg = {
 	define_pop = {	type = clergy	size = 0.008	culture = danish	religion = wealdism }
-	define_pop = {	type = peasants	size = 16.396	culture = danish	religion = wealdism }
+	define_pop = {	type = peasants	size = 9.588	culture = icelandic	religion = wealdism }
+	define_pop = {	type = peasants	size = 6.222	culture = danish	religion = wealdism }
 }
 helsingor = {
-	define_pop = {	type = clergy	size = 0.008	culture = danish	religion = wealdism }
-	define_pop = {	type = peasants	size = 31.116	culture = danish	religion = wealdism }
+	define_pop = {	type = clergy	size = 0.008	culture = icelandic	religion = wealdism }
+	define_pop = {	type = peasants	size = 31.116	culture = icelandic	religion = wealdism }
 }
 hammershus = {
 	define_pop = {	type = clergy	size = 0.008	culture = icelandic	religion = wealdism }
 	define_pop = {	type = peasants	size = 3.658	culture = icelandic	religion = wealdism }
 }
 kobenhavn = {
-	define_pop = {	type = nobles	size = 0.021	culture = danish	religion = wealdism }
-	define_pop = {	type = clergy	size = 0.081	culture = danish	religion = wealdism }
-	define_pop = {	type = burghers	size = 1.801	culture = danish	religion = wealdism }
-	define_pop = {	type = peasants	size = 30.298	culture = danish	religion = wealdism }
+	define_pop = {	type = nobles	size = 0.021	culture = icelandic	religion = wealdism }
+	define_pop = {	type = clergy	size = 0.081	culture = icelandic	religion = wealdism }
+	define_pop = {	type = burghers	size = 1.801	culture = icelandic	religion = wealdism }
+	define_pop = {	type = peasants	size = 30.298	culture = icelandic	religion = wealdism }
 }
 slagelse = {
 	define_pop = {	type = clergy	size = 0.008	culture = danish	religion = wealdism }
-	define_pop = {	type = peasants	size = 12.253	culture = danish	religion = wealdism }
+	define_pop = {	type = peasants	size = 12.253	culture = icelandic	religion = wealdism }
+	define_pop = {	type = peasants	size = 1.777	culture = danish	religion = wealdism }
 }
 vordingborg = {
 	define_pop = {	type = clergy	size = 0.008	culture = danish	religion = wealdism }
-	define_pop = {	type = peasants	size = 15.450	culture = danish	religion = wealdism }
+	define_pop = {	type = peasants	size = 10.450	culture = icelandic	religion = wealdism }
+	define_pop = {	type = peasants	size = 5.010	culture = danish	religion = wealdism }
 }
 odense = {
 	define_pop = {	type = nobles	size = 0.013	culture = danish	religion = wealdism }
@@ -521,11 +560,11 @@ odense = {
 }
 navskov = {
 	define_pop = {	type = clergy	size = 0.008	culture = danish	religion = wealdism }
-	define_pop = {	type = peasants	size = 23.856	culture = danish	religion = wealdism }
+	define_pop = {	type = peasants	size = 23.856	culture = icelandic	religion = wealdism }
 }
 falster = {
 	define_pop = {	type = clergy	size = 0.008	culture = danish	religion = wealdism }
-	define_pop = {	type = peasants	size = 10.072	culture = danish	religion = wealdism }
+	define_pop = {	type = peasants	size = 10.072	culture = icelandic	religion = wealdism }
 }
 assens = {
 	define_pop = {	type = clergy	size = 0.008	culture = danish	religion = wealdism }
@@ -560,18 +599,18 @@ husum = {
 	define_pop = {	type = peasants	size = 4.186	culture = danish	religion = wealdism }
 }
 helsingborg = {
-	define_pop = {	type = clergy	size = 0.009	culture = danish	religion = wealdism }
-	define_pop = {	type = peasants	size = 18.809	culture = danish	religion = wealdism }
+	define_pop = {	type = clergy	size = 0.009	culture = icelandic	religion = wealdism }
+	define_pop = {	type = peasants	size = 18.809	culture = icelandic	religion = wealdism }
 }
 lund = {
-	define_pop = {	type = nobles	size = 0.022	culture = danish	religion = wealdism }
-	define_pop = {	type = clergy	size = 0.145	culture = danish	religion = wealdism }
-	define_pop = {	type = burghers	size = 1.073	culture = danish	religion = wealdism }
-	define_pop = {	type = peasants	size = 26.847	culture = danish	religion = wealdism }
+	define_pop = {	type = nobles	size = 0.022	culture = icelandic	religion = wealdism }
+	define_pop = {	type = clergy	size = 0.145	culture = icelandic	religion = wealdism }
+	define_pop = {	type = burghers	size = 1.073	culture = icelandic	religion = wealdism }
+	define_pop = {	type = peasants	size = 26.847	culture = icelandic	religion = wealdism }
 }
 malmo = {
-	define_pop = {	type = clergy	size = 0.008	culture = danish	religion = wealdism }
-	define_pop = {	type = peasants	size = 24.744	culture = danish	religion = wealdism }
+	define_pop = {	type = clergy	size = 0.008	culture = icelandic	religion = wealdism }
+	define_pop = {	type = peasants	size = 24.744	culture = icelandic	religion = wealdism }
 }
 gladsax = {
 	define_pop = {	type = clergy	size = 0.008	culture = danish	religion = wealdism }
@@ -586,272 +625,283 @@ asbo = {
 	define_pop = {	type = peasants	size = 20.527	culture = danish	religion = wealdism }
 }
 varberg = {
-	define_pop = {	type = clergy	size = 0.008	culture = danish	religion = wealdism }
-	define_pop = {	type = peasants	size = 8.762	culture = danish	religion = wealdism }
+	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 8.762	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 0.655	culture = icelandic	religion = wealdism }
 }
 laholm = {
 	define_pop = {	type = clergy	size = 0.009	culture = danish	religion = wealdism }
 	define_pop = {	type = peasants	size = 6.857	culture = danish	religion = wealdism }
 }
 halmstad = {
-	define_pop = {	type = clergy	size = 0.008	culture = danish	religion = wealdism }
-	define_pop = {	type = peasants	size = 9.810	culture = danish	religion = wealdism }
+	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 8.810	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 1.001	culture = icelandic	religion = wealdism }
 }
 kungsbacka = {
-	define_pop = {	type = clergy	size = 0.008	culture = danish	religion = wealdism }
-	define_pop = {	type = peasants	size = 1.139	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 5.738	culture = danish	religion = wealdism }
+	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 1.139	culture = icelandic	religion = wealdism }
+	define_pop = {	type = peasants	size = 5.738	culture = gutnish	religion = norse }
 }
 ronneby = {
-	define_pop = {	type = clergy	size = 0.008	culture = danish	religion = wealdism }
-	define_pop = {	type = peasants	size = 6.880	culture = danish	religion = wealdism }
+	define_pop = {	type = clergy	size = 0.008	culture = icelandic	religion = wealdism }
+	define_pop = {	type = peasants	size = 6.880	culture = icelandic	religion = wealdism }
 }
 bregne = {
-	define_pop = {	type = clergy	size = 0.007	culture = danish	religion = wealdism }
-	define_pop = {	type = peasants	size = 5.976	culture = danish	religion = wealdism }
+	define_pop = {	type = clergy	size = 0.007	culture = swedish	religion = wealdism }
+	define_pop = {	type = peasants	size = 5.976	culture = swedish	religion = wealdism }
 }
 solvesborg = {
-	define_pop = {	type = clergy	size = 0.008	culture = danish	religion = wealdism }
-	define_pop = {	type = peasants	size = 7.856	culture = danish	religion = wealdism }
+	define_pop = {	type = clergy	size = 0.008	culture = icelandic	religion = wealdism }
+	define_pop = {	type = peasants	size = 7.856	culture = icelandic	religion = wealdism }
 }
 hudiksvall = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 2.951	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 2.951	culture = norn_culture	religion = norse }
 }
 alfta = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 1.000	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 1.000	culture = norn_culture	religion = norse }
 }
 soderala = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 3.049	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 3.049	culture = norn_culture	religion = norse }
 }
 hogdal = {
-	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 1.208	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 1.208	culture = norn_culture	religion = norse }
 }
 havero = {
-	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 1.306	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 1.306	culture = norn_culture	religion = norse }
 }
 selanger = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 1.977	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 1.977	culture = norn_culture	religion = norse }
 }
 harnosand = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 1.977	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 1.977	culture = norn_culture	religion = norse }
 }
 solatunum = {
-	define_pop = {	type = clergy	size = 0.018	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.669	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.115	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.018	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 0.669	culture = norn_culture	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.115	culture = kvens	religion = sapmi_shamanism }
 }
 ramsele = {
-	define_pop = {	type = clergy	size = 0.018	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.669	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.115	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.018	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 0.669	culture = norn_culture	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.115	culture = kvens	religion = sapmi_shamanism }
 }
 sjalevad = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 1.000	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 1.000	culture = norn_culture	religion = norse }
 }
 anundsjo = {
-	define_pop = {	type = clergy	size = 0.018	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.669	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.115	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.018	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 0.669	culture = norn_culture	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.115	culture = kvens	religion = sapmi_shamanism }
 }
 grundsunda = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 1.000	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = peasants	size = 1.000	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = peasants	size = 0.311	culture = norn_culture	religion = norse }
 }
 umea = {
-	define_pop = {	type = clergy	size = 0.023	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.840	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.144	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.023	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = peasants	size = 0.840	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = peasants	size = 0.144	culture = norn_culture	religion = norse }
 }
 vindeln = {
-	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.097	culture = gutnish	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.037	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = tribesmen	size = 0.297	culture = kvens	religion = sapmi_shamanism }
 }
 skelleftea = {
-	define_pop = {	type = clergy	size = 0.005	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.243	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.041	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.005	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = peasants	size = 0.243	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.041	culture = feytouched	religion = artaic }
 }
 tornea = {
-	define_pop = {	type = tribesmen	size = 0.331	culture = kvens	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.058	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.331	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.058	culture = sapmi	religion = sapmi_shamanism }
 }
 bygdea = {
-	define_pop = {	type = peasants	size = 0.080	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.013	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.480	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.013	culture = sapmi	religion = sapmi_shamanism }
 }
 pitea = {
-	define_pop = {	type = peasants	size = 0.027	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.057	culture = kvens	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.043	culture = kvens	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.043	culture = sapmi	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.033	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.085	culture = kvens	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.027	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = peasants	size = 0.557	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.043	culture = feytouched	religion = artaic }
+	define_pop = {	type = tribesmen	size = 0.033	culture = merfolk_culture	religion = artaic }
 }
 lulea = {
 	define_pop = {	type = peasants	size = 0.063	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.230	culture = kvens	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.149	culture = kvens	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.149	culture = sapmi	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.076	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.329	culture = kvens	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 3.230	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.149	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.076	culture = feytouched	religion = artaic }
 }
 ranea = {
-	define_pop = {	type = tribesmen	size = 0.082	culture = kvens	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.014	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.082	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.014	culture = sapmi	religion = sapmi_shamanism }
 }
 gratesk = {
-	define_pop = {	type = tribesmen	size = 0.024	culture = sapmi	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.073	culture = kvens	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.024	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = tribesmen	size = 0.173	culture = kvens	religion = sapmi_shamanism }
 }
 hienatiemi = {
-	define_pop = {	type = tribesmen	size = 0.024	culture = sapmi	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.073	culture = kvens	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.024	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.073	culture = kvens	religion = sapmi_shamanism }
 }
 branna = {
-	define_pop = {	type = tribesmen	size = 0.024	culture = sapmi	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.073	culture = kvens	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.024	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.073	culture = kvens	religion = sapmi_shamanism }
 }
 byske = {
-	define_pop = {	type = tribesmen	size = 0.082	culture = kvens	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.014	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.082	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.014	culture = sapmi	religion = sapmi_shamanism }
 }
 bodebyn = {
-	define_pop = {	type = tribesmen	size = 0.082	culture = kvens	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.014	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.082	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.014	culture = sapmi	religion = sapmi_shamanism }
 }
 alvsby = {
-	define_pop = {	type = tribesmen	size = 0.024	culture = sapmi	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.073	culture = kvens	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.024	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = tribesmen	size = 0.173	culture = kvens	religion = sapmi_shamanism }
 }
 kiemi = {
-	define_pop = {	type = tribesmen	size = 0.082	culture = kvens	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.014	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.082	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.014	culture = sapmi	religion = sapmi_shamanism }
 }
 pajala = {
-	define_pop = {	type = tribesmen	size = 0.195	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.195	culture = sapmi	religion = sapmi_shamanism }
 }
 kittila = {
-	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = sapmi_shamanism }
 }
 rovaniemi = {
-	define_pop = {	type = tribesmen	size = 0.024	culture = sapmi	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.073	culture = kvens	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.124	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = peasants	size = 0.373	culture = kvens	religion = sapmi_shamanism }
 }
 simo = {
-	define_pop = {	type = tribesmen	size = 0.082	culture = kvens	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.014	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.082	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.014	culture = sapmi	religion = sapmi_shamanism }
 }
 uleaborg = {
-	define_pop = {	type = peasants	size = 0.006	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.019	culture = kvens	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.014	culture = kvens	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.014	culture = sapmi	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.013	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.027	culture = kvens	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.106	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.719	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.014	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.027	culture = northern_ogres	religion = norse }
 }
 brahestad = {
-	define_pop = {	type = peasants	size = 0.015	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.015	culture = kvens	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.014	culture = kvens	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.014	culture = sapmi	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.017	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.017	culture = kvens	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.065	culture = finnish	religion = norse }
+	define_pop = {	type = peasants	size = 0.515	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.014	culture = sapmi	religion = sapmi_shamanism }
 }
 utajarvi = {
-	define_pop = {	type = tribesmen	size = 0.293	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.293	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = peasants	size = 0.043	culture = northern_ogres	religion = norse }
 }
 siikalatva = {
-	define_pop = {	type = tribesmen	size = 0.391	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.391	culture = sapmi	religion = sapmi_shamanism }
 }
 taivalkoski = {
-	define_pop = {	type = tribesmen	size = 0.195	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.195	culture = sapmi	religion = sapmi_shamanism }
 }
 kuivaniemi = {
-	define_pop = {	type = tribesmen	size = 0.249	culture = kvens	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.043	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.249	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.043	culture = northern_ogres	religion = norse }
 }
 ranua = {
-	define_pop = {	type = tribesmen	size = 0.293	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.293	culture = sapmi	religion = sapmi_shamanism }
 }
 pudasjarvi = {
-	define_pop = {	type = tribesmen	size = 0.586	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.586	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = peasants	size = 0.086	culture = northern_ogres	religion = norse }
 }
 posio = {
-	define_pop = {	type = tribesmen	size = 0.195	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.195	culture = sapmi	religion = sapmi_shamanism }
 }
 asele = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.250	culture = sapmi	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.219	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.334	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.009	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = peasants	size = 0.750	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = peasants	size = 0.219	culture = norn_culture	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.034	culture = northern_ogres	religion = norse }
 }
 lycksele = {
-	define_pop = {	type = tribesmen	size = 0.146	culture = sapmi	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.065	culture = gutnish	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.146	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.065	culture = norn_culture	religion = norse }
 }
 arvidsjaur = {
-	define_pop = {	type = tribesmen	size = 0.292	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.292	culture = kvens	religion = sapmi_shamanism }
 }
 volgsjo = {
-	define_pop = {	type = tribesmen	size = 0.292	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.392	culture = northern_ogres	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.052	culture = kvens	religion = sapmi_shamanism }
 }
 stensele = {
-	define_pop = {	type = tribesmen	size = 0.292	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.322	culture = northern_ogres	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.062	culture = kvens	religion = sapmi_shamanism }
 }
 tarna = {
-	define_pop = {	type = tribesmen	size = 0.292	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.592	culture = northern_ogres	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.311	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.300	culture = goblin_culture	religion = merzud }
 }
 ortrask = {
-	define_pop = {	type = tribesmen	size = 0.244	culture = sapmi	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.048	culture = gutnish	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.244	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.048	culture = norn_culture	religion = norse }
 }
 akkajaur = {
-	define_pop = {	type = tribesmen	size = 0.292	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.292	culture = kvens	religion = sapmi_shamanism }
 }
 arjeplog = {
-	define_pop = {	type = tribesmen	size = 0.292	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.664	culture = northern_ogres	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.050	culture = kvens	religion = sapmi_shamanism }
 }
 silbojock = {
-	define_pop = {	type = tribesmen	size = 0.292	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.799	culture = northern_ogres	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.511	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.214	culture = goblin_culture	religion = merzud }
 }
 sorsele = {
-	define_pop = {	type = tribesmen	size = 0.292	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.492	culture = northern_ogres	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.033	culture = kvens	religion = sapmi_shamanism }
 }
 storavan = {
 }
 uddjaur = {
 }
 socksjock = {
-	define_pop = {	type = tribesmen	size = 0.195	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.195	culture = kvens	religion = sapmi_shamanism }
 }
 jokkmokk = {
-	define_pop = {	type = tribesmen	size = 0.195	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 1.095	culture = northern_ogres	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.105	culture = kvens	religion = sapmi_shamanism }
 }
 kvikkjock = {
-	define_pop = {	type = tribesmen	size = 0.195	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.892	culture = northern_ogres	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.292	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.102	culture = goblin_culture	religion = merzud }
 }
 porjus = {
-	define_pop = {	type = tribesmen	size = 0.195	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.795	culture = northern_ogres	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.101	culture = kvens	religion = sapmi_shamanism }
 }
 gellivaara = {
-	define_pop = {	type = tribesmen	size = 0.292	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.280	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.092	culture = kvens	religion = sapmi_shamanism }
 }
 sarek = {
-	define_pop = {	type = tribesmen	size = 0.292	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.492	culture = northern_ogres	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.401	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.222	culture = goblin_culture	religion = merzud }
 }
 nikkaluokta = {
-	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = sapmi_shamanism }
 }
 kasivarren = {
-	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = sapmi_shamanism }
 }
 torne_trask = {
 }
@@ -860,34 +910,35 @@ vastenjaure = {
 akkajaure = {
 }
 abisko = {
-	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.097	culture = sineigo_domain	religion = megharic }
 }
 raunala = {
-	define_pop = {	type = tribesmen	size = 0.292	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.292	culture = sapmi	religion = sapmi_shamanism }
 }
 mourionska = {
-	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = sapmi_shamanism }
 }
 enontakis = {
-	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = sapmi_shamanism }
 }
 nunnanen = {
-	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = sapmi_shamanism }
 }
 korpilombo = {
-	define_pop = {	type = tribesmen	size = 0.195	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.195	culture = sapmi	religion = sapmi_shamanism }
 }
 juckasjarvi = {
-	define_pop = {	type = tribesmen	size = 0.292	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.292	culture = sapmi	religion = sapmi_shamanism }
 }
 salla = {
-	define_pop = {	type = tribesmen	size = 0.195	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.195	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.045	culture = northern_ogres	religion = norse }
 }
 kemijarvi = {
-	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = sapmi_shamanism }
 }
 korvala = {
-	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = sapmi_shamanism }
 }
 oulujarvi = {
 }
@@ -896,19 +947,20 @@ yli_kitka = {
 muojarvi = {
 }
 enare = {
-	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = sapmi_shamanism }
 }
 sodankyla = {
-	define_pop = {	type = tribesmen	size = 0.195	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.195	culture = sapmi	religion = sapmi_shamanism }
 }
 savukoski = {
-	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.297	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.037	culture = northern_ogres	religion = norse }
 }
 ivalo = {
-	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = sapmi_shamanism }
 }
 utsjoki = {
-	define_pop = {	type = tribesmen	size = 0.195	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.195	culture = sapmi	religion = sapmi_shamanism }
 }
 enare_trask = {
 }
@@ -917,76 +969,74 @@ north_skanderna = {
 lapland_taiga1 = {
 }
 paltamo = {
-	define_pop = {	type = tribesmen	size = 0.293	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.293	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = peasants	size = 0.033	culture = northern_ogres	religion = norse }
 }
 kajana = {
-	define_pop = {	type = tribesmen	size = 0.391	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.391	culture = sapmi	religion = sapmi_shamanism }
 }
 sotkamo = {
-	define_pop = {	type = tribesmen	size = 0.293	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.293	culture = sapmi	religion = sapmi_shamanism }
 }
 kuhmo = {
-	define_pop = {	type = tribesmen	size = 0.097	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.097	culture = sapmi	religion = sapmi_shamanism }
 }
 suomussalmi = {
-	define_pop = {	type = tribesmen	size = 0.293	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.293	culture = sapmi	religion = sapmi_shamanism }
 }
 kuusamo = {
-	define_pop = {	type = tribesmen	size = 0.293	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.293	culture = sapmi	religion = sapmi_shamanism }
 }
 korsholm = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.513	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.488	culture = kvens	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.009	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.713	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.288	culture = kvens	religion = sapmi_shamanism }
 }
 koppo = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.210	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.684	culture = kvens	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.009	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.110	culture = merfolk_culture	religion = artaic }
+	define_pop = {	type = peasants	size = 0.884	culture = finnish	religion = muinaisusko }
 }
 pedersore = {
-	define_pop = {	type = tribesmen	size = 0.048	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.146	culture = kvens	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.048	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.146	culture = kvens	religion = sapmi_shamanism }
 }
 storkyro = {
-	define_pop = {	type = tribesmen	size = 0.146	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.244	culture = kvens	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.146	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.444	culture = finnish	religion = muinaisusko }
 }
 karleby = {
-	define_pop = {	type = peasants	size = 0.026	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.012	culture = kvens	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.021	culture = kvens	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.021	culture = sapmi	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.040	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.020	culture = kvens	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.026	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.312	culture = kvens	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.021	culture = sapmi	religion = sapmi_shamanism }
 }
 kaustby = {
 	define_pop = {	type = tribesmen	size = 0.165	culture = tavastian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.029	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.029	culture = sapmi	religion = sapmi_shamanism }
 }
 lappo = {
-	define_pop = {	type = tribesmen	size = 0.414	culture = tavastian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.073	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.414	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.073	culture = northern_ogres	religion = norse }
 }
 vora = {
-	define_pop = {	type = tribesmen	size = 0.048	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.146	culture = kvens	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.548	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.246	culture = kvens	religion = sapmi_shamanism }
 }
 abo = {
-	define_pop = {	type = nobles	size = 0.011	culture = gutnish	religion = norse }
-	define_pop = {	type = clergy	size = 0.086	culture = gutnish	religion = norse }
-	define_pop = {	type = burghers	size = 1.074	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 7.667	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 1.251	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = nobles	size = 0.011	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.086	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = burghers	size = 1.074	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 7.667	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 1.251	culture = gutnish	religion = norse }
 }
 nystad = {
-	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 2.837	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 4.937	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.008	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.837	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 6.937	culture = finnish	religion = muinaisusko }
 }
 poytis = {
-	define_pop = {	type = clergy	size = 0.009	culture = finnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.977	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.977	culture = northern_ogres	religion = norse }
 	define_pop = {	type = peasants	size = 3.943	culture = finnish	religion = muinaisusko }
 }
 sauvo = {
@@ -995,169 +1045,172 @@ sauvo = {
 	define_pop = {	type = peasants	size = 5.445	culture = finnish	religion = muinaisusko }
 }
 helsinge = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 1.000	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 2.931	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.009	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.200	culture = merfolk_culture	religion = artaic }
+	define_pop = {	type = peasants	size = 3.931	culture = finnish	religion = muinaisusko }
 }
 ekenas = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 1.977	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 3.909	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.009	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = nobles	size = 0.007	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.777	culture = estonian	religion = votian_religion }
+	define_pop = {	type = peasants	size = 7.909	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.209	culture = merfolk_culture	religion = artaic }
+	define_pop = {	type = tribesmen	size = 0.091	culture = feytouched	religion = artaic }
 }
 sjundea = {
-	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 1.254	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 3.676	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.008	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.254	culture = merfolk_culture	religion = artaic }
+	define_pop = {	type = peasants	size = 4.676	culture = finnish	religion = muinaisusko }
 }
 porvoo = {
-	define_pop = {	type = clergy	size = 0.009	culture = tavastian	religion = norse }
-	define_pop = {	type = peasants	size = 2.955	culture = tavastian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.975	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 3.855	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.175	culture = merfolk_culture	religion = artaic }
 }
 liljendal = {
-	define_pop = {	type = clergy	size = 0.009	culture = tavastian	religion = norse }
-	define_pop = {	type = peasants	size = 0.353	culture = tavastian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.063	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.452	culture = tavastian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.131	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.853	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.063	culture = estonian	religion = votian_religion }
+	define_pop = {	type = tribesmen	size = 0.131	culture = feytouched	religion = artaic }
 }
 ikalis = {
-	define_pop = {	type = clergy	size = 0.009	culture = tavastian	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = tavastian	religion = muinaisusko }
 	define_pop = {	type = peasants	size = 1.476	culture = tavastian	religion = muinaisusko }
 }
 raumo = {
-	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 1.338	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 2.616	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.008	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.338	culture = feytouched	religion = norse }
+	define_pop = {	type = peasants	size = 3.616	culture = finnish	religion = muinaisusko }
 }
 bjorneborg = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.977	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 1.486	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.009	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.177	culture = northern_ogres	religion = norse }
+	define_pop = {	type = peasants	size = 2.486	culture = finnish	religion = muinaisusko }
 }
 hvittis = {
-	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 2.978	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.008	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 2.978	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.178	culture = northern_ogres	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.078	culture = feytouched	religion = artaic }
 }
 sastmola = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.513	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 1.466	culture = kvens	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.009	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.513	culture = merfolk_culture	religion = artaic }
+	define_pop = {	type = peasants	size = 1.466	culture = finnish	religion = muinaisusko }
 }
 birkala = {
-	define_pop = {	type = clergy	size = 0.009	culture = tavastian	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = tavastian	religion = muinaisusko }
 	define_pop = {	type = peasants	size = 1.099	culture = tavastian	religion = muinaisusko }
 }
 sastamala = {
-	define_pop = {	type = clergy	size = 0.009	culture = tavastian	religion = norse }
-	define_pop = {	type = peasants	size = 2.273	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.009	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 2.273	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.273	culture = northern_ogres	religion = norse }
 }
 orivesi = {
-	define_pop = {	type = tribesmen	size = 0.581	culture = tavastian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.102	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.581	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.102	culture = northern_ogres	religion = norse }
 }
 nasisalki = {
 }
 hollola = {
-	define_pop = {	type = clergy	size = 0.009	culture = tavastian	religion = norse }
-	define_pop = {	type = peasants	size = 0.828	culture = tavastian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.039	culture = finnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 1.150	culture = tavastian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.057	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.009	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 1.828	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.739	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.150	culture = merfolk_culture	religion = artaic }
+	define_pop = {	type = tribesmen	size = 0.057	culture = feytouched	religion = artaic }
 }
 lohja = {
-	define_pop = {	type = clergy	size = 0.008	culture = finnish	religion = norse }
-	define_pop = {	type = peasants	size = 1.072	culture = finnish	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 2.350	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.008	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 3.372	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.350	culture = feytouched	religion = artaic }
 }
 tavastehus = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.943	culture = tavastian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.062	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 1.891	culture = tavastian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.083	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 2.943	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.462	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.391	culture = merfolk_culture	religion = artaic }
+	define_pop = {	type = tribesmen	size = 0.083	culture = feytouched	religion = artaic }
 }
 janakkala = {
-	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.047	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.612	culture = tavastian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.081	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 2.331	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.008	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.747	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 3.412	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.081	culture = merfolk_culture	religion = artaic }
 }
 forssa = {
-	define_pop = {	type = clergy	size = 0.008	culture = tavastian	religion = norse }
-	define_pop = {	type = peasants	size = 2.098	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.008	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 2.098	culture = finnish	religion = muinaisusko }
 }
 itis = {
-	define_pop = {	type = tribesmen	size = 0.997	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.997	culture = tavastian	religion = muinaisusko }
 }
 jyvaskyla = {
-	define_pop = {	type = tribesmen	size = 0.847	culture = tavastian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.149	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.847	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.149	culture = northern_ogres	religion = norse }
 }
 jamsa = {
-	define_pop = {	type = clergy	size = 0.009	culture = tavastian	religion = norse }
-	define_pop = {	type = peasants	size = 0.871	culture = tavastian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.042	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.985	culture = tavastian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.088	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.009	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 1.871	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.242	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.188	culture = merfolk_culture	religion = artaic }
 }
 saarijarvi = {
-	define_pop = {	type = tribesmen	size = 0.847	culture = tavastian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.149	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.847	culture = tavastian	religion = muinaisusko }
 }
 viitasaari = {
-	define_pop = {	type = tribesmen	size = 0.165	culture = tavastian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.029	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.265	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.029	culture = sapmi	religion = sapmi_shamanism }
 }
 laukas = {
-	define_pop = {	type = tribesmen	size = 0.847	culture = tavastian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.149	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.847	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.149	culture = savonian	religion = muin }
 }
 sysma = {
-	define_pop = {	type = tribesmen	size = 0.997	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.997	culture = tavastian	religion = muinaisusko }
 }
 paijanne = {
 }
 jaasjarvi = {
 }
 mikkeli = {
-	define_pop = {	type = tribesmen	size = 0.249	culture = savonian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.043	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.249	culture = savonian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.043	culture = merfolk_culture	religion = artaic }
 }
 olofsborg = {
-	define_pop = {	type = tribesmen	size = 0.847	culture = savonian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.149	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 2.847	culture = savonian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.149	culture = merfolk_culture	religion = artaic }
 }
 heinola = {
-	define_pop = {	type = tribesmen	size = 0.997	culture = savonian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.997	culture = savonian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.107	culture = merfolk_culture	religion = artaic }
 }
 kangasniemi = {
-	define_pop = {	type = tribesmen	size = 0.332	culture = savonian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.058	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.332	culture = savonian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.058	culture = merfolk_culture	religion = artaic }
 }
 ristiina = {
-	define_pop = {	type = tribesmen	size = 0.997	culture = savonian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.997	culture = savonian	religion = muinaisusko }
 }
 joroinen = {
-	define_pop = {	type = tribesmen	size = 0.165	culture = savonian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.029	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.641	culture = savonian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.029	culture = merfolk_culture	religion = artaic }
 }
 kuopio = {
-	define_pop = {	type = tribesmen	size = 0.165	culture = savonian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.029	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 1.165	culture = savonian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.029	culture = feytouched	religion = artaic }
 }
 idensalmi = {
-	define_pop = {	type = tribesmen	size = 0.165	culture = savonian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.029	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.865	culture = savonian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.029	culture = feytouched	religion = artaic }
 }
 rautavaara = {
-	define_pop = {	type = tribesmen	size = 0.165	culture = savonian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.029	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.469	culture = savonian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.029	culture = merfolk_culture	religion = artaic }
 }
 savonranta = {
-	define_pop = {	type = tribesmen	size = 0.082	culture = savonian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.014	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.382	culture = savonian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.014	culture = merfolk_culture	religion = artaic }
 }
 pihlajavesi = {
 }
@@ -1168,8 +1221,8 @@ puula = {
 kyyvesi = {
 }
 kymi_fi = {
-	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 2.978	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.008	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 2.978	culture = finnish	religion = muinaisusko }
 }
 vyborg = {
 	define_pop = {	type = clergy	size = 0.009	culture = ingrian	religion = votian_religion }
@@ -1179,25 +1232,24 @@ vyborg = {
 	define_pop = {	type = tribesmen	size = 0.542	culture = water_genasi	religion = artaic }
 }
 villmanstrand = {
-	define_pop = {	type = clergy	size = 0.009	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.354	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.647	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.009	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.354	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.647	culture = karelian	religion = muinaisusko }
 }
 veckelax = {
-	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = karelian	religion = muinaisusko }
 	define_pop = {	type = peasants	size = 0.874	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.083	culture = gutnish	religion = norse }
-	define_pop = {	type = tribesmen	size = 1.039	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.099	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 1.039	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.099	culture = feytouched	religion = artaic }
 }
 elimaki = {
-	define_pop = {	type = tribesmen	size = 0.215	culture = tavastian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.801	culture = tavastian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.215	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.801	culture = finnish	religion = muinaisusko }
 }
 vederlax = {
-	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
-	define_pop = {	type = peasants	size = 0.807	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 1.192	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.008	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.807	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 1.192	culture = karelian	religion = muinaisusko }
 }
 valkeasaari = {
 	define_pop = {	type = clergy	size = 0.008	culture = ingrian	religion = votian_religion }
@@ -1221,10 +1273,9 @@ heinjoki = {
 	define_pop = {	type = tribesmen	size = 0.096	culture = earth_genasi	religion = artaic }
 }
 jaskis = {
-	define_pop = {	type = peasants	size = 0.102	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.218	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.116	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.294	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.818	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.116	culture = water_genasi	religion = artaic }
+	define_pop = {	type = tribesmen	size = 0.094	culture = feytouched	religion = artaic }
 }
 pyhajarvi = {
 }
@@ -1233,32 +1284,34 @@ puruvesi = {
 saima = {
 }
 konghalla = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 9.024	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 5.024	culture = gutnish	religion = norse }
+	define_pop = {	type = peasants	size = 3.111	culture = norwegian	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.131	culture = ice_trolls	religion = merzud }
 }
 uddevalla = {
 	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
 	define_pop = {	type = peasants	size = 4.150	culture = norwegian	religion = norse }
 }
 stromstad = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 7.387	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = peasants	size = 5.387	culture = sineigo_domain	religion = megharic }
 }
 hornborg = {
 	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 5.749	culture = norwegian	religion = norse }
+	define_pop = {	type = peasants	size = 9.749	culture = norwegian	religion = norse }
 }
 borg = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 11.480	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = peasants	size = 6.480	culture = sineigo_domain	religion = megharic }
 }
 halden = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 2.474	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = peasants	size = 2.474	culture = sineigo_domain	religion = megharic }
 }
 moss = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 9.843	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = peasants	size = 5.843	culture = sineigo_domain	religion = megharic }
 }
 trogstad = {
 	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
@@ -1267,12 +1320,15 @@ trogstad = {
 tonsberg = {
 	define_pop = {	type = nobles	size = 0.009	culture = norwegian	religion = norse }
 	define_pop = {	type = clergy	size = 0.237	culture = norwegian	religion = norse }
-	define_pop = {	type = burghers	size = 0.900	culture = norwegian	religion = norse }
+	define_pop = {	type = burghers	size = 0.200	culture = norwegian	religion = norse }
+	define_pop = {	type = burghers	size = 0.700	culture = dhwerkin_clan	religion = all_hammer_creed }
 	define_pop = {	type = peasants	size = 16.628	culture = norwegian	religion = norse }
+	define_pop = {	type = peasants	size = 0.628	culture = merfolk_culture	religion = artaic }
 }
 skien = {
 	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
 	define_pop = {	type = peasants	size = 7.387	culture = norwegian	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.387	culture = merfolk_culture	religion = artaic }
 }
 sande = {
 	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
@@ -1281,39 +1337,44 @@ sande = {
 grenland = {
 	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
 	define_pop = {	type = peasants	size = 0.843	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.172	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.256	culture = norwegian	religion = norse }
+	define_pop = {	type = peasants	size = 0.172	culture = northern_ogres	religion = norse }
+	define_pop = {	type = peasants	size = 0.656	culture = dhwerkin_clan	religion = all_hammer_creed }
 }
 stavanger = {
-	define_pop = {	type = nobles	size = 0.009	culture = norwegian	religion = norse }
-	define_pop = {	type = clergy	size = 0.073	culture = norwegian	religion = norse }
-	define_pop = {	type = burghers	size = 0.900	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 7.560	culture = norwegian	religion = norse }
+	define_pop = {	type = nobles	size = 0.009	culture = norwegian	religion = merzud }
+	define_pop = {	type = clergy	size = 0.073	culture = norwegian	religion = merzud }
+	define_pop = {	type = burghers	size = 0.311	culture = norwegian	religion = merzud }
+	define_pop = {	type = slaves	size = 6.560	culture = norwegian	religion = norse }
+	define_pop = {	type = peasants	size = 1.444	culture = norwegian	religion = merzud }
 }
 ryfylke = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 3.948	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = slaves	size = 3.348	culture = norwegian	religion = norse }
+	define_pop = {	type = peasants	size = 0.633	culture = norwegian	religion = merzud }
 }
 suledal = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 3.129	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = peasants	size = 3.129	culture = norwegian	religion = merzud }
 }
 haugalandet = {
-	define_pop = {	type = nobles	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 4.931	culture = norwegian	religion = norse }
+	define_pop = {	type = nobles	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = peasants	size = 4.931	culture = norwegian	religion = merzud }
 }
 jaeren = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 4.931	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = slaves	size = 4.931	culture = norwegian	religion = norse }
+	define_pop = {	type = peasants	size = 0.493	culture = norwegian	religion = merzud }
 }
 flekkefjord = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 4.112	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = slaves	size = 4.112	culture = norwegian	religion = norse }
+	define_pop = {	type = peasants	size = 0.310	culture = norwegian	religion = merzud }
 }
 sirudal = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 1.657	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = slaves	size = 1.657	culture = norwegian	religion = norse }
+	define_pop = {	type = peasants	size = 0.399	culture = norwegian	religion = merzud }
 }
 otredal = {
 	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
@@ -1322,131 +1383,159 @@ otredal = {
 lindesnes = {
 	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
 	define_pop = {	type = peasants	size = 4.112	culture = norwegian	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.411	culture = merfolk_culture	religion = artaic }
 }
 oddernes = {
 	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
 	define_pop = {	type = peasants	size = 3.293	culture = norwegian	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.393	culture = merfolk_culture	religion = artaic }
 }
 oyestad = {
 	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
 	define_pop = {	type = peasants	size = 2.474	culture = norwegian	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.274	culture = merfolk_culture	religion = artaic }
 }
 sondeled = {
 	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
 	define_pop = {	type = peasants	size = 3.293	culture = norwegian	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.193	culture = ulcos_culture	religion = shiruqha_religion }
 }
 amli = {
 	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
 	define_pop = {	type = peasants	size = 0.818	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.241	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.347	culture = norwegian	religion = norse }
+	define_pop = {	type = peasants	size = 0.241	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.347	culture = northern_ogres	religion = norse }
 }
 kongsberg = {
 	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 8.205	culture = norwegian	religion = norse }
+	define_pop = {	type = peasants	size = 6.205	culture = norwegian	religion = norse }
+	define_pop = {	type = peasants	size = 1.111	culture = dhwerkin_clan	religion = all_hammer_creed }
 }
 ringerike = {
 	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
 	define_pop = {	type = peasants	size = 4.931	culture = norwegian	religion = norse }
 }
 hallingdal = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.585	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = northern_ogres	religion = norse }
+	define_pop = {	type = peasants	size = 1.585	culture = northern_ogres	religion = norse }
 }
 numedal = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.257	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = northern_ogres	religion = norse }
+	define_pop = {	type = peasants	size = 1.257	culture = northern_ogres	religion = norse }
 }
 sigdal = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 2.147	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = northern_ogres religion = norse }
+	define_pop = {	type = peasants	size = 2.147	culture = northern_ogres religion = norse }
 }
 bragernes = {
 	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
 	define_pop = {	type = peasants	size = 10.662	culture = norwegian	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.662	culture = merfolk_culture	religion = artaic }
 }
 flesberg = {
 	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
 	define_pop = {	type = peasants	size = 4.112	culture = norwegian	religion = norse }
+	define_pop = {	type = peasants	size = 0.557	culture = dhwerkin_clan	religion = all_hammer_creed }
 }
 bergen = {
-	define_pop = {	type = nobles	size = 0.009	culture = norwegian	religion = norse }
-	define_pop = {	type = clergy	size = 0.073	culture = norwegian	religion = norse }
-	define_pop = {	type = burghers	size = 0.900	culture = hanseatic	religion = wealdism }
-	define_pop = {	type = peasants	size = 0.960	culture = hanseatic	religion = wealdism }
-	define_pop = {	type = peasants	size = 10.081	culture = norwegian	religion = norse }
+	define_pop = {	type = nobles	size = 0.009	culture = norwegian	religion = merzud }
+	define_pop = {	type = clergy	size = 0.073	culture = norwegian	religion = merzud }
+	define_pop = {	type = burghers	size = 0.900	culture = norwegian	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.960	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.260	culture = ice_trolls	religion = merzud }
+	define_pop = {	type = peasants	size = 10.081	culture = norwegian	religion = merzud }
 }
 fana = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 5.749	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = peasants	size = 5.749	culture = norwegian	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.311	culture = ice_trolls	religion = merzud }
 }
 kvinnherad = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 2.474	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = peasants	size = 2.474	culture = norwegian	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.200	culture = merfolk_culture	religion = artaic }
 }
 ullensvang = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 3.293	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = peasants	size = 3.293	culture = norwegian	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.103	culture = merfolk_culture	religion = artaic }
 }
 moster = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 5.749	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = peasants	size = 5.749	culture = norwegian	religion = merzud }
+	define_pop = {	type = tribesmen	size = 1.290	culture = ice_trolls	religion = merzud }
 }
 eidfjord = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.339	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = peasants	size = 0.339	culture = norwegian	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.311	culture = northern_ogres	religion = merzud }
 }
 nordhordland = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 5.749	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = peasants	size = 5.749	culture = norwegian	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.374	culture = ice_trolls	religion = merzud }
 }
 voss = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 7.387	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = peasants	size = 7.387	culture = norwegian	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.374	culture = northern_ogres	religion = merzud }
 }
 hardangervidda = {
 }
 eid = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 1.656	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = peasants	size = 1.656	culture = norwegian	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.311	culture = goblin_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.099	culture = ice_trolls	religion = merzud }
 }
 stryn = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 1.656	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = peasants	size = 1.656	culture = norwegian	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.211	culture = goblin_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.167	culture = orkiz_culture	religion = merzud }
 }
 sunnfjord = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 3.293	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = peasants	size = 3.293	culture = norwegian	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.411	culture = goblin_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.299	culture = ice_trolls	religion = merzud }
 }
 sogndal = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 2.474	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = peasants	size = 2.474	culture = norwegian	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.174	culture = merfolk_culture	religion = artaic }
 }
 aurland = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 2.046	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = peasants	size = 2.046	culture = norwegian	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.106	culture = merfolk_culture	religion = artaic }
 }
 norway_wasteland_c = {
 }
 vik = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 1.883	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = peasants	size = 1.883	culture = norwegian	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.084	culture = merfolk_culture	religion = artaic }
 }
 laerdal = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 1.678	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = peasants	size = 1.678	culture = norwegian	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.164	culture = merfolk_culture	religion = artaic }
 }
 jotunheim = {
 }
 oslo = {
 	define_pop = {	type = nobles	size = 0.034	culture = norwegian	religion = norse }
 	define_pop = {	type = clergy	size = 0.081	culture = norwegian	religion = norse }
-	define_pop = {	type = burghers	size = 1.719	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 17.368	culture = norwegian	religion = norse }
+	define_pop = {	type = burghers	size = 0.719	culture = norwegian	religion = norse }
+	define_pop = {	type = burghers	size = 1.319	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = peasants	size = 16.368	culture = norwegian	religion = norse }
+	define_pop = {	type = peasants	size = 3.001	culture = sineigo_domain	religion = megharic }
 }
 ski = {
 	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
 	define_pop = {	type = peasants	size = 9.024	culture = norwegian	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.324	culture = merfolk_culture	religion = artaic }
 }
 eidsvoll = {
 	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
@@ -1459,23 +1548,25 @@ vardal = {
 lillehammer = {
 	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
 	define_pop = {	type = peasants	size = 1.657	culture = norwegian	religion = norse }
+	define_pop = {	type = peasants	size = 0.357	culture = dhwerkin_clan	religion = all_hammer_creed }
 }
 valdres = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 1.739	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = peasants	size = 1.739	culture = dhwerkin_clan	religion = all_hammer_creed }
 }
 otta = {
-	define_pop = {	type = peasants	size = 0.084	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.014	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.684	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.014	culture = sineigo_domain	religion = megharic }
 }
 imsdalen = {
-	define_pop = {	type = clergy	size = 0.002	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.153	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.026	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.002	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = peasants	size = 0.953	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.026	culture = sineigo_domain	religion = megharic }
 }
 hedmarksvidda = {
 	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
 	define_pop = {	type = peasants	size = 1.002	culture = norwegian	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.302	culture = feytouched	religion = artaic }
 }
 norway_wasteland_b = {
 }
@@ -1483,6 +1574,7 @@ hamar = {
 	define_pop = {	type = nobles	size = 0.009	culture = norwegian	religion = norse }
 	define_pop = {	type = clergy	size = 0.073	culture = norwegian	religion = norse }
 	define_pop = {	type = burghers	size = 0.900	culture = norwegian	religion = norse }
+	define_pop = {	type = burghers	size = 0.657	culture = dhwerkin_clan	religion = all_hammer_creed }
 	define_pop = {	type = peasants	size = 4.285	culture = norwegian	religion = norse }
 }
 kongsvinger = {
@@ -1490,205 +1582,214 @@ kongsvinger = {
 	define_pop = {	type = peasants	size = 3.293	culture = norwegian	religion = norse }
 }
 elverum = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.839	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = peasants	size = 4.839	culture = sineigo_domain	religion = megharic }
 }
 glommadal = {
 	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
 	define_pop = {	type = peasants	size = 1.657	culture = norwegian	religion = norse }
 }
 trysil = {
-	define_pop = {	type = peasants	size = 0.084	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.014	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 1.084	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = peasants	size = 0.214	culture = norwegian	religion = norse }
 }
 amot = {
-	define_pop = {	type = clergy	size = 0.002	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.153	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.026	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.002	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = peasants	size = 0.153	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.026	culture = sineigo_domain	religion = megharic }
 }
 tynset = {
-	define_pop = {	type = clergy	size = 0.004	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.220	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.037	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.004	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = peasants	size = 0.220	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.037	culture = sineigo_domain	religion = megharic }
 }
 mjosa = {
 }
 norway_wasteland_a = {
 }
 nidaros = {
-	define_pop = {	type = nobles	size = 0.007	culture = norwegian	religion = norse }
-	define_pop = {	type = clergy	size = 0.236	culture = norwegian	religion = norse }
-	define_pop = {	type = burghers	size = 0.898	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 8.400	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 1.680	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = nobles	size = 0.007	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = clergy	size = 0.236	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = peasants	size = 8.900	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 1.680	culture = ice_trolls	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.680	culture = goblin_culture	religion = merzud }
 }
 roros = {
-	define_pop = {	type = clergy	size = 0.023	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.841	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.145	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.023	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = peasants	size = 0.841	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.145	culture = goblin_culture	religion = merzud }
 }
 stjordal = {
-	define_pop = {	type = clergy	size = 0.129	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 4.590	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.791	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.129	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = peasants	size = 4.590	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.791	culture = goblin_culture	religion = merzud }
 }
 oppdal = {
-	define_pop = {	type = clergy	size = 0.019	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.705	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.121	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.019	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = peasants	size = 0.705	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.121	culture = sineigo_domain	religion = megharic }
 }
 orkdal = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 6.159	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = peasants	size = 6.159	culture = orkiz_culture	religion = merzud }
 }
 skaun = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 9.024	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = peasants	size = 9.024	culture = orkiz_culture	religion = merzud }
 }
 storen = {
-	define_pop = {	type = clergy	size = 0.077	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 2.749	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.474	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.077	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = peasants	size = 2.749	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.474	culture = goblin_culture	religion = merzud }
 }
 holtalen = {
-	define_pop = {	type = clergy	size = 0.046	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 1.658	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.285	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.046	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = peasants	size = 1.658	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.285	culture = goblin_culture	religion = merzud }
 }
 meraker = {
-	define_pop = {	type = clergy	size = 0.029	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 1.046	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.180	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.029	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = peasants	size = 1.046	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.180	culture = goblin_culture	religion = merzud }
 }
 alvdal = {
-	define_pop = {	type = clergy	size = 0.004	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.220	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.037	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.004	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = peasants	size = 0.720	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.337	culture = sineigo_domain	religion = megharic }
 }
 levanger = {
-	define_pop = {	type = clergy	size = 0.212	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 7.522	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 1.296	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.212	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = peasants	size = 7.522	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 1.296	culture = goblin_culture	religion = merzud }
 }
 namdal = {
-	define_pop = {	type = clergy	size = 0.019	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.705	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.121	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.019	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = peasants	size = 0.705	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.121	culture = goblin_culture	religion = merzud }
 }
 orland = {
-	define_pop = {	type = clergy	size = 0.251	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 8.886	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 1.532	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.251	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = peasants	size = 8.886	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.532	culture = goblin_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 1.532	culture = ice_trolls	religion = merzud }
 }
 snasa = {
-	define_pop = {	type = clergy	size = 0.015	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.562	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.096	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.015	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = peasants	size = 0.562	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.196	culture = goblin_culture	religion = merzud }
 }
 lierne = {
-	define_pop = {	type = clergy	size = 0.009	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.357	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.061	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.009	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = peasants	size = 0.357	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.161	culture = goblin_culture	religion = merzud }
 }
 steinkjer = {
-	define_pop = {	type = clergy	size = 0.011	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.425	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.073	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.011	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = peasants	size = 0.425	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.173	culture = goblin_culture	religion = merzud }
 }
 molde = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 3.293	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = peasants	size = 2.093	culture = norwegian	religion = merzud }
+	define_pop = {	type = tribesmen	size = 1.111	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.231	culture = ice_trolls	religion = merzud }
 }
 fosna = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 2.474	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = peasants	size = 2.474	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.474	culture = ice_trolls	religion = merzud }
 }
 sunndal = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 1.657	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = peasants	size = 1.657	culture = dhwerkin_clan	religion = all_hammer_creed }
 }
 rauma = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 2.474	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = peasants	size = 2.474	culture = norwegian	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.411	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.131	culture = ice_trolls	religion = merzud }
 }
 sunnmore = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 2.474	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = peasants	size = 2.474	culture = norwegian	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.577	culture = goblin_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.231	culture = ice_trolls	religion = merzud }
 }
 borgund = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.839	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = peasants	size = 0.839	culture = norwegian	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.239	culture = ice_trolls	religion = merzud }
 }
 stordal = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 1.657	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = merzud }
+	define_pop = {	type = peasants	size = 1.657	culture = norwegian	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.431	culture = orkiz_culture	religion = merzud }
 }
 tofte = {
-	define_pop = {	type = clergy	size = 0.021	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.756	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.130	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.021	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = peasants	size = 0.756	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.130	culture = sineigo_domain	religion = megharic }
 }
 troms = {
-	define_pop = {	type = clergy	size = 0.006	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.149	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.026	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.006	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = peasants	size = 1.149	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = tribesmen	size = 0.026	culture = sapmi	religion = sapmi_shamanism }
 }
 trondenes = {
-	define_pop = {	type = clergy	size = 0.002	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.153	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.026	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.002	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = peasants	size = 0.153	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = tribesmen	size = 0.026	culture = sapmi	religion = sapmi_shamanism }
 }
 senja = {
-	define_pop = {	type = peasants	size = 0.084	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.014	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.084	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = tribesmen	size = 0.014	culture = sapmi	religion = sapmi_shamanism }
 }
 bardodalen = {
-	define_pop = {	type = clergy	size = 0.002	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.083	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.014	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.002	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = peasants	size = 0.083	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = tribesmen	size = 0.014	culture = sapmi	religion = sapmi_shamanism }
 }
 raisa = {
-	define_pop = {	type = clergy	size = 0.006	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.079	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.096	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.006	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = peasants	size = 0.279	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = tribesmen	size = 0.096	culture = sapmi	religion = sapmi_shamanism }
 }
 hammerdal = {
-	define_pop = {	type = clergy	size = 0.023	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.840	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.144	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.023	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 0.840	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 0.144	culture = dhwerkin_clan	religion = all_hammer_creed }
 }
 offerdal = {
-	define_pop = {	type = clergy	size = 0.023	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.840	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.144	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.023	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 0.840	culture = norn_culture	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.144	culture = ice_trolls	religion = merzud }
 }
 berg = {
-	define_pop = {	type = clergy	size = 0.026	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.921	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.158	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.026	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 0.921	culture = norn_culture	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.158	culture = ice_tiefling	religion = megharic }
 }
 froso = {
-	define_pop = {	type = clergy	size = 0.023	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.840	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.144	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.023	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 1.840	culture = norn_culture	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.144	culture = ice_tiefling	religion = megharic }
 }
 ragunda = {
-	define_pop = {	type = clergy	size = 0.023	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.840	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.144	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.023	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 0.840	culture = norn_culture	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.144	culture = ice_tiefling	religion = megharic }
 }
 sveg = {
-	define_pop = {	type = peasants	size = 0.100	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.017	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.217	culture = norn_culture	religion = norse }
 }
 hede = {
-	define_pop = {	type = peasants	size = 0.100	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.017	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.160	culture = norn_culture	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.017	culture = ice_trolls	religion = merzud }
 }
 oviken = {
-	define_pop = {	type = clergy	size = 0.023	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.840	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.144	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.023	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 0.840	culture = norn_culture	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.144	culture = ice_trolls	religion = merzud }
 }
 storsjon = {
 }
@@ -1697,157 +1798,149 @@ s_jamtland_wasteland = {
 n_jamtland_wasteland = {
 }
 bodo = {
-	define_pop = {	type = clergy	size = 0.011	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.425	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.073	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.011	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = peasants	size = 0.425	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.073	culture = northern_ogres	religion = norse }
 }
 birndal = {
-	define_pop = {	type = clergy	size = 0.004	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.220	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.037	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.004	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = peasants	size = 0.220	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.037	culture = goblin_culture	religion = merzud }
 }
 hattfjelldal = {
-	define_pop = {	type = tribesmen	size = 0.163	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.333	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.126	culture = goblin_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.034	culture = northern_ogres	religion = norse }
 }
 rana = {
-	define_pop = {	type = clergy	size = 0.002	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.135	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.023	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.002	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = peasants	size = 0.435	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.135	culture = goblin_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.023	culture = northern_ogres	religion = norse }
 }
 alstahaug = {
-	define_pop = {	type = clergy	size = 0.017	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.630	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.108	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.017	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = peasants	size = 0.630	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.108	culture = northern_ogres	religion = norse }
 }
 gildeskal = {
-	define_pop = {	type = clergy	size = 0.002	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.153	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.026	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.009	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = peasants	size = 0.953	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.026	culture = northern_ogres	religion = norse }
 }
 steigen = {
-	define_pop = {	type = clergy	size = 0.004	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.220	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.037	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.004	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = peasants	size = 0.220	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.037	culture = northern_ogres	religion = norse }
 }
 langenes = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.094	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = peasants	size = 0.094	culture = sineigo_domain	religion = megharic }
 }
 lofotr = {
-	define_pop = {	type = clergy	size = 0.008	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.839	culture = norwegian	religion = norse }
+	define_pop = {	type = clergy	size = 0.008	culture = sineigo_domain	religion = megharic }
+	define_pop = {	type = peasants	size = 0.839	culture = sineigo_domain	religion = megharic }
 }
 hamaroy = {
-	define_pop = {	type = clergy	size = 0.007	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.288	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.049	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.007	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = peasants	size = 0.288	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.049	culture = sineigo_domain	religion = megharic }
 }
 ofoti = {
-	define_pop = {	type = clergy	size = 0.011	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.425	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.073	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.011	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = peasants	size = 0.425	culture = dhwerkin_clan	religion = all_hammer_creed }
+	define_pop = {	type = tribesmen	size = 0.073	culture = sineigo_domain	religion = megharic }
 }
 skanderna = {
 }
 kautokeino = {
-	define_pop = {	type = tribesmen	size = 0.081	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.081	culture = sapmi	religion = sapmi_shamanism }
 }
 varanger = {
-	define_pop = {	type = clergy	size = 0.002	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.019	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.077	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.002	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = peasants	size = 0.019	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.077	culture = ice_trolls	religion = merzud }
 }
 vardo = {
-	define_pop = {	type = clergy	size = 0.019	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.135	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.315	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.019	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = peasants	size = 0.135	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.715	culture = ice_trolls	religion = merzud }
 }
 deatnu = {
-	define_pop = {	type = clergy	size = 0.006	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.050	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.117	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.006	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = peasants	size = 0.050	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.117	culture = ice_trolls	religion = merzud }
 }
 porsanger = {
-	define_pop = {	type = clergy	size = 0.006	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.080	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.094	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.006	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = peasants	size = 0.080	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.094	culture = ice_trolls	religion = merzud }
 }
 karasjok = {
-	define_pop = {	type = tribesmen	size = 0.081	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.081	culture = sapmi	religion = sapmi_shamanism }
 }
 hammerfest = {
-	define_pop = {	type = clergy	size = 0.006	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.080	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.094	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.006	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = peasants	size = 0.080	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.094	culture = sineigo_domain	religion = megharic }
 }
 alta = {
-	define_pop = {	type = clergy	size = 0.002	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.011	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.084	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.002	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = peasants	size = 0.011	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.084	culture = sineigo_domain religion = megharic }
 }
 kirkenes = {
-	define_pop = {	type = clergy	size = 0.004	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.020	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.083	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.004	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = peasants	size = 0.020	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.083	culture = ice_trolls	religion = merzud }
 }
 lebesby = {
-	define_pop = {	type = clergy	size = 0.002	culture = norwegian	religion = norse }
-	define_pop = {	type = peasants	size = 0.024	culture = norwegian	religion = norse }
-	define_pop = {	type = tribesmen	size = 0.056	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.002	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = peasants	size = 0.024	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.056	culture = ice_trolls	religion = merzud }
 }
 olonets = {
 	define_pop = {	type = peasants	size = 0.309	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.306	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.418	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 1.106	culture = vepsian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.098	culture = merfolk_culture	religion = artaic }
 }
 kinerma = {
-	define_pop = {	type = peasants	size = 0.298	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.274	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.426	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 1.098	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.374	culture = vepsian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.126	culture = merfolk_culture	religion = artaic }
 }
 kondpoga = {
-	define_pop = {	type = clergy	size = 0.017	culture = novgorodian	religion = winter_kin }
-	define_pop = {	type = peasants	size = 0.014	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.050	culture = novgorodian	religion = winter_kin }
-	define_pop = {	type = peasants	size = 0.107	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.017	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 1.314	culture = karelian	religion = muinaisusko }
 	define_pop = {	type = peasants	size = 0.122	culture = vepsian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.025	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.110	culture = novgorodian	religion = winter_kin }
-	define_pop = {	type = tribesmen	size = 0.133	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.239	culture = vepsian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.025	culture = water_genasi	religion = artaic }
+	define_pop = {	type = tribesmen	size = 0.110	culture = feytouched	religion = artaic }
 }
 ostrechiny = {
-	define_pop = {	type = peasants	size = 0.247	culture = novgorodian	religion = winter_kin }
-	define_pop = {	type = peasants	size = 0.258	culture = vepsian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.491	culture = vepsian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.958	culture = vepsian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.191	culture = feytouched	religion = artaic }
 }
 pryazha = {
-	define_pop = {	type = peasants	size = 0.298	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.798	culture = vepsian	religion = muinaisusko }
 	define_pop = {	type = peasants	size = 0.215	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.485	culture = karelian	religion = muinaisusko }
 }
 shuya_karelia = {
-	define_pop = {	type = clergy	size = 0.026	culture = novgorodian	religion = winter_kin }
-	define_pop = {	type = peasants	size = 0.029	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.104	culture = novgorodian	religion = winter_kin }
-	define_pop = {	type = peasants	size = 0.114	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.216	culture = vepsian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.030	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.135	culture = novgorodian	religion = winter_kin }
-	define_pop = {	type = tribesmen	size = 0.246	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.325	culture = vepsian	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.026	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.214	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.916	culture = vepsian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.030	culture = merfolk_culture	religion = artaic }
+	define_pop = {	type = tribesmen	size = 0.035	culture = feytouched	religion = artaic }
 }
 shyoltozero = {
-	define_pop = {	type = peasants	size = 0.154	culture = novgorodian	religion = winter_kin }
-	define_pop = {	type = peasants	size = 0.267	culture = vepsian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.609	culture = vepsian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.154	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.967	culture = vepsian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.109	culture = merfolk_culture	religion = artaic }
 }
 vazhiny = {
-	define_pop = {	type = clergy	size = 0.011	culture = novgorodian	religion = winter_kin }
+	define_pop = {	type = clergy	size = 0.011	culture = karelian	religion = muinaisusko }
 	define_pop = {	type = peasants	size = 0.078	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.258	culture = novgorodian	religion = winter_kin }
-	define_pop = {	type = peasants	size = 0.259	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.425	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.959	culture = vepsian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.125	culture = feytouched	religion = artaic }
 }
 lake_konchozero = {
 }
@@ -1866,61 +1959,47 @@ lake_syamozero = {
 lake_vedlozero = {
 }
 repola = {
-	define_pop = {	type = tribesmen	size = 0.530	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.093	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.530	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.093	culture = sapmi	religion = sapmi_shamanism }
 }
 karhumagi = {
-	define_pop = {	type = clergy	size = 0.002	culture = novgorodian	religion = winter_kin }
-	define_pop = {	type = peasants	size = 0.017	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.025	culture = novgorodian	religion = winter_kin }
-	define_pop = {	type = peasants	size = 0.098	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.002	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.317	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.025	culture = pomor	religion = winter_kin }
 	define_pop = {	type = peasants	size = 0.043	culture = vepsian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.028	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.044	culture = novgorodian	religion = winter_kin }
-	define_pop = {	type = tribesmen	size = 0.114	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.096	culture = vepsian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.028	culture = water_genasi	religion = artaic }
+	define_pop = {	type = tribesmen	size = 0.044	culture = merfolk_culture	religion = artaic }
 }
 kizhi = {
-	define_pop = {	type = peasants	size = 0.013	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.018	culture = novgorodian	religion = winter_kin }
-	define_pop = {	type = peasants	size = 0.080	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.313	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.080	culture = pomor	religion = winter_kin }
 	define_pop = {	type = peasants	size = 0.060	culture = vepsian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.028	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.042	culture = novgorodian	religion = winter_kin }
-	define_pop = {	type = tribesmen	size = 0.109	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.065	culture = vepsian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.128	culture = merfolk_culture	religion = artaic }
 }
 lindjarvi = {
-	define_pop = {	type = peasants	size = 0.022	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.042	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.028	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.077	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.322	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.028	culture = feytouched	religion = artaic }
 }
 nadvoitsy = {
-	define_pop = {	type = peasants	size = 0.009	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.068	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.016	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.085	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.069	culture = pomor	religion = winter_kin }
+	define_pop = {	type = peasants	size = 0.268	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.016	culture = merfolk_culture	religion = artaic }
 }
 pieninka = {
-	define_pop = {	type = tribesmen	size = 0.500	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.500	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.090	culture = sapmi	religion = sapmi_shamanism }
 }
 puatane = {
-	define_pop = {	type = peasants	size = 0.009	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.051	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.014	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.087	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.209	culture = karelian	religion = muinaisusko }
 }
 sellinkyla = {
-	define_pop = {	type = peasants	size = 0.012	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.151	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.037	culture = sapmi	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.020	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.212	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.037	culture = water_genasi	religion = artaic }
+	define_pop = {	type = tribesmen	size = 0.020	culture = feytouched	religion = artaic }
 }
 semcojarvi = {
-	define_pop = {	type = peasants	size = 0.016	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.042	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.053	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.216	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.053	culture = feytouched	religion = artaic }
 }
 lake_gimoly = {
 }
@@ -1933,33 +2012,36 @@ lake_tulos = {
 lake_zegoserskoje = {
 }
 rukajarvi = {
-	define_pop = {	type = tribesmen	size = 0.280	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.280	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.080	culture = sapmi	religion = sapmi_shamanism }
 }
 jyskyjarvi = {
-	define_pop = {	type = tribesmen	size = 0.400	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.400	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.040	culture = merfolk_culture	religion = artaic }
 }
 kiestinki = {
-	define_pop = {	type = tribesmen	size = 0.434	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.434	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.074	culture = merfolk_culture	religion = artaic }
 }
 ontajarvi = {
-	define_pop = {	type = peasants	size = 0.014	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.193	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.048	culture = sapmi	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.027	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.314	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.048	culture = sapmi	religion = sapmi_shamanism }
 }
 paanajarvi = {
-	define_pop = {	type = tribesmen	size = 0.769	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.769	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.069	culture = merfolk_culture	religion = artaic }
 }
 suikujarvi = {
 	define_pop = {	type = tribesmen	size = 0.282	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.049	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.049	culture = sapmi	religion = sapmi_shamanism }
 }
 tunkuo = {
 	define_pop = {	type = tribesmen	size = 0.242	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.042	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.042	culture = sapmi	religion = sapmi_shamanism }
 }
 uhtuo = {
-	define_pop = {	type = tribesmen	size = 0.500	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.500	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.050	culture = merfolk_culture	religion = artaic }
 }
 lake_bolshoye_rovkulskoye = {
 }
@@ -2000,19 +2082,16 @@ karelia_taiga1 = {
 karelia_taiga2 = {
 }
 korela = {
-	define_pop = {	type = clergy	size = 0.012	culture = novgorodian	religion = winter_kin }
-	define_pop = {	type = peasants	size = 0.019	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.047	culture = novgorodian	religion = winter_kin }
-	define_pop = {	type = peasants	size = 0.154	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.024	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.094	culture = novgorodian	religion = winter_kin }
-	define_pop = {	type = tribesmen	size = 0.219	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = clergy	size = 0.012	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 1.119	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.047	culture = finnish	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.154	culture = ingrian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.024	culture = merfolk_culture	religion = artaic }
+	define_pop = {	type = tribesmen	size = 0.094	culture = feytouched	religion = artaic }
+	define_pop = {	type = tribesmen	size = 0.219	culture = water_genasi	religion = artaic }
 }
 kurkijoki = {
-	define_pop = {	type = peasants	size = 0.141	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.372	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.193	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.411	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 1.541	culture = karelian	religion = muinaisusko }
 }
 konevets = {
 	define_pop = {	type = clergy	size = 0.009	culture = ingrian	religion = votian_religion }
@@ -2022,51 +2101,47 @@ konevets = {
 	define_pop = {	type = tribesmen	size = 0.162	culture = merfolk_culture	religion = artaic }
 }
 joensuu = {
-	define_pop = {	type = tribesmen	size = 0.867	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.153	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.867	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.153	culture = sapmi	religion = sapmi_shamanism }
 }
 sordavala = {
-	define_pop = {	type = peasants	size = 0.070	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.154	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.096	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.237	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 2.137	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.154	culture = vepsian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.096	culture = merfolk_culture	religion = artaic }
+	define_pop = {	type = peasants	size = 0.237	culture = meghar_tiefling	religion = artaic }
 }
 vartsila = {
 	define_pop = {	type = tribesmen	size = 1.416	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.249	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.149	culture = savonian	religion = muinaisusko }
 }
 ilomantsi = {
-	define_pop = {	type = tribesmen	size = 0.867	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.153	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.967	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.053	culture = savonian	religion = muinaisusko }
 }
 lieksa = {
 	define_pop = {	type = tribesmen	size = 0.425	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.075	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.075	culture = sapmi	religion = sapmi_shamanism }
 }
 juuka = {
-	define_pop = {	type = tribesmen	size = 0.708	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.124	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.708	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.124	culture = sapmi	religion = sapmi_shamanism }
 }
 salmi = {
-	define_pop = {	type = peasants	size = 0.063	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.123	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.085	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.226	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.563	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.085	culture = merfolk_culture	religion = artaic }
 }
 loimola = {
-	define_pop = {	type = peasants	size = 0.014	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.029	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.014	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.040	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.314	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.014	culture = merfolk_culture	religion = artaic }
 }
 mohko = {
 	define_pop = {	type = tribesmen	size = 0.255	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.045	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.045	culture = sapmi	religion = sapmi_shamanism }
 }
 suojarvi = {
-	define_pop = {	type = peasants	size = 0.299	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = peasants	size = 0.231	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.468	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.999	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.031	culture = vepsian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.068	culture = feytouched	religion = artaic }
 }
 yanis_jarvi = {
 }
@@ -2085,55 +2160,60 @@ viinijarvi = {
 koitere = {
 }
 nurmes = {
-	define_pop = {	type = tribesmen	size = 0.283	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.049	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.283	culture = karelian	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.049	culture = sapmi	religion = sapmi_shamanism }
 }
 lake_ladoga = {
 }
 kem = {
 	define_pop = {	type = tribesmen	size = 0.282	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.049	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.049	culture = sapmi	religion = sapmi_shamanism }
 }
 keret = {
-	define_pop = {	type = tribesmen	size = 0.400	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.400	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.050	culture = merfolk_culture	religion = artaic }
 }
 kovda = {
-	define_pop = {	type = tribesmen	size = 0.383	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.383	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.053	culture = merfolk_culture	religion = artaic }
 }
 kriitina = {
-	define_pop = {	type = tribesmen	size = 0.453	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.453	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.053	culture = merfolk_culture	religion = artaic }
 }
 saarijoki = {
 	define_pop = {	type = tribesmen	size = 0.171	culture = karelian	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.030	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.030	culture = sapmi	religion = sapmi_shamanism }
 }
 lake_lindozero = {
 }
 lake_vygozero = {
 }
 kola = {
-	define_pop = {	type = tribesmen	size = 0.111	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 9.411	culture = orkiz_culture	religion = merzud }
 }
 dalniye_zelentsy = {
-	define_pop = {	type = tribesmen	size = 0.400	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.300	culture = orkiz_culture	religion = merzud }
 }
 kiltina = {
-	define_pop = {	type = tribesmen	size = 0.222	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.222	culture = orkiz_culture	religion = merzud }
 }
 luujarvi = {
-	define_pop = {	type = tribesmen	size = 0.285	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.285	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.085	culture = northern_ogres	religion = merzud }
 }
 maaselka = {
-	define_pop = {	type = tribesmen	size = 0.166	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.466	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.166	culture = northern_ogres	religion = merzud }
 }
 ponoi = {
-	define_pop = {	type = tribesmen	size = 0.333	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.333	culture = orkiz_culture	religion = merzud }
 }
 semiostrov = {
-	define_pop = {	type = tribesmen	size = 0.285	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.285	culture = orkiz_culture	religion = merzud }
 }
 svyatoy_nos = {
-	define_pop = {	type = tribesmen	size = 0.333	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.333	culture = orkiz_culture	religion = merzud }
 }
 lake_chudzjavr = {
 }
@@ -2150,31 +2230,32 @@ kola_taiga = {
 lapland_taiga4 = {
 }
 umba = {
-	define_pop = {	type = tribesmen	size = 0.416	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.416	culture = orkiz_culture	religion = merzud }
 }
 kantalahti = {
-	define_pop = {	type = tribesmen	size = 0.454	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 2.454	culture = orkiz_culture	religion = merzud }
 }
 kashkarantsy = {
-	define_pop = {	type = tribesmen	size = 0.088	culture = sapmi	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.022	culture = pomor	religion = winter_kin }
+	define_pop = {	type = tribesmen	size = 0.022	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = peasants	size = 0.088	culture = pomor	religion = winter_kin }
 }
 olenitsa = {
-	define_pop = {	type = tribesmen	size = 0.200	culture = sapmi	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.050	culture = pomor	religion = winter_kin }
+	define_pop = {	type = peasants	size = 0.200	culture = pomor	religion = winter_kin }
+	define_pop = {	type = tribesmen	size = 0.050	culture = sapmi	religion = sapmi_shamanism }
 }
 pyalitsa = {
-	define_pop = {	type = tribesmen	size = 0.285	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.285	culture = pomor	religion = winter_kin }
 }
 raivke = {
-	define_pop = {	type = tribesmen	size = 0.285	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.285	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = tribesmen	size = 0.055	culture = merfolk_culture	religion = artaic }
 }
 tetrino = {
-	define_pop = {	type = tribesmen	size = 0.100	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = peasants	size = 0.100	culture = pomor	religion = winter_kin }
 }
 varzuga = {
-	define_pop = {	type = tribesmen	size = 0.084	culture = sapmi	religion = muinaisusko }
-	define_pop = {	type = tribesmen	size = 0.020	culture = pomor	religion = winter_kin }
+	define_pop = {	type = tribesmen	size = 0.020	culture = sapmi	religion = sapmi_shamanism }
+	define_pop = {	type = peasants	size = 0.084	culture = pomor	religion = winter_kin }
 }
 lake_imandra = {
 }
@@ -2187,28 +2268,30 @@ lake_kolvitskoye = {
 lake_sergozero = {
 }
 pechenga = {
-	define_pop = {	type = tribesmen	size = 0.363	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.063	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.363	culture = ice_trolls	religion = merzud }
 }
 akkala = {
-	define_pop = {	type = tribesmen	size = 0.250	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.250	culture = orkiz_culture	religion = merzud }
 }
 alakurti = {
-	define_pop = {	type = tribesmen	size = 0.250	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.250	culture = sapmi	religion = sapmi_shamanism }
 }
 koliskoj = {
-	define_pop = {	type = tribesmen	size = 0.166	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.666	culture = orkiz_culture	religion = merzud }
 }
 mootka = {
-	define_pop = {	type = tribesmen	size = 0.312	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.312	culture = orkiz_culture	religion = merzud }
 }
 nuorttijarvi = {
-	define_pop = {	type = tribesmen	size = 0.166	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.366	culture = orkiz_culture	religion = merzud }
 }
 prirechnyi = {
-	define_pop = {	type = tribesmen	size = 0.176	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.876	culture = orkiz_culture	religion = merzud }
+	define_pop = {	type = tribesmen	size = 0.176	culture = ice_trolls	religion = merzud }
 }
 suonikyla = {
-	define_pop = {	type = tribesmen	size = 0.102	culture = sapmi	religion = muinaisusko }
+	define_pop = {	type = tribesmen	size = 0.102	culture = sapmi	religion = sapmi_shamanism }
 }
 lapland_taiga2 = {
 }
@@ -7106,23 +7189,23 @@ fannichs = {
 }
 dornoch = {
 	define_pop = {	type = clergy	size = 0.060	culture = highland	religion = circle_irish }
-	define_pop = {	type = peasants	size = 0.498	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 0.498	culture = highland	religion = circle_irish }
 	define_pop = {	type = tribesmen	size = 3.769	culture = highland	religion = circle_irish }
 }
 durness = {
 	define_pop = {	type = nobles	size = 0.012	culture = highland	religion = circle_irish }
 	define_pop = {	type = nobles	size = 0.001	culture = scottish	religion = circle_irish }
 	define_pop = {	type = clergy	size = 0.011	culture = highland	religion = circle_irish }
-	define_pop = {	type = peasants	size = 0.373	culture = norn_culture	religion = norse }
+	define_pop = {	type = peasants	size = 0.373	culture = highland	religion = circle_irish }
 	define_pop = {	type = tribesmen	size = 1.381	culture = highland	religion = circle_irish }
 }
 tongue = {
 	define_pop = {	type = tribesmen	size = 0.843	culture = highland	religion = circle_irish }
-	define_pop = {	type = tribesmen	size = 0.630	culture = norn_culture	religion = norse }
+	define_pop = {	type = tribesmen	size = 0.630	culture = highland	religion = circle_irish }
 }
 thurso = {
-	define_pop = {	type = clergy	size = 0.011	culture = norn_culture	religion = norse }
-	define_pop = {	type = peasants	size = 2.171	culture = norn_culture	religion = norse }
+	define_pop = {	type = clergy	size = 0.011	culture = highland	religion = circle_irish }
+	define_pop = {	type = peasants	size = 2.171	culture = highland	religion = circle_irish }
 	define_pop = {	type = tribesmen	size = 0.747	culture = highland	religion = circle_irish }
 }
 ben_klibreck = {
@@ -24377,6 +24460,7 @@ priluky = {
 }
 solovetsky = {
 	define_pop = {	type = peasants	size = 0.234	culture = pomor	religion = winter_kin }
+	define_pop = {	type = tribesmen	size = 0.211	culture = merfolk_culture	religion = artaic }
 }
 maloshuyka = {
 	define_pop = {	type = peasants	size = 0.051	culture = novgorodian	religion = winter_kin }

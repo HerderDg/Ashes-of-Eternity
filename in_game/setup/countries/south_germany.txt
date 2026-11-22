@@ -664,12 +664,6 @@ KIR = {
     religion_definition = wotanism
 }
 
-NEL = {
-    color = rgb { 180 140 190 }
-    culture_definition = high_alemannic
-    religion_definition = norse
-}
-
 TUB = {
     color = rgb { 210 170 120 }
     culture_definition = rhine_alemannic

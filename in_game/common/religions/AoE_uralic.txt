@@ -1,0 +1,117 @@
+﻿
+muinaisusko = { 
+	color = map_tavastian
+	group = uralic_group
+
+	religious_aspects = 1
+	
+	definition_modifier = {
+        global_wild_game_output_modifier = 0.1		
+        land_morale_attrition_cost = -0.001
+	}
+
+	tags = {
+		folk_european_gfx pagan_gfx permic_coa_gfx
+	}
+}
+
+sapmi_shamanism = { 
+	color = map_sapmi
+	group = uralic_group
+
+	religious_aspects = 1
+	
+	definition_modifier = {
+		expand_rgo_forestry_cost_modifier = -0.2
+        global_wild_game_output_modifier = 0.1		
+	}
+
+	tags = {
+		folk_european_gfx pagan_gfx permic_coa_gfx
+	}
+}
+
+
+votian_religion = {
+    color = map_votian
+    group = uralic_group
+
+	religious_aspects = 1
+    
+    definition_modifier = {
+		global_defensive = 0.1
+		global_pop_food_consumption = -0.1
+    }
+    
+    opinions = {
+    }
+
+	tags = {
+		folk_european_gfx pagan_gfx permic_coa_gfx
+	}
+}
+
+
+mari_paganism = { #https://en.wikipedia.org/wiki/Mari_religion
+	color = religion_mari
+	group = uralic_group
+
+	religious_aspects = 1
+	
+	definition_modifier = {
+        global_wild_game_output_modifier = 0.1		
+        global_defensive = 0.1
+	}
+
+	tags = {
+		folk_european_gfx pagan_gfx permic_coa_gfx
+	}
+}
+
+udmurt_paganism = { 
+	color = religion_udmurt
+	group = uralic_group
+
+	religious_aspects = 1
+	
+	definition_modifier = {
+        global_wild_game_output_modifier = 0.1		
+		global_pop_food_consumption = -0.1
+	}
+	
+	tags = {
+		folk_european_gfx pagan_gfx permic_coa_gfx
+	}	
+}
+
+komi_paganism = { 
+	color = religion_komi
+	group = uralic_group
+
+	religious_aspects = 1
+	
+	definition_modifier = {
+		land_morale_attrition_cost = -0.001	
+		expand_rgo_forestry_cost_modifier = -0.2
+	}
+
+	tags = {
+		folk_european_gfx pagan_gfx permic_coa_gfx
+	}
+}
+
+samoyedic_paganism = { 
+	color = religion_samoyedic
+	group = uralic_group
+
+	religious_aspects = 1
+	
+	definition_modifier = {
+		army_initiative = 0.2
+        global_wild_game_output_modifier = 0.1	
+	}
+
+	tags = {
+		folk_european_gfx pagan_gfx
+	}
+}

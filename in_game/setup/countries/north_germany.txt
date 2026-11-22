@@ -169,13 +169,6 @@ HTR = {
 	religion_definition = wotanism
 }
 
-SLV = {
-	color = hsv360 { 2 80 95 }
-	
-	culture_definition = danish
-	religion_definition = wealdism
-}
-
 HNB = {
 	color = rgb { 234 193 53 }
 	
@@ -280,13 +273,6 @@ MKL = {
 	religion_definition = spring_kin
 }
 
-RZB = {
-	color = rgb { 255 249 116 }
-
-	culture_definition = norwegian
-	religion_definition = norse
-}
-
 RST = {
 	color = rgb { 255 225 196 }
 
@@ -332,13 +318,6 @@ HBS = {
 
 	culture_definition = saxon
 	religion_definition = spring_kin
-}
-
-BBG = {
-	color = rgb { 75 39 97 }
-
-	culture_definition = swedish
-	religion_definition = norse
 }
 
 ANH = {
@@ -405,20 +384,6 @@ FLD = {
 	religion_definition = wotanism
 }
 
-SHS = {
-	color = rgb { 198 210 222 }
-
-	culture_definition = norwegian
-	religion_definition = norse
-}
-
-NHS = {
-	color = rgb { 200 200 62 }
-
-	culture_definition = norwegian
-	religion_definition = norse
-}
-
 MLH = {
 	color = rgb { 155 170 136 }
 
@@ -463,13 +428,6 @@ ZIG = {
 
 	culture_definition = rhine_franconian
 	religion_definition = wotanism
-}
-
-HNA = {
-	color = rgb { 205 186 214 }
-
-	culture_definition = norwegian
-	religion_definition = norse
 }
 
 BUD = {
@@ -664,13 +622,6 @@ ANB = {
 	religion_definition = wotanism
 }
 
-LPP = {
-	color = rgb { 21 83 149 }
-
-	culture_definition = swedish
-	religion_definition = norse
-}
-
 HOX = {
 	color = rgb { 244 193 37 }
 
@@ -760,25 +711,11 @@ SCB = {
 	religion_definition = wotanism
 }
 
-HOY = {
-	color = rgb { 239 239 78 }
-
-	culture_definition = norwegian
-	religion_definition = norse
-}
-
 NIE = {
 	color = rgb { 239 78 239 }
 
 	culture_definition = angrian
 	religion_definition = wotanism
-}
-
-DPH = {
-	color = rgb { 80 110 54 }
-
-	culture_definition = norwegian
-	religion_definition = norse
 }
 
 VRD = {

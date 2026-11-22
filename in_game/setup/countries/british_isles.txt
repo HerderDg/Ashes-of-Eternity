@@ -465,13 +465,7 @@ POS = {
 	culture_definition = welsh
 	religion_definition = circle_brythonic
 }
-EWY = {
-	color = hsv360 { 30 85 95 }
-	color2 = hsv { 0 0 0.38 }
 
-	culture_definition = danish
-	religion_definition = wealdism
-}
 CMS = {
 	color = hsv360 { 95 75 95 }
 	color2 = hsv { 0 0 0.38 }
@@ -548,8 +542,8 @@ ORK = {
 	color = map_norn
 	color2 = rgb { 16 41 202 }
 
-	culture_definition = norn_culture
-	religion_definition = norse
+	culture_definition = orkiz_culture
+	religion_definition = merzud
 }
 MOY = {
 	color = map_highland

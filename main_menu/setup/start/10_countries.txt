@@ -18,6 +18,7 @@ countries = {
 	SWE = {
 		own_control_core = {
 			visby hoborg slite oland
+			bregne kalmar handbord sevede tjust 
 		}
 
 		include = "expl_scandinavia"
@@ -30,47 +31,7 @@ countries = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 
-			ruler = swe_magnus_eriksson
-			consort = swe_blanka
-
-			ruler_term = { character = swe_erik_vii start_date = 970.1.1 end_date = 995.1.1 regnal_number = 7 }
-			ruler_term = { character = swe_olof_i start_date = 995.1.1 end_date = 1022.1.1 regnal_number = 1 }
-			ruler_term = { character = swe_anund_jacob start_date = 1022.1.1 end_date = 1050.1.1 regnal_number = 1 }
-			ruler_term = { character = swe_emund start_date = 1050.1.1 end_date = 1060.1.1 regnal_number = 1 }
-
-			ruler_term = { character = swe_stenkil start_date = 1060.1.1 end_date = 1066.1.1 regnal_number = 1 }
-			ruler_term = { character = swe_halsten start_date = 1066.1.1 end_date = 1068.1.1 regnal_number = 1 }
-			ruler_term = { character = swe_anund_garderike start_date = 1068.1.1 end_date = 1076.1.1 regnal_number = 2 }
-			ruler_term = { character = swe_haakon_the_red start_date = 1076.1.1 end_date = 1078.1.1 regnal_number = 1 }
-			ruler_term = { character = swe_inge_elder start_date = 1079.1.1 end_date = 1083.1.1 regnal_number = 1 }
-			ruler_term = { character = swe_erik_viii start_date = 1083.1.1 end_date = 1084.1.1 regnal_number = 8 }
-			ruler_term = { character = swe_inge_elder start_date = 1084.1.1 end_date = 1110.1.1 regnal_number = 1 }
-			ruler_term = { character = swe_philip start_date = 1110.1.1 end_date = 1118.1.1 regnal_number = 1 }
-			ruler_term = { character = swe_inge_younger start_date = 1118.1.1 end_date = 1125.1.1 regnal_number = 2 }
-			ruler_term = { character = swe_magnus_i start_date = 1125.1.1 end_date = 1130.1.1 regnal_number = 1 }
-			ruler_term = { character = swe_sverker_elder start_date = 1130.1.1 end_date = 1156.12.25 regnal_number = 1 }
-			ruler_term = { character = swe_erik_ix_the_holy start_date = 1157.1.1 end_date = 1160.5.18 regnal_number = 9 }
-			ruler_term = { character = swe_magnus_ii start_date = 1160.5.18 end_date = 1161.1.1 regnal_number = 2 }
-			ruler_term = { character = swe_charles_vii start_date = 1161.1.1 end_date = 1167.4.12 regnal_number = 7 }
-			ruler_term = { character = swe_canute_i start_date = 1167.4.12 end_date = 1196.1.1 regnal_number = 1 }
-			ruler_term = { character = swe_sverker_younger start_date = 1196.1.1 end_date = 1208.1.1 regnal_number = 2 }
-			ruler_term = { character = swe_erik_x start_date = 1208.1.1 end_date = 1216.1.1 regnal_number = 10 }
-			ruler_term = { character = swe_john start_date = 1216.1.1 end_date = 1222.3.10 regnal_number = 1 }
-			ruler_term = { character = swe_erik_xi start_date = 1222.3.10 end_date = 1229.1.1 regnal_number = 11 }
-			ruler_term = { character = swe_canute_ii start_date = 1229.1.1 end_date = 1234.1.1 regnal_number = 2 }
-			ruler_term = { character = swe_erik_xi start_date = 1234.1.1 end_date = 1250.2.2 regnal_number = 11 }
-
-			ruler_term = { character = swe_valdemar_birgersson start_date = 1250.2.2 end_date = 1275.7.22 regnal_number = 3	}
-			ruler_term = { character = swe_magnus_ladulas start_date = 1275.7.22 end_date = 1290.12.18 regnal_number = 3	}
-			ruler_term = { character = swe_birger_magnusson start_date = 1290.12.18 end_date = 1319.1.1 regnal_number = 2	}
-			ruler_term = { character = swe_magnus_eriksson start_date = 1319.7.8 regnal_number = 4	}
-
-			regnal_numbers = {
-				name_john = 2
-				name_birger = 2
-				name_eric = 11
-				name_charles = 7
-			}
+			ruler = random
 
 			laws = {
 				marriage_law = monogamous_marriage
@@ -118,12 +79,7 @@ countries = {
 
 		}
 
-		capital = stockholm
-		dynasty = bjalbo_atten_dynasty
-		dynasty = aspenas_atten_dynasty
-
-		accepted_cultures = { finnish gutnish }
-		tolerated_cultures = { tavastian karelian kvens }
+		capital = visby
 	}
 
 	DAN = {
@@ -132,12 +88,10 @@ countries = {
 			lund malmo gladsax
 			asbo osby solvesborg
 
-			kalmar ronneby bregne konga handbord uppvidinge vaxjo albo ljungby laholm
+			ronneby konga uppvidinge vaxjo albo ljungby laholm
 		}
 
 		capital = lund
-		dynasty = estrid_dynasty
-		court_language = low_german_dialect
 
 		country_rank = rank_kingdom
 
@@ -145,75 +99,7 @@ countries = {
 		
 
 		government = {
-			ruler_term = { character = dan_gorm_the_old start_date = 936.1.1 end_date = 963.1.1 regnal_number = 1 }
-			ruler_term = { character = dan_harald_bluetooth start_date = 963.1.1 end_date = 986.11.1 regnal_number = 1 }
-			ruler_term = { character = eng_sweyn_forkbeard start_date = 986.11.1 end_date = 1014.2.3 regnal_number = 1 }
-			ruler_term = { character = dan_harald_ii start_date = 1014.2.3 end_date = 1018.1.1 regnal_number = 2 }
-			ruler_term = { character = eng_cnut_the_great start_date = 1018.1.1 end_date = 1035.11.12 regnal_number = 2 }
-			ruler_term = { character = eng_harthacnute start_date = 1035.11.12 end_date = 1042.6.8 regnal_number = 3 }
-			ruler_term = { character = dan_magnus_fairhair start_date = 1042.6.8 end_date = 1047.10.25 regnal_number = 1 }
-			ruler_term = { character = dan_sweyn_estridsson start_date = 1047.10.25 end_date = 1076.4.28 regnal_number = 2 }
-			ruler_term = { character = dan_harald_iii start_date = 1076.4.28 end_date = 1080.4.17 regnal_number = 3 }
-			ruler_term = { character = dan_canute_iv start_date = 1080.4.17 end_date = 1086.7.10 regnal_number = 4 }
-			ruler_term = { character = dan_olaf_hunger start_date = 1086.7.10 end_date = 1095.8.18 regnal_number = 1 }
-			ruler_term = { character = dan_erik_i start_date = 1095.8.18 end_date = 1103.7.10 regnal_number = 1 }
-			ruler_term = { character = dan_niels start_date = 1104.1.1 end_date = 1134.6.25 regnal_number = 1 }
-			ruler_term = { character = dan_erik_ii start_date = 1134.6.25 end_date = 1137.9.18 regnal_number = 2 }
-			ruler_term = { character = dan_erik_iii start_date = 1137.9.18 end_date = 1146.5.1 regnal_number = 3 }
-			ruler_term = {
-				character = dan_sweyn_iii start_date = 1146.5.1 end_date = 1154.1.1 regnal_number = 3
-				character = dan_canute_v start_date = 1146.5.1 end_date = 1154.1.1 regnal_number = 5
-			}
-			ruler_term = {
-				character = dan_sweyn_iii start_date = 1154.1.1 end_date = 1157.10.23 regnal_number = 3
-				character = dan_canute_v start_date = 1154.1.1 end_date = 1157.10.23 regnal_number = 5
-				character = dan_valdemar_i start_date = 1154.1.1 end_date = 1157.10.23 regnal_number = 1
-			}
-
-			ruler_term = { character = dan_valdemar_i start_date = 1157.10.23 end_date = 1182.5.12 regnal_number = 1 }
-			ruler_term = { character = dan_canute_vi start_date = 1182.5.12 end_date = 1202.11.12 regnal_number = 6 }
-			ruler_term = { character = dan_valdemar_ii start_date = 1202.11.12 end_date = 1215.1.1 regnal_number = 2 }
-			ruler_term = {
-				character = dan_valdemar_ii start_date = 1215.1.1 end_date = 1231.11.28 regnal_number = 2
-				character = dan_valdemar_the_young start_date = 1215.1.1 end_date = 1231.11.28 regnal_number = 3
-			}
-
-			ruler_term = { character = dan_valdemar_ii start_date = 1231.11.28 end_date = 1232.5.30 regnal_number = 2 }
-
-			ruler_term = {
-				character = dan_valdemar_ii start_date = 1232.5.30 end_date = 1241.3.28 regnal_number = 2
-				character = dan_erik_iv start_date = 1232.5.30 end_date = 1241.3.28 regnal_number = 4
-			}
-
-			ruler_term = { character = dan_abel start_date = 1250.8.10 end_date = 1252.6.29 regnal_number = 1 }
-			ruler_term = { character = dan_christopher_i start_date = 1252.12.25 end_date = 1259.5.29 regnal_number = 1 }
-			ruler_term = { character = dan_erik_v start_date = 1259.5.29 end_date = 1286.11.22 regnal_number = 5 }
-			ruler_term = { character = dan_erik_vi start_date = 1286.11.22 end_date = 1319.11.13 regnal_number = 6 }
-			ruler_term = { character = dan_chistopher_ii start_date = 1320.1.25 end_date = 1326.1.1 regnal_number = 2 }
-			ruler_term = { character = dan_valdemar_iii start_date = 1326.1.1 end_date = 1329.1.1 regnal_number = 3 } #Yes, there are 2 Valdemar III
-			ruler_term = { character = dan_chistopher_ii start_date = 1329.1.1 end_date = 1332.8.2 regnal_number = 2 }
-
-
-			regency = nobles_estate_regency
-			active_regent = shl_gerhard_iii_holstein_rendsburg
-			start_regency_date = 1332.8.2
-			end_regency_date = 1400.1.1
-			heir = dan_valdemar_atterdag
-			designated_heir_reason = prince_in_exile
-
-			regnal_numbers = {
-				name_guthrum = 1
-				name_harold = 3
-				name_sven = 3
-				name_canute = 6
-				name_magnus = 1
-				name_olaf = 1
-				name_eric = 6
-				name_nicholas = 1
-				name_waldemar = 3
-				name_abel = 1
-				name_christopher = 2
-			}
+			ruler = random
 
 			privilege = {
 				#Nobles
@@ -239,13 +125,7 @@ countries = {
 			outward_vs_inward = -40
 		}
 		tolerated_cultures = {
-			estonian
-		}
-		
-		# severly in debt, and a regency and such..
-		currency_data = {
-			gold = -500
-			government_power = 30
+			swedish
 		}
 		
 	}
@@ -265,7 +145,6 @@ countries = {
 		government = {
 			ruler = swe_magnus_eriksson
 			ruler_term = { character = swe_magnus_eriksson start_date = 1332.6.19 regnal_number = 1	}
-
 		}
 	}
 
@@ -273,15 +152,21 @@ countries = {
 	FIN = {
 		own_control_core = {
 			helsinge kymi_fi porvoo sjundea ekenas sauvo lohja forssa birkala ikalis sastamala hvittis poytis abo nystad raumo bjorneborg sastmola koppo korsholm
-			tavastehus janakkala liljendal hollola storkyro vora jamsa itis elimaki villmanstrand veckelax vederlax
+			tavastehus janakkala liljendal hollola storkyro vora jamsa itis elimaki villmanstrand veckelax vederlax pedersore
 		}
-		capital = abo
+		capital = ekenas
 
 		include = "catholic_monarchy_not_present"
 		include = "expl_scandinavia"
 		government = {
+			type = monarchy
 			ruler = random
 		}
+		accepted_cultures = {
+			savonian
+			tavastian
+		}
+		country_rank = rank_kingdom
 	}
 
 	NOR = {
@@ -289,6 +174,7 @@ countries = {
 			oslo ski eidsvoll hamar vardal hedmarksvidda
 			lillehammer ringerike bragernes sande 
 			tonsberg skien sondeled amli oyestad otredal oddernes lindesnes
+			flesberg kongsberg grenland
 		}
 		accepted_cultures = {
 			norn_culture
@@ -297,15 +183,10 @@ countries = {
 		capital = oslo
 
 		country_rank = rank_kingdom
-
 		
 		include = "expl_scandinavia"
 		government = {
-			ruler = swe_magnus_eriksson
-
-			ruler_term = { character = nor_hakan_magnusson start_date = 1299.11.1 end_date = 1319.5.8 regnal_number = 5	}
-			ruler_term = { character = swe_magnus_eriksson start_date = 1319.5.8 regnal_number = 7	}
-
+			ruler = random
 
 			centralization_vs_decentralization = 40
 			aristocracy_vs_plutocracy = -25
@@ -330,30 +211,25 @@ countries = {
 				formal_guilds
 			}
 
-
 		}
 
 	}
 
 	ICE = {
-
-		capital = thingvellir
+		own_control_core = {
+			kola kiltina dalniye_zelentsy semiostrov svyatoy_nos ponoi 
+			luujarvi maaselka umba kantalahti akkala koliskoj nuorttijarvi mootka pechenga prirechnyi
+		}
+		capital = kola
 
 		include = "catholic_monarchy_limited"
 		include = "expl_scandinavia"
 
 		government = {
-			ruler = swe_magnus_eriksson
-
-			ruler_term = { character = nor_hakan_magnusson start_date = 1299.11.1 end_date = 1319.5.8 regnal_number = 5	}
-			ruler_term = { character = swe_magnus_eriksson start_date = 1319.5.8 regnal_number = 7	}
-
-			reforms = {
-				family_sagas_reform
-			}
+			type = tribe
+			heir_selection = tribal_oldest_male
+			ruler = random
 		}
-
-
 	}
 
 	GRL = {
@@ -407,15 +283,14 @@ countries = {
 			kautokeino varanger vardo deatnu porsanger karasjok hammerfest alta
 
 			pajala juckasjarvi mourionska enontakis raunala korpilombo nikkaluokta kasivarren
-			suonikyla koliskoj maaselka luujarvi akkala mootka pechenga prirechnyi nuorttijarvi
+			suonikyla
 			alakurti kiestinki uhtuo jyskyjarvi paanajarvi repola ontajarvi 
 
 			enare kittila sodankyla savukoski nunnanen ivalo utsjoki kuhmo
 
 			ranua posio salla kemijarvi korvala pudasjarvi
 
-			kantalahti olenitsa umba raivke varzuga pyalitsa tetrino kashkarantsy
-			kola ponoi svyatoy_nos kiltina semiostrov dalniye_zelentsy
+			raivke
 
 			gratesk alvsby branna hienatiemi rovaniemi
 
@@ -437,14 +312,13 @@ countries = {
 			scandinavian_region
 
 		}
-
-		include = "eurasian_tribe"
-		starting_technology_level = 0
+		capital = enare
+		include = "expl_scandinavia"
 		government = {
-			type = tribe
-			heir_selection = tribal_oldest_male
+			type = monarchy
 			ruler = random
 		}
+		country_rank = rank_kingdom
 	}
 
 	KVE = {
@@ -453,7 +327,7 @@ countries = {
 			ranea gratesk hienatiemi branna byske bodebyn alvsby tornea lulea pitea
 			rovaniemi
 			kiemi simo kuivaniemi
-			pedersore karleby brahestad uleaborg
+			uleaborg
 			grundsunda umea bygdea skelleftea vindeln
 			socksjock jokkmokk porjus gellivaara arjeplog akkajaur sorsele
 			asele lycksele arvidsjaur volgsjo stensele ortrask 
@@ -468,14 +342,13 @@ countries = {
 		discovered_regions = {
 			scandinavian_region
 		}
-
-		include = "eurasian_tribe"
-		starting_technology_level = 0
+		capital = lulea
+		include = "expl_scandinavia"
 		government = {
-			type = tribe
-			heir_selection = tribal_oldest_male
+			type = monarchy
 			ruler = random
 		}
+		country_rank = rank_kingdom
 	}
 
 
@@ -484,7 +357,7 @@ countries = {
 
 		own_control_core = {
 			jyvaskyla saarijarvi viitasaari laukas sysma
-			orivesi lappo kaustby
+			orivesi lappo kaustby brahestad karleby
 		}
 
 		discovered_regions = {
@@ -497,14 +370,18 @@ countries = {
 			west_novgorod_area
 		}
 
-
-		starting_technology_level = 0
-		include = "eurasian_tribe"
+		accepted_cultures = {
+			savonian
+			finnish
+		}
+		starting_technology_level = 1
+		include = "expl_scandinavia"
 		government = {
-			type = tribe
-			heir_selection = tribal_oldest_male
+			type = monarchy
 			ruler = random
 		}
+		country_rank = rank_duchy
+		capital = jyvaskyla
 	}
 
 	SVO = {
@@ -523,14 +400,19 @@ countries = {
 			west_novgorod_area
 		}
 
-
-		starting_technology_level = 0
-		include = "eurasian_tribe"
+		accepted_cultures = {
+			finnish
+			tavastian
+			karelian
+		}
+		starting_technology_level = 1
+		include = "expl_scandinavia"
 		government = {
-			type = tribe
-			heir_selection = tribal_oldest_male
+			type = monarchy
 			ruler = random
 		}
+		country_rank = rank_duchy
+		capital = olofsborg
 	}
 
 	KRL = {
@@ -557,14 +439,15 @@ countries = {
 			west_novgorod_area
 		}
 
-
-		starting_technology_level = 0
-		include = "eurasian_tribe"
+		starting_technology_level = 1
+		include = "expl_novgorod"
 		government = {
-			type = tribe
-			heir_selection = tribal_oldest_male
+			type = monarchy
+			heir_selection = cognatic_primogeniture
 			ruler = random
 		}
+
+		country_rank = rank_kingdom
 	}
 
 	BJA = {
@@ -1589,58 +1472,15 @@ countries = {
 		
 		include = "expl_northern_europe"
 		government = {
-
-			ruler = dan_valdemar_iii
-
-			ruler_term = {	character = dan_olaf_hunger start_date = 1080.1.1 end_date = 1095.8.18 regnal_number = 1 }
-			ruler_term = {	character = dan_canute_lavard start_date = 1095.8.18 end_date = 1131.1.7 regnal_number = 1 }
-			ruler_term = {	character = swe_magnus_i start_date = 1131.1.7 end_date = 1134.6.4 regnal_number = 1 }
-			ruler_term = {	character = dan_valdemar_i start_date = 1134.6.4 end_date = 1157.1.1 regnal_number = 1 }
-			ruler_term = {	character = dan_canute_henriksen start_date = 1157.1.1 end_date = 1162.3.12 regnal_number = 2 }
-			ruler_term = {	character = dan_boris_henriksen start_date = 1162.3.12 end_date = 1167.1.1 regnal_number = 1 }
-			ruler_term = {	character = dan_christopher_valdemarsen start_date = 1167.1.1 end_date = 1173.6.15 regnal_number = 1 }
-			
-			ruler_term = { character = dan_valdemar_ii start_date = 1173.6.15 end_date = 1209.1.1 regnal_number = 2 }
-			ruler_term = {
-				character = dan_valdemar_ii start_date = 1209.1.1 end_date = 1218.1.1 regnal_number = 2
-				character = dan_valdemar_the_young start_date = 1209.1.1 end_date = 1218.1.1 regnal_number = 3
-			}
-			ruler_term = {
-				character = dan_valdemar_ii start_date = 1218.1.1 end_date = 1232.1.1 regnal_number = 2
-				character = dan_erik_iv start_date = 1218.1.1 end_date = 1232.1.1 regnal_number = 1
-			}
-			ruler_term = { character = dan_erik_iv start_date = 1232.1.1 end_date = 1232.5.30 regnal_number = 1 }
-
-			ruler_term = { character = dan_abel start_date = 1232.5.30 end_date = 1252.6.29 regnal_number = 1 }
-			ruler_term = { character = dan_valdemar_iii_shleswig start_date = 1252.6.29 end_date = 1257.1.1 regnal_number = 3 } #Yes, there are 2 Valdemar III
-			ruler_term = { character = dan_erik_schleswig start_date = 1257.1.1 end_date = 1272.5.27 regnal_number = 1 } #Yes, there are 2 Erik I
-			ruler_term = { character = dan_valdemar_iv_shleswig start_date = 1272.5.27 end_date = 1312.4.30 regnal_number = 4 }
-			ruler_term = { character = dan_erik_ii_schleswig start_date = 1312.4.30 end_date = 1325.3.12 regnal_number = 2 }
-			ruler_term = {	character = dan_valdemar_iii start_date = 1325.3.12 end_date = 1326.8.15 regnal_number = 5 }
-			ruler_term = {	character = shl_gerhard_iii_holstein_rendsburg start_date = 1326.8.15 end_date = 1330.1.1 regnal_number = 1 }
-			ruler_term = {	character = dan_valdemar_iii start_date = 1330.1.1 regnal_number = 5 }
-
-			regnal_numbers = {
-				name_olaf = 1
-				name_canute = 2
-				name_magnus = 1
-				name_waldemar = 5
-				name_boris = 1
-				name_christopher = 1
-				name_eric = 2
-				name_abel = 1
-				name_gerard = 1
-			}
-
+			ruler = random
 		}
 
 		tolerated_cultures = {
-			danish
+			
 		}
 
-		country_rank = rank_duchy
+		country_rank = rank_kingdom
 		capital = flensburg
-		dynasty = estrid_dynasty
 	}
 
 	BOH = {	#Bohemia
@@ -3778,12 +3618,12 @@ countries = {
 		starting_technology_level = 3
 		include = "expl_mongols"
 
-		country_rank = rank_kingdom
+		country_rank = rank_empire
 
 		government = {
 			ruler = random
 		}
-		capital = vinnytsia
+		capital = sarayjuk
 		religious_school = hanafi_school
 		government = { mysticism_vs_jurisprudence = -15 }
 		
@@ -4187,19 +4027,17 @@ countries = {
 		tolerated_cultures = { welsh }
 	}
 
-	EWY = { # Ewyas Marcher Lordship
-		include = "catholic_monarchy_english_lordship_welsh_marcher_lord_no_coast"
+	EWY = { # Eastrice
+
 		
 		own_control_core = {
 			kalundborg slagelse roskilde ringsted vordingborg falster navskov
 		}
-		capital = ewyas
-
+		capital = roskilde
+		tolerated_cultures = { icelandic }	
 		government = {
-			ruler_term = { character = eng_bartholomew_burghersh_the_elder start_date = 1316.1.1 regnal_number = 1 }
-			ruler = eng_bartholomew_burghersh_the_elder
+			ruler = random
 		}
-		tolerated_cultures = { welsh }
 	}
 
 	CMS = { # Cemais Marcher Lordship
@@ -8439,92 +8277,12 @@ countries = {
 		}
 
 		government = {
-
-			ruler = aqu_bertrando_genasio
-
-			ruler_term = { character = aqu_raimondo_della_torre start_date = 1273.12.21 end_date = 1299.2.23 regnal_number = 1 }
-
-			ruler_term = { character = aqu_cassone_della_torre start_date = 1317.1.10 end_date = 1318.8.20 regnal_number = 1 }
-			# Vacant See 1318-1319
-			ruler_term = { character = aqu_pagano_della_torre start_date = 1319.3.23 end_date = 1331.12.19 regnal_number = 1 }
-			# Vacant See 1331-1334
-			ruler_term = { character = aqu_bertrando_genasio start_date = 1334.7.4 regnal_number = 1 }
-
-			regnal_numbers = {
-				#Ermagora = 1
-				name_hilarius = 1
-				#Crisogono = 2
-				name_theodore = 1
-				name_agapetus = 1
-				name_benedict = 1
-				#Fortunaziano = 1
-				name_valerian = 1
-				#Cromazio = 1
-				name_augustine = 1
-				name_adelphus = 1
-				name_maximus = 2
-				name_secundus = 1
-				name_nicetas = 1
-				name_marcelin = 1
-				name_stephen = 2
-				#Macedonio = 1
-				name_paulinus = 2
-				#Probino = 1
-				name_elias = 1
-				name_severus = 1
-				#Candidiano = 1
-				name_john = 4
-				name_epifanio = 1
-				name_cyprian = 1
-				#Marciano = 1
-				name_fortunatus = 1
-				#Primogenio = 1
-				name_felix = 1
-				#Agatone = 1
-				name_christopher = 1
-				name_peter = 2
-				#Sereno = 1
-				name_callisto = 1
-				#Sigualdo = 1
-				name_ursus = 2
-				name_maxentius = 1
-				name_andrew = 1
-				name_venantius = 1
-				#Teutmaro = 1
-				name_lupus = 2
-				#Valperto = 1
-				name_frederick = 2
-				name_leon = 1
-				#Engelfredo = 1
-				#Rodoaldo = 1
-				#Poppone = 1
-				name_everard = 1
-				#Gotebaldo = 1
-				#Ravengerio = 1
-				#Sigeardo = 1
-				name_henry = 1
-				name_ulrick = 2
-				name_gerard = 1
-				name_engelbert = 1
-				name_peregrine = 2
-				name_godfrey = 1
-				#Volchero (Wolfger) = 1
-				name_berthold = 1
-				name_gregory = 1
-				name_philip = 1
-				name_raymond = 1
-				name_conrad = 1
-				name_ottobonus = 1
-				name_giles = 1
-				name_gaston = 1
-				name_payn = 1
-				name_bertrand = 1
-			}
-
+			type = tribe
+			heir_selection = tribal_oldest_male
+			ruler = random
 		}
 
-		include = "catholic_bishopric"
-		starting_technology_level = 3
+		starting_technology_level = 1
 		include = "expl_mediterranean"
 		include = "expl_silk_road_west"
 		include = "expl_silk_road_center"
@@ -8532,9 +8290,7 @@ countries = {
 		include = "expl_indian_trade_route"
 
 		tolerated_cultures = {
-			venetian
-			slovene
-			ladin
+
 		}
 
 		country_rank = rank_duchy
@@ -35443,22 +35199,6 @@ countries = {
 		capital = erbach_swabia
 	}
 
-	NEL = {  # Nellenburg (South Germany)
-		own_control_core = {
-			lofotr langenes trondenes bardodalen senja abisko troms raisa
-		}
-		starting_technology_level = 3
-		include = "expl_western_europe"
-		include = "expl_northern_europe"
-		
-		
-		government = { ruler = random }
-		tolerated_cultures = {
-		}
-		country_rank = rank_county
-		capital = stockach
-	}
-
 	TUB = {  # Tübingen (South Germany)
 
 		starting_technology_level = 3
@@ -36676,7 +36416,7 @@ countries = {
 		dynasty = mecklenburg_dynasty
 	}
 
-	RZB = {	#Ratzeburg
+	RZB = {	#Alfheim
 		own_control_core = {
 			hornborg uddevalla dalaborg amal nas vedbo halden stromstad
 			borg moss trogstad nordmark gillberg trysil elverum
@@ -36688,18 +36428,16 @@ countries = {
 		
 		include = "expl_northern_europe"
 		government = {
-			ruler = rzb_volrad_von_dem_dorne
-			reforms = {
-				prince_bishopric_reform
-			}
+			ruler = random
+
 		}
 		capital = hornborg
 
-		tolerated_cultures = {
-			polabian
+		accepted_cultures = {
+			sineigo_domain
 		}
 
-		country_rank = rank_county
+		country_rank = rank_duchy
 	}
 
 	RST = { #Rostock
@@ -36949,7 +36687,7 @@ countries = {
 		capital = halberstadt
 	}
 
-	BBG = {	#Blankenburg
+	BBG = {	#Gautarike
 		own_control_core = {
 			stockholm norrtalje enkoping uppsala kastelholm tierp heby
 			nykoping kolmarden strangnas oppunda sodertalje
@@ -36959,7 +36697,7 @@ countries = {
 			avesta falun leksand grange malung mora idre hedemora orsa soderbarke stora_tuna floda
 			gefle hedesunda hamrange ockelbo
 			linkoping soderkoping norrkoping alvastra vadstena 
-			tjust sevede kinda jonkoping
+			kinda jonkoping
 			skara hjo tiveden vartofta utlandet lodose ekholm falkoping allingsas bogesund lidkoping skene 
 			vallsjo vetlanda trollaborg waestbo 
 			orebro konghalla kungsbacka varberg halmstad
@@ -36972,24 +36710,14 @@ countries = {
 		
 		government = {
 
-			ruler = swz_gunther_ix_schwarzburg
-			ruler_term = {	character = bbg_ulrich_iii_von_regenstein start_date = 1287.1.1 end_date = 1322.1.1 regnal_number = 3	}
-			ruler_term = {	character = swz_gunther_ix_schwarzburg start_date = 1322.1.1 regnal_number = 21	}
-
-			regnal_numbers = {
-				name_ulrick = 3
-				name_albert = 2
-				name_gunther = 20
-				name_henry = 6
-			}
+			ruler = random
 		}
 
 		tolerated_cultures = {
 		}
 
-		country_rank = rank_county
+		country_rank = rank_kingdom
 		capital = enkoping
-		dynasty = regenstein_dynasty
 	}
 
 	ANH = {	#Anhalt
@@ -37258,13 +36986,12 @@ countries = {
 
 		starting_technology_level = 3
 		include = "expl_western_europe"
-		include = "catholic_german_republic_no_coast"
 		include = "expl_northern_europe"
 		government = {
 			ruler = random
 		}
 		country_rank = rank_county
-		capital = nordhausen
+		capital = imsdalen
 	}
 
 	MLH = {	#Mühlhausen
@@ -37429,22 +37156,13 @@ countries = {
 
 		starting_technology_level = 3
 		include = "expl_western_europe"
-		
 		include = "expl_northern_europe"
 		
 		government = {
-
-			ruler = hna_ulrich_ii_hanau
-			ruler_term = {	character = hna_ulrich_i_hanau start_date = 1281.1.1 end_date = 1306.1.1 regnal_number = 1	}
-			ruler_term = {	character = hna_ulrich_ii_hanau start_date = 1306.1.1 regnal_number = 2	}
-
-			regnal_numbers = {
-				name_ulrick = 2
-			}
+			ruler = random
 		}
-		country_rank = rank_county
-		capital = hanau
-		dynasty = hanau_dynasty
+		country_rank = rank_kindom
+		capital = gildeskal
 	}
 
 	BUD = {	#Büdingen
@@ -38114,7 +37832,7 @@ countries = {
 		dynasty = arnsberg_dynasty
 	}
 
-	LPP = {	#Lippe
+	LPP = {	#Jamtland
 		own_control_core = {
 			harnosand hammerdal offerdal oviken hede sveg berg 
 			ragunda havero hogdal alfta soderala hudiksvall selanger 
@@ -38128,23 +37846,31 @@ countries = {
 		
 		government = {
 
-			ruler = lpp_simon_i_lippe
-			ruler_term = {	character = lpp_bernhard_iv_lippe start_date = 1265.1.1 end_date = 1275.6.1 regnal_number = 4	}
-			ruler_term = {	character = lpp_simon_i_lippe start_date = 1275.6.1 regnal_number = 1	}
-
-			regnal_numbers = {
-				name_bernard = 4
-				name_simeon = 1
-				name_herman = 2
-			}
+			ruler = random
 		}
 
 		tolerated_cultures = {
 		}
 
+		country_rank = rank_kingdom
+		capital = froso
+	}
+
+
+	NEL = {  # Ulddamar
+		own_control_core = {
+			lofotr langenes trondenes bardodalen senja abisko troms raisa
+		}
+		starting_technology_level = 3
+		include = "expl_western_europe"
+		include = "expl_northern_europe"
+
+
+		government = { ruler = random }
+		tolerated_cultures = {
+		}
 		country_rank = rank_county
-		capital = harnosand
-		dynasty = lippe_dynasty
+		capital = troms
 	}
 
 	HOX = {	#Corvey
@@ -38527,43 +38253,27 @@ countries = {
 		dynasty = schauenburg_dynasty
 	}
 
-	HOY = {	#Hoya
+	HOY = {	#Hordafylke
 		own_control_core = {
-			stavanger
-			flekkefjord jaeren sirudal ryfylke suledal haugalandet kvinnherad moster ullensvang
+			suledal haugalandet kvinnherad moster ullensvang
 			voss fana bergen nordhordland vik aurland laerdal sogndal sunnfjord eid stryn sunnmore stordal borgund rauma molde 
 			eidfjord
 		}
+		own_control_conquered = {
+			ryfylke sirudal stavanger jaeren flekkefjord
+		}
 
-		starting_technology_level = 3
+		starting_technology_level = 2
 		include = "expl_western_europe"
 		
 		include = "expl_northern_europe"
 		
 		government = {
 
-			ruler = hoy_gerhard_iii_hoya
-
-			ruler_term = { character = hoy_heinrich_i_hoya start_date = 1202.1.1 end_date = 1235.11.25 regnal_number = 1 }
-			ruler_term = { character = hoy_heinrich_ii_hoya start_date = 1235.11.25 end_date = 1290.1.25 regnal_number = 2 }
-			ruler_term = { character = hoy_gerhard_ii_hoya start_date = 1290.1.25 end_date = 1311.1.1 regnal_number = 2 }
-			ruler_term = { character = hoy_otto_ii_hoya start_date = 1311.1.1 end_date = 1324.4.23 regnal_number = 2 }
-			ruler_term = {
-				character = hoy_gerhard_iii_hoya start_date = 1324.4.23 regnal_number = 3
-				#character = nie_johann_ii_hoya start_date = 1324.4.23 regnal_number = 2 # As Co-Ruler # Ruled with his brother until 1345
-			}
-
-			regnal_numbers = {
-				name_henry = 3
-				name_gerard = 3
-				name_otto = 2
-				name_john = 2
-				name_albert = 1
-			}
+			ruler = random
 		}
-		country_rank = rank_county
+		country_rank = rank_duchy
 		capital = bergen
-		dynasty = hoya_dynasty
 	}
 
 	NIE = {	#Nienburg
@@ -38611,25 +38321,15 @@ countries = {
 		
 		government = {
 
-			ruler = dph_rudolf_iv_diepholz
-			ruler_term = {	character = dph_konrad_vi_diepholz start_date = 1285.1.1 end_date = 1300.1.1 regnal_number = 6	}
-			ruler_term = {	character = dph_rudolf_iv_diepholz start_date = 1300.1.1 regnal_number = 4	}
-
-			regnal_numbers = {
-				name_conrad = 6
-				name_rudolf = 4
-				name_john = 2
-				Gottschalk = 1
-			}
+			ruler = random
 		}
 
 		tolerated_cultures = {
-			westphalian
+			
 		}
 
 		country_rank = rank_county
-		capital = diepholz
-		dynasty = diepholz_dynasty
+		capital = nidaros
 	}
 
 	VRD = {	#Verden
