@@ -176,7 +176,6 @@ german_baltic = { #Baltic https://en.wikipedia.org/wiki/Baltic_Germans
 		markish = positive
 		western_pomeranian = positive
 		eastern_pomeranian = positive
-		lower_saxon = positive
 		rhine_franconian = positive
 		prussian = positive
 		westphalian = positive

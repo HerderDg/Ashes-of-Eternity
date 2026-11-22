@@ -23,7 +23,6 @@
 		eastern_pomeranian = positive
 		eastphalian = positive
 		holsatian = positive
-		lower_saxon = positive
 		markish = positive
 		prussian = positive
 		western_pomeranian = positive

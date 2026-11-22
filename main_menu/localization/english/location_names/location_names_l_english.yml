@@ -788,7 +788,7 @@
  butt_of_lewis_SHORT: "Butt"
  butt_of_lewis: "$butt_of_lewis_SHORT$ of $lewis$"
  butt_of_lewis_THE: "$common_string_prefix_article$"
- northumbrian_coast: "Northumbrian Coast"
+ northumbrian_coast: "Jorvik Coast"
  fair_isle_gap_THE: "$common_string_prefix_article$"
  fair_isle_gap_SHORT: "Fair Isle"
  fair_isle_gap: "$fair_isle_gap_SHORT$ Gap"

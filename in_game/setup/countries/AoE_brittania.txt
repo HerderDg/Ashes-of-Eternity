@@ -1,1 +1,27 @@
-﻿
+﻿MAC = { #Eotaland
+	color = hsv360 { 200 85 95 }
+	color2 = hsv { 0 0 0.38 }
+
+	culture_definition = northumbrian
+	religion_definition = wotanism
+}
+
+DEN = { #Wiht
+	color = hsv360 { 240 75 95 }
+	color2 = hsv { 0 0 0.38 }
+
+	culture_definition = danish
+	religion_definition = wealdism
+}
+
+CRN = { #Dewnenys
+	color = map_cornish
+	color2 = hsv { 0 0 0.38 }
+	
+	unit_color0 = black
+	unit_color1 = white
+	unit_color2 = red
+
+	culture_definition = cornish
+	religion_definition = circle_irish
+}

@@ -411,17 +411,6 @@ FLY = {
 	culture_definition = irish
 	religion_definition = circle_irish
 }
-CRN = {
-	color = map_cornish
-	color2 = hsv { 0 0 0.38 }
-	
-	unit_color0 = black
-	unit_color1 = white
-	unit_color2 = red
-
-	culture_definition = cornish
-	religion_definition = circle_brythonic
-}
 
 GWR = {
 	color = hsv360 { 185 75 95 }
@@ -437,13 +426,7 @@ GMG = {
 	culture_definition = welsh
 	religion_definition = circle_brythonic
 }
-MAC = {
-	color =hsv360 { 200 85 95 }
-	color2 = hsv { 0 0 0.38 }
 
-	culture_definition = danish
-	religion_definition = wealdism
-}
 AUD = {
 	color = hsv360 { 355 85 95 }
 	color2 = hsv { 0 0 0.38 }
@@ -479,13 +462,6 @@ PMB = {
 
 	culture_definition = english
 	religion_definition = circle_brythonic
-}
-DEN = {
-	color = hsv360 { 240 75 95 }
-	color2 = hsv { 0 0 0.38 }
-
-	culture_definition = danish
-	religion_definition = wealdism
 }
 
 GDD = {

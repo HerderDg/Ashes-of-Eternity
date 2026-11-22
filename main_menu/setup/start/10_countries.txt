@@ -3960,8 +3960,7 @@ countries = {
 		tolerated_cultures = { welsh }
 	}
 
-	MAC = { # March Marcher Lordship
-		include = "catholic_monarchy_english_lordship_welsh_marcher_lord"
+	MAC = { # Eotaland
 		own_control_core = {
 			ipswich lynn fakenham yarmouth thetford bury 
 			norwich lowestoft colchester walden chelmsford hedingham
@@ -3970,15 +3969,9 @@ countries = {
 
 		capital = norwich
 		government = {
-			ruler_term = { character = eng_roger_mortimer_1st_earl_of_march start_date = 1330.11.29 end_date = 1330.11.29 regnal_number = 1 }			
-
-			regency = overlord_regency
-			active_regent = eng_edward_iii
-			start_regency_date = 1330.11.29 
-			end_regency_date = 1350.3.5
-			heir = eng_roger_mortimer_2nd_earl_of_march
+			ruler = random
 		}
-		tolerated_cultures = { welsh }
+		country_rank = rank_duchy
 	}
 
 	AUD = { # Arundel Marcher Lordship
@@ -4206,15 +4199,14 @@ countries = {
 		}
 
 		include = "expl_western_europe"
-		include = "catholic_monarchy_not_present"
 
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = random
 		}
-		country_rank = rank_duchy
-		capital = exeter
+		country_rank = rank_kingdom
+		capital = plymouth
 	}
 
 	GDD = { # Gwynedd
@@ -36187,7 +36179,7 @@ countries = {
 		dynasty = schonburg_dynasty
 	}
 
-	SWB = { #Saxe-Wittenberg
+	SWB = { #Saxeland
 		own_control_core = {
 			dover canterbury hythe hastings tonbridge rochester lewes 
 			reigate shoreham guildford woking windsor chichester portsmouth
@@ -36200,27 +36192,17 @@ countries = {
 		
 		include = "expl_northern_europe"
 		
-		country_rank = rank_duchy
+		country_rank = rank_kingdom
 		government = {
 
-			ruler = swb_rudolf_askanier
-
-			ruler_term = {	character = swb_albrecht_ii_askanier start_date = 1260.1.1 end_date = 1298.1.1 regnal_number = 2	}
-			ruler_term = {	character = swb_rudolf_askanier start_date = 1298.1.1 regnal_number = 1	}
-
-			regnal_numbers = {
-				name_albert = 2
-				name_rudolf = 1
-			}
+			ruler = random
 		}
 
 		tolerated_cultures = {
-			brandenburgish
-			sorbian
+			northumbrian
 		}
 
-		capital = wittenberg
-		dynasty = askanier_dynasty
+		capital = dover
 	}
 
 	RUP = { #Ruppin
@@ -36680,7 +36662,7 @@ countries = {
 		}
 
 		tolerated_cultures = {
-			lower_saxon
+			
 		}
 
 		country_rank = rank_county
@@ -37970,7 +37952,7 @@ countries = {
 			ruler_term = {	character = tck_nikolaus_i_tecklenburg start_date = 1328.1.1 regnal_number = 1	}
 		}
 		tolerated_cultures = {
-			lower_saxon
+			
 		}
 		country_rank = rank_county
 		capital = tecklenburg
@@ -38124,7 +38106,7 @@ countries = {
 
 		tolerated_cultures = {
 			angrian
-			lower_saxon
+			
 		}
 
 		capital = brunswick

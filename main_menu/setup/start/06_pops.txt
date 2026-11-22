@@ -3253,8 +3253,8 @@ eutin = {
 	define_pop = {	type = peasants	size = 6.417	culture = polabian	religion = spring_kin }
 }
 lauenburg = {
-	define_pop = {	type = nobles	size = 0.004	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = clergy	size = 0.008	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = nobles	size = 0.004	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.008	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 31.710	culture = western_pomeranian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 7.924	culture = polabian	religion = spring_kin }
 }
@@ -3298,7 +3298,7 @@ plon = {
 	define_pop = {	type = peasants	size = 4.531	culture = polabian	religion = spring_kin }
 }
 chojna = {
-	define_pop = {	type = clergy	size = 0.001	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.001	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 14.232	culture = brandenburgish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 6.095	culture = kashubian	religion = spring_kin }
 }
@@ -3308,7 +3308,7 @@ soltyn = {
 	define_pop = {	type = peasants	size = 6.127	culture = eastern_pomeranian	religion = spring_kin }
 }
 gorzow = {
-	define_pop = {	type = clergy	size = 0.001	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.001	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 4.055	culture = brandenburgish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 6.090	culture = kashubian	religion = spring_kin }
 }
@@ -3319,7 +3319,7 @@ santok = {
 	define_pop = {	type = peasants	size = 5.840	culture = eastern_pomeranian	religion = spring_kin }
 }
 torzym = {
-	define_pop = {	type = clergy	size = 0.001	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.001	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 2.236	culture = brandenburgish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 20.161	culture = greater_polish	religion = spring_kin }
 }
@@ -3336,7 +3336,7 @@ salzwedel = {
 	define_pop = {	type = peasants	size = 3.886	culture = eastphalian	religion = spring_kin }
 }
 osterburg = {
-	define_pop = {	type = clergy	size = 0.001	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.001	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 19.881	culture = brandenburgish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 4.966	culture = polabian	religion = spring_kin }
 }
@@ -3350,51 +3350,51 @@ wolmirstedt = {
 	define_pop = {	type = peasants	size = 15.664	culture = brandenburgish	religion = spring_kin }
 }
 havelberg = {
-	define_pop = {	type = clergy	size = 0.001	culture = markish	religion = spring_kin }
-	define_pop = {	type = peasants	size = 11.072	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.001	culture = polabian	religion = spring_kin }
+	define_pop = {	type = peasants	size = 11.072	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 2.766	culture = polabian	religion = spring_kin }
 }
 wittstock = {
-	define_pop = {	type = nobles	size = 0.002	culture = markish	religion = spring_kin }
-	define_pop = {	type = clergy	size = 0.007	culture = markish	religion = spring_kin }
-	define_pop = {	type = peasants	size = 11.000	culture = markish	religion = spring_kin }
+	define_pop = {	type = nobles	size = 0.002	culture = polabian	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.007	culture = polabian	religion = spring_kin }
+	define_pop = {	type = peasants	size = 11.000	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 2.814	culture = polabian	religion = spring_kin }
 }
 ruppin = {
-	define_pop = {	type = nobles	size = 0.009	culture = markish	religion = spring_kin }
-	define_pop = {	type = clergy	size = 0.015	culture = markish	religion = spring_kin }
-	define_pop = {	type = peasants	size = 20.511	culture = markish	religion = spring_kin }
+	define_pop = {	type = nobles	size = 0.009	culture = polabian	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.015	culture = polabian	religion = spring_kin }
+	define_pop = {	type = peasants	size = 20.511	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 4.930	culture = polabian	religion = spring_kin }
 }
 pritzwalk = {
-	define_pop = {	type = peasants	size = 8.767	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 8.767	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 2.181	culture = polabian	religion = spring_kin }
 }
 wittenberge = {
-	define_pop = {	type = peasants	size = 9.963	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 9.963	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 2.478	culture = polabian	religion = spring_kin }
 }
 prenzlau = {
-	define_pop = {	type = clergy	size = 0.002	culture = markish	religion = spring_kin }
-	define_pop = {	type = peasants	size = 11.016	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.002	culture = polabian	religion = spring_kin }
+	define_pop = {	type = peasants	size = 11.016	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 4.717	culture = polabian	religion = spring_kin }
 }
 templin = {
-	define_pop = {	type = clergy	size = 0.003	culture = markish	religion = spring_kin }
-	define_pop = {	type = peasants	size = 14.846	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.003	culture = polabian	religion = spring_kin }
+	define_pop = {	type = peasants	size = 14.846	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 6.357	culture = polabian	religion = spring_kin }
 }
 angermunde = {
-	define_pop = {	type = clergy	size = 0.003	culture = markish	religion = spring_kin }
-	define_pop = {	type = peasants	size = 8.477	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.003	culture = polabian	religion = spring_kin }
+	define_pop = {	type = peasants	size = 8.477	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 12.726	culture = polabian	religion = spring_kin }
 }
 berlin = {
-	define_pop = {	type = nobles	size = 0.007	culture = markish	religion = spring_kin }
-	define_pop = {	type = clergy	size = 0.038	culture = markish	religion = spring_kin }
-	define_pop = {	type = burghers	size = 0.933	culture = markish	religion = spring_kin }
+	define_pop = {	type = nobles	size = 0.007	culture = polabian	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.038	culture = polabian	religion = spring_kin }
+	define_pop = {	type = burghers	size = 0.933	culture = polabian	religion = spring_kin }
 	define_pop = {	type = burghers	size = 0.225	culture = forest_gnomes_culture	religion = artaic }
-	define_pop = {	type = peasants	size = 10.609	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 10.609	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 3.485	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 4.356	culture = brandenburgish	religion = spring_kin }
 }
@@ -3403,23 +3403,23 @@ teltow = {
 	define_pop = {	type = peasants	size = 3.739	culture = sorbian	religion = spring_kin }
 }
 treuenbrietzen = {
-	define_pop = {	type = peasants	size = 1.634	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 1.634	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 6.583	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 2.732	culture = brandenburgish	religion = spring_kin }
 }
 herzfelde = {
-	define_pop = {	type = clergy	size = 0.002	culture = markish	religion = spring_kin }
-	define_pop = {	type = peasants	size = 4.947	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.002	culture = polabian	religion = spring_kin }
+	define_pop = {	type = peasants	size = 4.947	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 11.553	culture = polabian	religion = spring_kin }
 }
 freienwalde = {
-	define_pop = {	type = clergy	size = 0.003	culture = markish	religion = spring_kin }
-	define_pop = {	type = peasants	size = 6.634	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.003	culture = polabian	religion = spring_kin }
+	define_pop = {	type = peasants	size = 6.634	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 15.491	culture = polabian	religion = spring_kin }
 }
 lebus = {
-	define_pop = {	type = clergy	size = 0.001	culture = markish	religion = spring_kin }
-	define_pop = {	type = peasants	size = 3.656	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.001	culture = polabian	religion = spring_kin }
+	define_pop = {	type = peasants	size = 3.656	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 12.804	culture = greater_polish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 1.828	culture = brandenburgish	religion = spring_kin }
 }
@@ -3430,8 +3430,8 @@ brandenburg = {
 	define_pop = {	type = peasants	size = 3.728	culture = polabian	religion = spring_kin }
 }
 potsdam = {
-	define_pop = {	type = clergy	size = 0.001	culture = markish	religion = spring_kin }
-	define_pop = {	type = peasants	size = 3.000	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.001	culture = polabian	religion = spring_kin }
+	define_pop = {	type = peasants	size = 3.000	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 12.005	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 5.001	culture = brandenburgish	religion = spring_kin }
 }
@@ -3509,7 +3509,7 @@ beeskow = {
 	define_pop = {	type = peasants	size = 0.156	culture = forest_gnomes_culture	religion = artaic }
 }
 zossen = {
-	define_pop = {	type = clergy	size = 0.020	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.020	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 3.975	culture = brandenburgish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 1.000	culture = sorbian	religion = spring_kin }
 }
@@ -3715,7 +3715,7 @@ rotenburg = {
 }
 korbach = {
 	define_pop = {	type = nobles	size = 0.010	culture = angrian	religion = wotanism }
-	define_pop = {	type = clergy	size = 0.009	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.009	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 6.121	culture = rhine_franconian	religion = wotanism }
 	define_pop = {	type = peasants	size = 24.498	culture = angrian	religion = wotanism }
 }
@@ -3888,8 +3888,8 @@ horstmar = {
 	define_pop = {	type = peasants	size = 30.534	culture = westphalian	religion = wotanism }
 }
 dulmen = {
-	define_pop = {	type = nobles	size = 0.002	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = clergy	size = 0.002	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = nobles	size = 0.002	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.002	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 26.301	culture = westphalian	religion = wotanism }
 }
 bielefeld = {
@@ -4009,38 +4009,38 @@ bochum = {
 	define_pop = {	type = peasants	size = 15.848	culture = westphalian	religion = wotanism }
 }
 oldenburg = {
-	define_pop = {	type = nobles	size = 0.020	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = clergy	size = 0.033	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 25.993	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = nobles	size = 0.020	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.033	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 25.993	culture = markish	religion = spring_kin }
 }
 elsfleth = {
-	define_pop = {	type = clergy	size = 0.007	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 3.333	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.007	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 3.333	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 18.917	culture = frisian	religion = wotanism }
 }
 gestenthorpe = {
-	define_pop = {	type = clergy	size = 0.011	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 11.551	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.011	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 11.551	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 2.037	culture = frisian	religion = wotanism }
 }
 bremen = {
-	define_pop = {	type = nobles	size = 0.011	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = clergy	size = 0.049	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = burghers	size = 1.430	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 15.068	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = nobles	size = 0.011	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.049	culture = markish	religion = spring_kin }
+	define_pop = {	type = burghers	size = 1.430	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 15.068	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 0.149	culture = forest_gnomes_culture	religion = artaic }
 }
 osterholz = {
-	define_pop = {	type = clergy	size = 0.011	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 14.583	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.011	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 14.583	culture = markish	religion = spring_kin }
 }
 friesoythe = {
-	define_pop = {	type = clergy	size = 0.008	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 14.631	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.008	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 14.631	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 2.578	culture = frisian	religion = wotanism }
 }
 delmenhorst = {
-	define_pop = {	type = peasants	size = 13.866	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = peasants	size = 13.866	culture = markish	religion = spring_kin }
 }
 lingen = {
 	define_pop = {	type = clergy	size = 0.003	culture = westphalian	religion = wotanism }
@@ -4077,54 +4077,54 @@ aschendorf = {
 	define_pop = {	type = peasants	size = 10.949	culture = westphalian	religion = wotanism }
 }
 nienburg = {
-	define_pop = {	type = nobles	size = 0.004	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = clergy	size = 0.008	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 34.599	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = nobles	size = 0.004	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.008	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 34.599	culture = markish	religion = spring_kin }
 }
 hoya = {
-	define_pop = {	type = nobles	size = 0.008	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = clergy	size = 0.014	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 23.535	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = nobles	size = 0.008	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.014	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 23.535	culture = markish	religion = spring_kin }
 }
 diepholz = {
-	define_pop = {	type = nobles	size = 0.002	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = clergy	size = 0.002	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 9.246	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = nobles	size = 0.002	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.002	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 9.246	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 3.961	culture = westphalian	religion = wotanism }
 }
 vechta = {
-	define_pop = {	type = clergy	size = 0.015	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.015	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 20.141	culture = westphalian	religion = wotanism }
 }
 harburg = {
-	define_pop = {	type = clergy	size = 0.013	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 20.470	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.013	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 20.470	culture = markish	religion = spring_kin }
 }
 stade = {
-	define_pop = {	type = nobles	size = 0.008	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = clergy	size = 0.025	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 36.123	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = nobles	size = 0.008	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.025	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 36.123	culture = markish	religion = spring_kin }
 }
 hamburg = {
-	define_pop = {	type = nobles	size = 0.016	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = clergy	size = 0.072	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = burghers	size = 2.623	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 29.310	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = nobles	size = 0.016	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.072	culture = markish	religion = spring_kin }
+	define_pop = {	type = burghers	size = 2.623	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 29.310	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 1.240	culture = forest_gnomes_culture	religion = artaic }
 }
 neuhaus = {
-	define_pop = {	type = clergy	size = 0.016	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 13.955	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.016	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 13.955	culture = markish	religion = spring_kin }
 }
 ritzebuttel = {
-	define_pop = {	type = nobles	size = 0.002	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = clergy	size = 0.005	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = nobles	size = 0.002	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.005	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 2.226	culture = frisian	religion = wotanism }
-	define_pop = {	type = peasants	size = 12.628	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = peasants	size = 12.628	culture = markish	religion = spring_kin }
 }
 bremervorde = {
-	define_pop = {	type = clergy	size = 0.025	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 6.343	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.025	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 6.343	culture = markish	religion = spring_kin }
 }
 hildesheim = {
 	define_pop = {	type = nobles	size = 0.007	culture = eastphalian	religion = spring_kin }
@@ -4145,12 +4145,12 @@ buckeburg = {
 	define_pop = {	type = peasants	size = 34.104	culture = angrian	religion = wotanism }
 }
 hamelin = {
-	define_pop = {	type = clergy	size = 0.006	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.006	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 24.057	culture = angrian	religion = wotanism }
 }
 neustadt_am_rubenberge = {
-	define_pop = {	type = clergy	size = 0.006	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 33.118	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.006	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 33.118	culture = markish	religion = spring_kin }
 }
 brunswick = {
 	define_pop = {	type = nobles	size = 0.009	culture = eastphalian	religion = spring_kin }
@@ -4160,7 +4160,7 @@ brunswick = {
 	define_pop = {	type = peasants	size = 0.117	culture = forest_gnomes_culture	religion = artaic }
 }
 wolfenbuttel = {
-	define_pop = {	type = clergy	size = 0.006	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.006	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 24.740	culture = eastphalian	religion = spring_kin }
 }
 helmstedt = {
@@ -4181,8 +4181,8 @@ holzminden = {
 	define_pop = {	type = peasants	size = 25.381	culture = angrian	religion = wotanism }
 }
 gottingen = {
-	define_pop = {	type = nobles	size = 0.010	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = clergy	size = 0.056	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = nobles	size = 0.010	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.056	culture = markish	religion = spring_kin }
 	define_pop = {	type = burghers	size = 1.605	culture = rhine_franconian	religion = wotanism }
 	define_pop = {	type = peasants	size = 30.820	culture = angrian	religion = wotanism }
 	define_pop = {	type = peasants	size = 0.296	culture = forest_gnomes_culture	religion = artaic }
@@ -4206,70 +4206,70 @@ duderstadt = {
 	define_pop = {	type = peasants	size = 24.548	culture = angrian	religion = wotanism }
 }
 dannenberg = {
-	define_pop = {	type = clergy	size = 0.009	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 6.670	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.009	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 6.670	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 15.576	culture = polabian	religion = spring_kin }
 }
 luneburg = {
-	define_pop = {	type = nobles	size = 0.025	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = clergy	size = 0.098	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = burghers	size = 2.514	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 15.917	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = nobles	size = 0.025	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.098	culture = markish	religion = spring_kin }
+	define_pop = {	type = burghers	size = 2.514	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 15.917	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 2.359	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 0.155	culture = forest_gnomes_culture	religion = artaic }
 }
 uelzen = {
-	define_pop = {	type = clergy	size = 0.010	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 15.843	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.010	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 15.843	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 3.955	culture = polabian	religion = spring_kin }
 }
 winsen = {
-	define_pop = {	type = clergy	size = 0.023	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 19.465	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.023	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 19.465	culture = markish	religion = spring_kin }
 }
 soltau = {
-	define_pop = {	type = clergy	size = 0.011	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 14.612	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.011	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 14.612	culture = markish	religion = spring_kin }
 }
 winsen_aller = {
-	define_pop = {	type = peasants	size = 6.774	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = peasants	size = 6.774	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 1.687	culture = polabian	religion = spring_kin }
 }
 isenhagen = {
-	define_pop = {	type = peasants	size = 9.563	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = peasants	size = 9.563	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 2.381	culture = polabian	religion = spring_kin }
 }
 ebstorf = {
-	define_pop = {	type = peasants	size = 12.352	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = peasants	size = 12.352	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 3.076	culture = polabian	religion = spring_kin }
 }
 luchow = {
-	define_pop = {	type = peasants	size = 7.969	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = peasants	size = 7.969	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 1.984	culture = polabian	religion = spring_kin }
 }
 celle = {
-	define_pop = {	type = clergy	size = 0.004	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.004	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 14.897	culture = angrian	religion = wotanism }
-	define_pop = {	type = peasants	size = 8.935	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = peasants	size = 8.935	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 5.956	culture = eastphalian	religion = spring_kin }
 }
 fallingbostel = {
-	define_pop = {	type = clergy	size = 0.018	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 25.709	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.018	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 25.709	culture = markish	religion = spring_kin }
 }
 verden = {
-	define_pop = {	type = nobles	size = 0.012	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = clergy	size = 0.034	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 26.247	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = nobles	size = 0.012	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.034	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 26.247	culture = markish	religion = spring_kin }
 }
 zeven = {
-	define_pop = {	type = nobles	size = 0.003	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = clergy	size = 0.088	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 19.264	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = nobles	size = 0.003	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.088	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 19.264	culture = markish	religion = spring_kin }
 }
 achim = {
-	define_pop = {	type = clergy	size = 0.032	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = peasants	size = 7.963	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.032	culture = markish	religion = spring_kin }
+	define_pop = {	type = peasants	size = 7.963	culture = markish	religion = spring_kin }
 }
 nordhausen = {
 	define_pop = {	type = nobles	size = 0.014	culture = saxon	religion = spring_kin }
@@ -4282,8 +4282,8 @@ sangerhausen = {
 	define_pop = {	type = peasants	size = 26.332	culture = saxon	religion = spring_kin }
 }
 goslar = {
-	define_pop = {	type = nobles	size = 0.005	culture = lower_saxon	religion = spring_kin }
-	define_pop = {	type = clergy	size = 0.024	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = nobles	size = 0.005	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.024	culture = markish	religion = spring_kin }
 	define_pop = {	type = burghers	size = 0.700	culture = eastphalian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 10.642	culture = eastphalian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 0.106	culture = forest_gnomes_culture	religion = artaic }
@@ -4299,7 +4299,7 @@ blankenburg = {
 	define_pop = {	type = peasants	size = 16.330	culture = eastphalian	religion = spring_kin }
 }
 gandersheim = {
-	define_pop = {	type = clergy	size = 0.003	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.003	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 13.019	culture = eastphalian	religion = spring_kin }
 }
 herzberg = {
@@ -4313,7 +4313,7 @@ ballenstedt = {
 	define_pop = {	type = peasants	size = 4.858	culture = eastphalian	religion = spring_kin }
 }
 wernigerode = {
-	define_pop = {	type = burghers	size = 0.118	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = burghers	size = 0.118	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 2.948	culture = eastphalian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 0.027	culture = forest_gnomes_culture	religion = artaic }
 }
@@ -4341,7 +4341,7 @@ halberstadt = {
 	define_pop = {	type = peasants	size = 0.233	culture = forest_gnomes_culture	religion = artaic }
 }
 quedlinburg = {
-	define_pop = {	type = burghers	size = 0.548	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = burghers	size = 0.548	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 13.683	culture = eastphalian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 0.129	culture = forest_gnomes_culture	religion = artaic }
 }
@@ -4615,7 +4615,7 @@ schwerin = {
 	define_pop = {	type = peasants	size = 8.600	culture = polabian	religion = spring_kin }
 }
 hagenow = {
-	define_pop = {	type = clergy	size = 0.003	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.003	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 18.397	culture = western_pomeranian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 7.882	culture = polabian	religion = spring_kin }
 }
@@ -4638,7 +4638,7 @@ doberan = {
 	define_pop = {	type = peasants	size = 2.606	culture = polabian	religion = spring_kin }
 }
 grabow = {
-	define_pop = {	type = clergy	size = 0.006	culture = lower_saxon	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.006	culture = markish	religion = spring_kin }
 	define_pop = {	type = peasants	size = 25.886	culture = western_pomeranian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 11.088	culture = polabian	religion = spring_kin }
 }
@@ -4742,16 +4742,16 @@ demmin = {
 	define_pop = {	type = peasants	size = 6.461	culture = polabian	religion = spring_kin }
 }
 stettin = {
-	define_pop = {	type = nobles	size = 0.018	culture = markish	religion = spring_kin }
-	define_pop = {	type = clergy	size = 0.051	culture = markish	religion = spring_kin }
-	define_pop = {	type = burghers	size = 1.648	culture = markish	religion = spring_kin }
-	define_pop = {	type = peasants	size = 19.301	culture = markish	religion = spring_kin }
+	define_pop = {	type = nobles	size = 0.018	culture = polabian	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.051	culture = polabian	religion = spring_kin }
+	define_pop = {	type = burghers	size = 1.648	culture = polabian	religion = spring_kin }
+	define_pop = {	type = peasants	size = 19.301	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 7.972	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 0.265	culture = forest_gnomes_culture	religion = artaic }
 }
 ueckermunde = {
-	define_pop = {	type = clergy	size = 0.010	culture = markish	religion = spring_kin }
-	define_pop = {	type = peasants	size = 7.399	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.010	culture = polabian	religion = spring_kin }
+	define_pop = {	type = peasants	size = 7.399	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 17.279	culture = polabian	religion = spring_kin }
 }
 kamien = {
@@ -6669,58 +6669,60 @@ kingston = {
 	define_pop = {	type = peasants	size = 10.554	culture = english	religion = circle_brythonic }
 }
 reigate = {
-	define_pop = {	type = peasants	size = 15.916	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 15.916	culture = lower_saxon	religion = wealdism }
 }
 guildford = {
-	define_pop = {	type = peasants	size = 14.826	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 14.826	culture = lower_saxon	religion = wealdism }
 }
 woking = {
-	define_pop = {	type = peasants	size = 18.878	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 18.878	culture = lower_saxon	religion = wealdism }
 }
 southampton = {
-	define_pop = {	type = peasants	size = 15.004	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 15.004	culture = lower_saxon	religion = wealdism }
 }
 portsmouth = {
-	define_pop = {	type = peasants	size = 13.747	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 13.747	culture = lower_saxon	religion = wealdism }
 }
 winchester = {
-	define_pop = {	type = peasants	size = 15.272	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 15.272	culture = lower_saxon	religion = wealdism }
 }
 lymington = {
-	define_pop = {	type = peasants	size = 13.416	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 13.416	culture = lower_saxon	religion = wealdism }
 }
 wight = {
-	define_pop = {	type = peasants	size = 16.515	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 12.515	culture = danish	religion = mertic }
+	define_pop = {	type = peasants	size = 2.011	culture = ulcos_culture	religion = mertic }
+	define_pop = {	type = peasants	size = 1.333	culture = goblin_culture	religion = merzud }
 }
 basingstoke = {
-	define_pop = {	type = peasants	size = 14.388	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 14.388	culture = lower_saxon	religion = wealdism }
 }
 dover = {
-	define_pop = {	type = peasants	size = 24.683	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 24.683	culture = lower_saxon	religion = wealdism }
 }
 canterbury = {
-	define_pop = {	type = peasants	size = 24.322	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 24.322	culture = lower_saxon	religion = wealdism }
 }
 rochester = {
-	define_pop = {	type = peasants	size = 22.103	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 22.103	culture = lower_saxon	religion = wealdism }
 }
 hythe = {
-	define_pop = {	type = peasants	size = 20.124	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 20.124	culture = lower_saxon	religion = wealdism }
 }
 tonbridge = {
-	define_pop = {	type = peasants	size = 22.400	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 22.400	culture = lower_saxon	religion = wealdism }
 }
 shoreham = {
-	define_pop = {	type = peasants	size = 22.185	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 22.185	culture = lower_saxon	religion = wealdism }
 }
 lewes = {
-	define_pop = {	type = peasants	size = 19.384	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 19.384	culture = lower_saxon	religion = wealdism }
 }
 hastings = {
-	define_pop = {	type = peasants	size = 20.540	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 20.540	culture = lower_saxon	religion = wealdism }
 }
 chichester = {
-	define_pop = {	type = peasants	size = 23.027	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 23.027	culture = lower_saxon	religion = wealdism }
 }
 dunstable = {
 	define_pop = {	type = peasants	size = 25.096	culture = english	religion = circle_brythonic }
@@ -6738,13 +6740,16 @@ banbury = {
 	define_pop = {	type = peasants	size = 20.882	culture = english	religion = circle_brythonic }
 }
 windsor = {
-	define_pop = {	type = peasants	size = 13.086	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 7.086	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 5.111	culture = lower_saxon	religion = wealdism }
 }
 reading = {
-	define_pop = {	type = peasants	size = 16.336	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 12.336	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 4.111	culture = lower_saxon	religion = wealdism }
 }
 abingdon = {
-	define_pop = {	type = peasants	size = 15.282	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 9.282	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 3.454	culture = lower_saxon	religion = wealdism }
 }
 buckingham = {
 	define_pop = {	type = peasants	size = 20.373	culture = english	religion = circle_brythonic }
@@ -6859,85 +6864,85 @@ tamworth = {
 	define_pop = {	type = peasants	size = 16.248	culture = english	religion = circle_brythonic }
 }
 lancaster = {
-	define_pop = {	type = peasants	size = 5.807	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 5.807	culture = norwegian	religion = merzud }
 	define_pop = {	type = peasants	size = 2.903	culture = english	religion = circle_brythonic }
 }
 blackburn = {
 	define_pop = {	type = peasants	size = 3.782	culture = english	religion = circle_brythonic }
-	define_pop = {	type = peasants	size = 1.890	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 1.890	culture = norwegian	religion = merzud }
 }
 liverpool = {
 	define_pop = {	type = peasants	size = 5.545	culture = english	religion = circle_brythonic }
-	define_pop = {	type = peasants	size = 2.772	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 2.772	culture = norwegian	religion = merzud }
 }
 preston = {
-	define_pop = {	type = peasants	size = 5.574	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 5.574	culture = norwegian	religion = merzud }
 	define_pop = {	type = peasants	size = 2.787	culture = english	religion = circle_brythonic }
 }
 manchester = {
 	define_pop = {	type = peasants	size = 5.666	culture = english	religion = circle_brythonic }
-	define_pop = {	type = peasants	size = 2.833	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 2.833	culture = norwegian	religion = merzud }
 }
 pennines_01 = {
 }
 pennines_02 = {
 }
 york = {
-	define_pop = {	type = peasants	size = 16.941	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 16.941	culture = norwegian	religion = merzud }
 	define_pop = {	type = peasants	size = 8.469	culture = english	religion = circle_brythonic }
 }
 scarborough = {
-	define_pop = {	type = peasants	size = 17.419	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 17.419	culture = norwegian	religion = merzud }
 }
 bedale = {
-	define_pop = {	type = peasants	size = 21.289	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 21.289	culture = norwegian	religion = merzud }
 }
 richmond = {
-	define_pop = {	type = peasants	size = 17.439	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 17.439	culture = norwegian	religion = merzud }
 }
 whitby = {
-	define_pop = {	type = peasants	size = 18.567	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 18.567	culture = norwegian	religion = merzud }
 }
 north_york_moors = {
 }
 hull = {
-	define_pop = {	type = peasants	size = 13.424	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 13.424	culture = norwegian	religion = merzud }
 	define_pop = {	type = peasants	size = 6.712	culture = english	religion = circle_brythonic }
 }
 bridlington = {
-	define_pop = {	type = peasants	size = 10.811	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 10.811	culture = norwegian	religion = merzud }
 	define_pop = {	type = peasants	size = 6.712	culture = english	religion = circle_brythonic }
 }
 selby = {
-	define_pop = {	type = peasants	size = 12.121	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 12.121	culture = norwegian	religion = merzud }
 	define_pop = {	type = peasants	size = 6.060	culture = english	religion = circle_brythonic }
 }
 norton = {
-	define_pop = {	type = peasants	size = 12.725	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 12.725	culture = norwegian	religion = merzud }
 	define_pop = {	type = peasants	size = 6.363	culture = english	religion = circle_brythonic }
 }
 leeds = {
 	define_pop = {	type = peasants	size = 8.292	culture = english	religion = circle_brythonic }
-	define_pop = {	type = peasants	size = 4.145	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 4.145	culture = norwegian	religion = merzud }
 }
 pontefract = {
 	define_pop = {	type = peasants	size = 9.427	culture = english	religion = circle_brythonic }
-	define_pop = {	type = peasants	size = 4.713	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 4.713	culture = norwegian	religion = merzud }
 }
 skipton = {
-	define_pop = {	type = peasants	size = 8.053	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 8.053	culture = norwegian	religion = merzud }
 	define_pop = {	type = peasants	size = 4.026	culture = english	religion = circle_brythonic }
 }
 wakefield = {
 	define_pop = {	type = peasants	size = 8.506	culture = english	religion = circle_brythonic }
-	define_pop = {	type = peasants	size = 4.253	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 4.253	culture = norwegian	religion = merzud }
 }
 doncaster = {
 	define_pop = {	type = peasants	size = 10.560	culture = english	religion = circle_brythonic }
-	define_pop = {	type = peasants	size = 5.280	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 5.280	culture = norwegian	religion = merzud }
 }
 ripon = {
-	define_pop = {	type = peasants	size = 9.548	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 9.548	culture = norwegian	religion = merzud }
 	define_pop = {	type = peasants	size = 4.773	culture = english	religion = circle_brythonic }
 }
 pennines_04 = {
@@ -6947,48 +6952,48 @@ pennines_05 = {
 pennines_06 = {
 }
 newcastle = {
-	define_pop = {	type = peasants	size = 20.517	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 20.517	culture = norwegian	religion = merzud }
 }
 hexham = {
-	define_pop = {	type = peasants	size = 13.554	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 13.554	culture = norwegian	religion = merzud }
 }
 alnwick = {
-	define_pop = {	type = peasants	size = 21.796	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 21.796	culture = norwegian	religion = merzud }
 }
 morpeth = {
-	define_pop = {	type = peasants	size = 19.686	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 19.686	culture = norwegian	religion = merzud }
 }
 billingham = {
-	define_pop = {	type = peasants	size = 13.684	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 13.684	culture = norwegian	religion = merzud }
 }
 carlisle = {
-	define_pop = {	type = peasants	size = 11.160	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 11.160	culture = norwegian	religion = merzud }
 }
 cockermouth = {
-	define_pop = {	type = peasants	size = 9.313	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 9.313	culture = norwegian	religion = merzud }
 }
 penrith = {
-	define_pop = {	type = peasants	size = 8.599	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 8.599	culture = norwegian	religion = merzud }
 }
 egremont = {
-	define_pop = {	type = peasants	size = 12.089	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 12.089	culture = norwegian	religion = merzud }
 }
 derwent_water = {
 }
 kendal = {
-	define_pop = {	type = peasants	size = 9.349	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 9.349	culture = norwegian	religion = merzud }
 }
 appleby = {
-	define_pop = {	type = peasants	size = 12.394	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 12.394	culture = norwegian	religion = merzud }
 }
 durham = {
-	define_pop = {	type = peasants	size = 18.175	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 18.175	culture = norwegian	religion = merzud }
 }
 darlington = {
-	define_pop = {	type = peasants	size = 13.322	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 13.322	culture = norwegian	religion = merzud }
 }
 stockton = {
-	define_pop = {	type = peasants	size = 17.473	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 17.473	culture = norwegian	religion = merzud }
 }
 pennines_03 = {
 }
@@ -7002,49 +7007,51 @@ nantwich = {
 	define_pop = {	type = peasants	size = 12.176	culture = english	religion = circle_brythonic }
 }
 norwich = {
-	define_pop = {	type = peasants	size = 61.137	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 41.137	culture = northumbrian	religion = wotanism }
 }
 lynn = {
-	define_pop = {	type = peasants	size = 61.147	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 30.147	culture = northumbrian	religion = wotanism }
+	define_pop = {	type = tribesmen	size = 0.233	culture = merfolk_culture	religion = artaic }
 }
 yarmouth = {
-	define_pop = {	type = peasants	size = 53.357	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 33.357	culture = northumbrian	religion = wotanism }
 }
 thetford = {
-	define_pop = {	type = peasants	size = 51.848	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 31.848	culture = northumbrian	religion = wotanism }
 }
 fakenham = {
-	define_pop = {	type = peasants	size = 54.403	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 34.403	culture = northumbrian	religion = wotanism }
 }
 colchester = {
-	define_pop = {	type = peasants	size = 27.204	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 27.204	culture = northumbrian	religion = wotanism }
 }
 chelmsford = {
-	define_pop = {	type = peasants	size = 27.566	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 27.566	culture = northumbrian	religion = wotanism }
 }
 prittlewell = {
-	define_pop = {	type = peasants	size = 27.987	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 27.987	culture = northumbrian	religion = wotanism }
 }
 hedingham = {
-	define_pop = {	type = peasants	size = 22.906	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 22.906	culture = northumbrian	religion = wotanism }
 }
 walden = {
-	define_pop = {	type = peasants	size = 24.543	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 15.543	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 8.123	culture = northumbrian	religion = wotanism }
 }
 barking = {
-	define_pop = {	type = peasants	size = 13.174	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 13.174	culture = northumbrian	religion = wotanism }
 }
 ipswich = {
-	define_pop = {	type = peasants	size = 43.668	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 33.668	culture = northumbrian	religion = wotanism }
 }
 bury = {
-	define_pop = {	type = peasants	size = 36.037	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 26.037	culture = northumbrian	religion = wotanism }
 }
 lowestoft = {
-	define_pop = {	type = peasants	size = 41.298	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 21.298	culture = northumbrian	religion = wotanism }
 }
 lavenham = {
-	define_pop = {	type = peasants	size = 48.384	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 28.384	culture = northumbrian	religion = wotanism }
 }
 cambridge = {
 	define_pop = {	type = peasants	size = 23.839	culture = english	religion = circle_brythonic }
@@ -7066,80 +7073,87 @@ st_albans = {
 }
 launceston = {
 	define_pop = {	type = peasants	size = 12.172	culture = cornish	religion = circle_irish }
-	define_pop = {	type = peasants	size = 4.139	culture = english	religion = circle_brythonic }
+	define_pop = {	type = tribesmen	size = 2.139	culture = feytouched	religion = artaic }
+	define_pop = {	type = tribesmen	size = 1.333	culture = merfolk_culture	religion = artaic }
 }
 truro = {
 	define_pop = {	type = peasants	size = 15.359	culture = cornish	religion = circle_irish }
-	define_pop = {	type = peasants	size = 1.025	culture = english	religion = circle_brythonic }
+	define_pop = {	type = tribesmen	size = 1.025	culture = merfolk_culture	religion = artaic }
+	define_pop = {	type = tribesmen	size = 0.577	culture = feytouched	religion = artaic }
 }
 bodmin = {
 	define_pop = {	type = peasants	size = 13.895	culture = cornish	religion = circle_irish }
-	define_pop = {	type = peasants	size = 0.738	culture = english	religion = circle_brythonic }
+	define_pop = {	type = tribesmen	size = 0.738	culture = feytouched	religion = artaic }
+	define_pop = {	type = tribesmen	size = 0.444	culture = merfolk_culture	religion = artaic }
 }
 scilly_isles = {
 }
 wells = {
-	define_pop = {	type = peasants	size = 18.444	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 18.444	culture = cornish	religion = circle_irish }
 }
 taunton = {
-	define_pop = {	type = peasants	size = 25.166	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 18.166	culture = cornish	religion = circle_irish }
 }
 bath = {
-	define_pop = {	type = peasants	size = 27.620	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 27.620	culture = lower_saxon	religion = wealdism }
 }
 portishead = {
-	define_pop = {	type = peasants	size = 24.076	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 14.076	culture = cornish	religion = circle_irish }
 }
 minehead = {
-	define_pop = {	type = peasants	size = 29.484	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 19.484	culture = cornish	religion = circle_irish }
 }
 plymouth = {
-	define_pop = {	type = peasants	size = 18.877	culture = english	religion = circle_brythonic }
-	define_pop = {	type = peasants	size = 1.903	culture = cornish	religion = circle_irish }
+	define_pop = {	type = peasants	size = 27.877	culture = cornish	religion = circle_irish }
+	define_pop = {	type = tribesmen	size = 1.903	culture = feytouched	religion = artaic }
+	define_pop = {	type = tribesmen	size = 0.845	culture = merfolk_culture	religion = artaic }
 }
 exeter = {
-	define_pop = {	type = peasants	size = 20.656	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 20.656	culture = cornish	religion = circle_irish }
 }
 barnstaple = {
-	define_pop = {	type = peasants	size = 18.259	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 18.259	culture = cornish	religion = circle_irish }
 }
 bideford = {
-	define_pop = {	type = peasants	size = 18.846	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 18.846	culture = cornish	religion = circle_irish }
 }
 bampton = {
-	define_pop = {	type = peasants	size = 18.103	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 18.103	culture = cornish	religion = circle_irish }
 }
 okehampton = {
-	define_pop = {	type = peasants	size = 19.296	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 19.296	cculture = cornish	religion = circle_irish }
 }
 dartmoor = {
 }
 poole = {
-	define_pop = {	type = peasants	size = 19.272	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 19.272	culture = lower_saxon	religion = wealdism }
 }
 weymouth = {
-	define_pop = {	type = peasants	size = 23.037	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 23.037	culture = lower_saxon	religion = wealdism }
 }
 dorchester = {
-	define_pop = {	type = peasants	size = 19.224	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 15.224	culture = cornish	religion = circle_irish }
 }
 shaftesbury = {
-	define_pop = {	type = peasants	size = 17.615	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 17.615	culture = lower_saxon	religion = wealdism }
 }
 salisbury = {
-	define_pop = {	type = peasants	size = 31.242	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 31.242	culture = lower_saxon	religion = wealdism }
 }
 trowbridge = {
-	define_pop = {	type = peasants	size = 29.427	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 29.427	culture = lower_saxon	religion = wealdism }
 }
 chippenham = {
-	define_pop = {	type = peasants	size = 25.704	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 14.704	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 7.459	culture = lower_saxon	religion = wealdism }
 }
 amesbury = {
-	define_pop = {	type = peasants	size = 33.934	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 33.934	culture = lower_saxon	religion = wealdism }
 }
 bristol = {
-	define_pop = {	type = peasants	size = 34.867	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 15.867	culture = welsh	religion = circle_irish }
+	define_pop = {	type = peasants	size = 7.482	culture = english	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 6.431	culture = lower_saxon	religion = wealdism }
 }
 gloucester = {
 	define_pop = {	type = peasants	size = 29.148	culture = english	religion = circle_brythonic }
@@ -7294,7 +7308,7 @@ mann = {
 	define_pop = {	type = clergy	size = 0.006	culture = norse_gael	religion = circle_irish }
 	define_pop = {	type = peasants	size = 0.445	culture = scottish	religion = circle_irish }
 	define_pop = {	type = peasants	size = 0.264	culture = english	religion = circle_brythonic }
-	define_pop = {	type = peasants	size = 0.636	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 0.636	culture = norwegian	religion = merzud }
 	define_pop = {	type = tribesmen	size = 3.162	culture = norse_gael	religion = circle_irish }
 }
 edinburgh = {
@@ -7303,7 +7317,7 @@ edinburgh = {
 	define_pop = {	type = burghers	size = 0.423	culture = scottish	religion = circle_irish }
 	define_pop = {	type = burghers	size = 0.307	culture = low_franconian	religion = wotanism }
 	define_pop = {	type = peasants	size = 13.949	culture = scottish	religion = circle_irish }
-	define_pop = {	type = peasants	size = 0.966	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 0.966	culture = norwegian	religion = merzud }
 	define_pop = {	type = peasants	size = 1.225	culture = french	religion = circle_gaulish }
 	define_pop = {	type = peasants	size = 1.120	culture = low_franconian	religion = wotanism }
 	define_pop = {	type = tribesmen	size = 5.298	culture = highland	religion = circle_irish }
@@ -7376,7 +7390,7 @@ loch_lomond = {
 roxburgh = {
 	define_pop = {	type = clergy	size = 0.190	culture = scottish	religion = circle_irish }
 	define_pop = {	type = peasants	size = 17.568	culture = scottish	religion = circle_irish }
-	define_pop = {	type = peasants	size = 3.295	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 3.295	culture = norwegian	religion = merzud }
 }
 selkirk = {
 	define_pop = {	type = clergy	size = 0.175	culture = scottish	religion = circle_irish }
@@ -7390,7 +7404,7 @@ berwick = {
 	define_pop = {	type = clergy	size = 0.090	culture = scottish	religion = circle_irish }
 	define_pop = {	type = burghers	size = 2.496	culture = scottish	religion = circle_irish }
 	define_pop = {	type = peasants	size = 21.608	culture = scottish	religion = circle_irish }
-	define_pop = {	type = peasants	size = 3.389	culture = northumbrian	religion = circle_brythonic }
+	define_pop = {	type = peasants	size = 3.389	culture = norwegian	religion = merzud }
 }
 dunfermline = {
 	define_pop = {	type = nobles	size = 0.014	culture = scottish	religion = circle_irish }
@@ -18206,7 +18220,7 @@ sulechow = {
 	define_pop = {	type = peasants	size = 3.669	culture = vreadhis_domain	religion = artaic }
 }
 zary = {
-	define_pop = {	type = clergy	size = 0.006	culture = markish	religion = spring_kin }
+	define_pop = {	type = clergy	size = 0.006	culture = polabian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 0.970	culture = silesian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 6.305	culture = sorbian	religion = spring_kin }
 	define_pop = {	type = peasants	size = 2.766	culture = german_silesian	religion = artaic }

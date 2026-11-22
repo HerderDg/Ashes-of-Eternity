@@ -6,8 +6,8 @@
 	tags = { swedish_gfx western_european_gfx european_gfx }
 
 	opinions = {
-		danish = enemy
-		finnish = positive
+		gutnish = enemy
+		icelandic = positive
 	}
 
 	culture_groups = {
@@ -25,8 +25,8 @@ gutnish = {
 	tags = { swedish_gfx western_european_gfx european_gfx }
 
 	opinions = {
-		danish = positive
-		swedish = positive
+		danish = negative
+		swedish = negative
 	}
 
 	culture_groups = {
@@ -45,6 +45,9 @@ danish = {
 
 	opinions = {
 		swedish = negative
+		icelandic = negative
+		northumbrian = negative
+		northumbrian = negative
 	}
 
 	culture_groups = {
@@ -66,7 +69,6 @@ norwegian = {
 		norn_culture = kindred
 		swedish = kindred
 		icelandic = kindred
-		norse_gael = positive
 	}
 
 	culture_groups = {
@@ -87,7 +89,7 @@ icelandic = {
 	opinions = {
 		norn_culture = kindred
 		norwegian = kindred
-		norse_gael = positive
+		danish = enemy
 	}
 
 	culture_groups = {
@@ -126,15 +128,33 @@ norn_culture = {
 
 	opinions = {
 		icelandic = kindred
-		norwegian = kindred
-		norse_gael = positive
+		swedish = kindred
 	}
 
 	culture_groups = {
 		scandinavian_group
-		scottish_group
 	}
 	
 	use_patronym = yes
 
+}
+
+northumbrian = { #Jutish
+	language = icelandic_dialect
+	
+	color = hsv360 { 200 85 95 }
+	
+	tags = { icelandic_gfx norwegian_gfx western_european_gfx european_gfx }
+
+	opinions = {
+		icelandic = kindred
+		swedish = kindred
+		danish = enemy
+	}
+
+	culture_groups = {
+		scandinavian_group
+	}
+
+	use_patronym = yes
 }

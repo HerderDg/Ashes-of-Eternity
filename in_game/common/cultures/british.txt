@@ -40,25 +40,6 @@
 	}
 }
 
-northumbrian = {
-	language = northumbrian_dialect
-	
-	color = map_NOL
-	
-	tags = { english_gfx north_british_gfx british_gfx western_european_gfx european_gfx }
-
-	opinions = {
-		english = kindred 
-		scottish = positive
-		anglo_irish = positive
-		norman = enemy
-	}
-
-	culture_groups = {
-		british_group
-	}
-}
-
 scottish = {
 	language = scots_dialect
 	

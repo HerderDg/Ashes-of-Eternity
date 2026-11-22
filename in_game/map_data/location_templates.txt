@@ -835,47 +835,47 @@ lubeck = { topography = flatland vegetation = grasslands climate = oceanic relig
 heiligenhafen = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = holsatian raw_material = salt natural_harbor_suitability = 0.00}
 ratzeburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = western_pomeranian raw_material = livestock}
 eutin = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = holsatian raw_material = wool natural_harbor_suitability = 0.00}
-lauenburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = wool}
+lauenburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = wool}
 kiel = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = holsatian raw_material = livestock natural_harbor_suitability = 0.75}
 heide = { topography = wetlands vegetation = grasslands climate = oceanic religion = wotanism culture = frisian raw_material = fish natural_harbor_suitability = 0.00}
 steinburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = holsatian raw_material = legumes natural_harbor_suitability = 0.00}
 rendsburg = { topography = flatland vegetation = woods climate = oceanic religion = spring_kin culture = holsatian raw_material = wild_game}
-stormarn = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = salt}
+stormarn = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = salt}
 segeberg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = holsatian raw_material = horses}
 pinneberg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = holsatian raw_material = beeswax natural_harbor_suitability = 0.00}
 plon = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = holsatian raw_material = fish natural_harbor_suitability = 0.00}
-chojna = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = markish raw_material = fish}
-soltyn = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = markish raw_material = fur}
-gorzow = { topography = wetlands vegetation = woods climate = continental religion = spring_kin culture = markish raw_material = wool}
+chojna = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = polabian raw_material = fish}
+soltyn = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = polabian raw_material = fur}
+gorzow = { topography = wetlands vegetation = woods climate = continental religion = spring_kin culture = polabian raw_material = wool}
 santok = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = greater_polish raw_material = lumber}
-torzym = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = markish raw_material = millet}
-stendal = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = fruit}
-gardelegen = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = markish raw_material = fur}
-salzwedel = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = fiber_crops}
-osterburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = wheat}
-haldensleben = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = markish raw_material = wool}
-wolmirstedt = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = livestock}
-havelberg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = livestock}
-wittstock = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = markish raw_material = wool}
-ruppin = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = markish raw_material = medicaments}
-pritzwalk = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = markish raw_material = legumes}
-wittenberge = { topography = flatland vegetation = woods climate = oceanic religion = spring_kin culture = markish raw_material = wool}
+torzym = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = polabian raw_material = millet}
+stendal = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = polabian raw_material = fruit}
+gardelegen = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = polabian raw_material = fur}
+salzwedel = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = polabian raw_material = fiber_crops}
+osterburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = polabian raw_material = wheat}
+haldensleben = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = polabian raw_material = wool}
+wolmirstedt = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = polabian raw_material = livestock}
+havelberg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = polabian raw_material = livestock}
+wittstock = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = polabian raw_material = wool}
+ruppin = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = polabian raw_material = medicaments}
+pritzwalk = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = polabian raw_material = legumes}
+wittenberge = { topography = flatland vegetation = woods climate = oceanic religion = spring_kin culture = polabian raw_material = wool}
 prenzlau = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = western_pomeranian raw_material = wool}
-templin = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = markish raw_material = wild_game}
-angermunde = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = markish raw_material = lumber}
-berlin = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = markish raw_material = fiber_crops}
-teltow = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = markish raw_material = wool}
-treuenbrietzen = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = markish raw_material = legumes}
-herzfelde = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = markish raw_material = legumes}
-freienwalde = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = markish raw_material = livestock}
-lebus = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = markish raw_material = wild_game}
-brandenburg = { topography = wetlands vegetation = grasslands climate = continental religion = spring_kin culture = markish raw_material = millet}
-potsdam = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = markish raw_material = livestock}
-juterbog = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = markish raw_material = millet}
+templin = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = polabian raw_material = wild_game}
+angermunde = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = polabian raw_material = lumber}
+berlin = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = polabian raw_material = fiber_crops}
+teltow = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = polabian raw_material = wool}
+treuenbrietzen = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = polabian raw_material = legumes}
+herzfelde = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = polabian raw_material = legumes}
+freienwalde = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = polabian raw_material = livestock}
+lebus = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = polabian raw_material = wild_game}
+brandenburg = { topography = wetlands vegetation = grasslands climate = continental religion = spring_kin culture = polabian raw_material = millet}
+potsdam = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = polabian raw_material = livestock}
+juterbog = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = polabian raw_material = millet}
 schweinitz = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = saxon raw_material = stone}
 zerbst = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = saxon raw_material = fiber_crops}
 wittenberg = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = saxon raw_material = livestock}
-belzig = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = markish raw_material = sand}
+belzig = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = polabian raw_material = sand}
 bitterfeld = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = saxon raw_material = wool}
 cottbus = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = sorbian raw_material = livestock}
 guben = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = sorbian raw_material = clay}
@@ -884,7 +884,7 @@ calau = { topography = flatland vegetation = woods climate = continental religio
 lubben = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = sorbian raw_material = legumes}
 luckau = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = sorbian raw_material = lumber}
 beeskow = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = sorbian raw_material = fish}
-zossen = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = markish raw_material = fur}
+zossen = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = polabian raw_material = fur}
 bitburg = { topography = hills vegetation = woods climate = oceanic religion = wotanism culture = westphalian raw_material = fur}
 prum = { topography = hills vegetation = woods climate = continental religion = wotanism culture = westphalian raw_material = medicaments}
 daun = { topography = hills vegetation = woods climate = continental religion = wotanism culture = westphalian raw_material = lead}
@@ -957,107 +957,107 @@ diez = { topography = flatland vegetation = grasslands climate = oceanic religio
 usingen = { topography = hills vegetation = woods climate = continental religion = wotanism culture = westphalian raw_material = stone}
 katzenelnbogen = { topography = hills vegetation = woods climate = oceanic religion = wotanism culture = westphalian raw_material = beeswax}
 hadamar = { topography = flatland vegetation = woods climate = continental religion = wotanism culture = westphalian raw_material = wild_game}
-munster = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = millet}
-warendorf = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = wool}
-ahaus = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = livestock}
-horstmar = { topography = flatland vegetation = woods climate = oceanic religion = spring_kin culture = lower_saxon raw_material = stone}
-dulmen = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = fiber_crops}
-bielefeld = { topography = flatland vegetation = farmland climate = oceanic religion = spring_kin culture = lower_saxon raw_material = livestock}
-osnabruck = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = coal}
-minden = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = beeswax}
+munster = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = millet}
+warendorf = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = wool}
+ahaus = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = livestock}
+horstmar = { topography = flatland vegetation = woods climate = oceanic religion = spring_kin culture = markish raw_material = stone}
+dulmen = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = fiber_crops}
+bielefeld = { topography = flatland vegetation = farmland climate = oceanic religion = spring_kin culture = markish raw_material = livestock}
+osnabruck = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = coal}
+minden = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = beeswax}
 lippstadt = { topography = flatland vegetation = grasslands climate = oceanic religion = wotanism culture = rhine_franconian raw_material = legumes}
-soest = { topography = flatland vegetation = farmland climate = oceanic religion = spring_kin culture = lower_saxon raw_material = livestock}
-paderborn = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = millet}
-detmold = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = salt}
-hoxter = { topography = hills vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = wheat}
+soest = { topography = flatland vegetation = farmland climate = oceanic religion = spring_kin culture = markish raw_material = livestock}
+paderborn = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = millet}
+detmold = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = salt}
+hoxter = { topography = hills vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = wheat}
 warburg = { topography = flatland vegetation = grasslands climate = oceanic religion = wotanism culture = rhine_franconian raw_material = livestock}
 buren = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = rhine_franconian raw_material = wheat}
-rietberg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = clay}
+rietberg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = clay}
 berleburg = { topography = hills vegetation = woods climate = continental religion = wotanism culture = rhine_franconian raw_material = stone}
 siegen = { topography = hills vegetation = woods climate = oceanic religion = wotanism culture = rhine_franconian raw_material = iron}
-altena = { topography = hills vegetation = woods climate = oceanic religion = spring_kin culture = lower_saxon raw_material = iron}
-arnsberg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = fiber_crops}
+altena = { topography = hills vegetation = woods climate = oceanic religion = spring_kin culture = markish raw_material = iron}
+arnsberg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = fiber_crops}
 meschede = { topography = hills vegetation = woods climate = continental religion = wotanism culture = rhine_franconian raw_material = lumber}
 brilon = { topography = hills vegetation = woods climate = continental religion = wotanism culture = rhine_franconian raw_material = lead}
 attendorn = { topography = hills vegetation = woods climate = continental religion = wotanism culture = rhine_franconian raw_material = fur}
 essen = { topography = flatland vegetation = grasslands climate = oceanic religion = wotanism culture = westphalian raw_material = coal}
-recklinghausen = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = sand}
-dortmund = { topography = flatland vegetation = farmland climate = oceanic religion = spring_kin culture = lower_saxon raw_material = coal}
+recklinghausen = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = sand}
+dortmund = { topography = flatland vegetation = farmland climate = oceanic religion = spring_kin culture = markish raw_material = coal}
 wesel = { topography = flatland vegetation = grasslands climate = oceanic religion = wotanism culture = westphalian raw_material = wool}
-hamm = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = salt}
-bochum = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = millet}
-oldenburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = wool}
+hamm = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = salt}
+bochum = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = millet}
+oldenburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = wool}
 elsfleth = { topography = wetlands vegetation = grasslands climate = oceanic religion = wotanism culture = frisian raw_material = fish natural_harbor_suitability = 0.40}
 gestenthorpe = { topography = wetlands vegetation = grasslands climate = oceanic religion = wotanism culture = frisian raw_material = salt natural_harbor_suitability = 0.40}
-bremen = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = wool natural_harbor_suitability = 0.25}
-osterholz = { topography = wetlands vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = livestock natural_harbor_suitability = 0.00}
-friesoythe = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = millet}
-delmenhorst = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = legumes natural_harbor_suitability = 0.00}
-lingen = { topography = flatland vegetation = woods climate = oceanic religion = spring_kin culture = lower_saxon raw_material = sand}
+bremen = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = wool natural_harbor_suitability = 0.25}
+osterholz = { topography = wetlands vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = livestock natural_harbor_suitability = 0.00}
+friesoythe = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = millet}
+delmenhorst = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = legumes natural_harbor_suitability = 0.00}
+lingen = { topography = flatland vegetation = woods climate = oceanic religion = spring_kin culture = markish raw_material = sand}
 bentheim = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = low_franconian raw_material = marble}
-meppen = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = millet}
-cloppenburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = livestock}
-bersenbruck = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = legumes}
-tecklenburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = fiber_crops}
-rheine = { topography = flatland vegetation = woods climate = oceanic religion = spring_kin culture = lower_saxon raw_material = lumber}
-aschendorf = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = wool}
-nienburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = clay}
-hoya = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = wheat}
-diepholz = { topography = wetlands vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = stone}
-vechta = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = wool}
-harburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = wool}
-stade = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = fruit natural_harbor_suitability = 0.00}
-hamburg = { topography = wetlands vegetation = farmland climate = oceanic religion = spring_kin culture = lower_saxon raw_material = wheat natural_harbor_suitability = 0.75}
+meppen = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = millet}
+cloppenburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = livestock}
+bersenbruck = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = legumes}
+tecklenburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = fiber_crops}
+rheine = { topography = flatland vegetation = woods climate = oceanic religion = spring_kin culture = markish raw_material = lumber}
+aschendorf = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = wool}
+nienburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = clay}
+hoya = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = wheat}
+diepholz = { topography = wetlands vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = stone}
+vechta = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = wool}
+harburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = wool}
+stade = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = fruit natural_harbor_suitability = 0.00}
+hamburg = { topography = wetlands vegetation = farmland climate = oceanic religion = spring_kin culture = markish raw_material = wheat natural_harbor_suitability = 0.75}
 neuhaus = { topography = wetlands vegetation = grasslands climate = oceanic religion = wotanism culture = frisian raw_material = sand natural_harbor_suitability = 0.00}
 ritzebuttel = { topography = wetlands vegetation = grasslands climate = oceanic religion = wotanism culture = frisian raw_material = fish natural_harbor_suitability = 0.00}
-bremervorde = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = millet}
-hildesheim = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = legumes}
-hanover = { topography = flatland vegetation = farmland climate = oceanic religion = spring_kin culture = lower_saxon raw_material = fiber_crops}
-burgdorf = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = millet}
-buckeburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = wool}
-hamelin = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = horses}
-neustadt_am_rubenberge = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = livestock}
-brunswick = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = salt}
-wolfenbuttel = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = livestock}
-helmstedt = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = lower_saxon raw_material = millet}
-gifhorn = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = fruit}
-meinersen = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = clay}
-holzminden = { topography = hills vegetation = grasslands climate = continental religion = spring_kin culture = lower_saxon raw_material = sand}
+bremervorde = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = millet}
+hildesheim = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = legumes}
+hanover = { topography = flatland vegetation = farmland climate = oceanic religion = spring_kin culture = markish raw_material = fiber_crops}
+burgdorf = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = millet}
+buckeburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = wool}
+hamelin = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = horses}
+neustadt_am_rubenberge = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = livestock}
+brunswick = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = salt}
+wolfenbuttel = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = livestock}
+helmstedt = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = markish raw_material = millet}
+gifhorn = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = fruit}
+meinersen = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = clay}
+holzminden = { topography = hills vegetation = grasslands climate = continental religion = spring_kin culture = markish raw_material = sand}
 gottingen = { topography = flatland vegetation = grasslands climate = continental religion = wotanism culture = rhine_franconian raw_material = fiber_crops}
-einbeck = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = lower_saxon raw_material = wool}
+einbeck = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = markish raw_material = wool}
 hofgeismar = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = rhine_franconian raw_material = lumber}
 muhlhausen = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = saxon raw_material = wool}
-duderstadt = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = lower_saxon raw_material = livestock}
-dannenberg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = sand}
-luneburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = salt}
-uelzen = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = millet}
-winsen = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = legumes}
-soltau = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = livestock}
-winsen_aller = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = sand}
-isenhagen = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = livestock}
-ebstorf = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = wool}
-luchow = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = clay}
-celle = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = wool}
-fallingbostel = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = legumes}
-verden = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = fiber_crops}
-zeven = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = legumes}
-achim = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = millet}
+duderstadt = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = markish raw_material = livestock}
+dannenberg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = sand}
+luneburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = salt}
+uelzen = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = millet}
+winsen = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = legumes}
+soltau = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = livestock}
+winsen_aller = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = sand}
+isenhagen = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = livestock}
+ebstorf = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = wool}
+luchow = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = clay}
+celle = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = wool}
+fallingbostel = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = legumes}
+verden = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = fiber_crops}
+zeven = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = legumes}
+achim = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = millet}
 nordhausen = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = saxon raw_material = legumes}
 sangerhausen = { topography = hills vegetation = grasslands climate = continental religion = spring_kin culture = saxon raw_material = horses}
-goslar = { modifier = rammelsberg_silver_mines_base topography = flatland vegetation = woods climate = continental religion = spring_kin culture = lower_saxon raw_material = silver}
-alfeld = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = lead}
-blankenburg = { topography = plateau vegetation = woods climate = continental religion = spring_kin culture = lower_saxon raw_material = lumber}
-gandersheim = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = lower_saxon raw_material = millet}
-herzberg = { topography = hills vegetation = woods climate = continental religion = spring_kin culture = lower_saxon raw_material = copper}
+goslar = { modifier = rammelsberg_silver_mines_base topography = flatland vegetation = woods climate = continental religion = spring_kin culture = markish raw_material = silver}
+alfeld = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = lead}
+blankenburg = { topography = plateau vegetation = woods climate = continental religion = spring_kin culture = markish raw_material = lumber}
+gandersheim = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = markish raw_material = millet}
+herzberg = { topography = hills vegetation = woods climate = continental religion = spring_kin culture = markish raw_material = copper}
 ballenstedt = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = saxon raw_material = medicaments}
-wernigerode = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = lower_saxon raw_material = fur}
-magdeburg = { topography = flatland vegetation = farmland climate = oceanic religion = spring_kin culture = markish raw_material = legumes}
+wernigerode = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = markish raw_material = fur}
+magdeburg = { topography = flatland vegetation = farmland climate = oceanic religion = spring_kin culture = polabian raw_material = legumes}
 bernburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = saxon raw_material = livestock}
-calbe = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = millet}
-halberstadt = { topography = flatland vegetation = farmland climate = continental religion = spring_kin culture = lower_saxon raw_material = horses}
+calbe = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = polabian raw_material = millet}
+halberstadt = { topography = flatland vegetation = farmland climate = continental religion = spring_kin culture = markish raw_material = horses}
 quedlinburg = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = saxon raw_material = wild_game}
-burg = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = markish raw_material = clay}
-jerichow = { topography = flatland vegetation = woods climate = oceanic religion = spring_kin culture = markish raw_material = lumber}
+burg = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = polabian raw_material = clay}
+jerichow = { topography = flatland vegetation = woods climate = oceanic religion = spring_kin culture = polabian raw_material = lumber}
 gorlitz = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = sorbian raw_material = lumber}
 bautzen = { topography = hills vegetation = grasslands climate = continental religion = spring_kin culture = sorbian raw_material = stone}
 zittau = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = sorbian raw_material = copper}
@@ -1108,11 +1108,11 @@ beichlingen = { topography = flatland vegetation = grasslands climate = continen
 merseburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = saxon raw_material = fruit}
 eisleben = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = saxon raw_material = copper}
 schwerin = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = western_pomeranian raw_material = wheat}
-hagenow = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = clay}
+hagenow = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = clay}
 grevesmuhlen = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = western_pomeranian raw_material = sand natural_harbor_suitability = 0.00}
 wismar = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = western_pomeranian raw_material = legumes natural_harbor_suitability = 0.60}
 doberan = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = western_pomeranian raw_material = fish natural_harbor_suitability = 0.00}
-grabow = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = lower_saxon raw_material = livestock}
+grabow = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = markish raw_material = livestock}
 rostock = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = western_pomeranian raw_material = fiber_crops natural_harbor_suitability = 0.75}
 butzow = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = western_pomeranian raw_material = livestock}
 gustrow = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = western_pomeranian raw_material = millet}
@@ -1120,7 +1120,7 @@ parchim = { topography = flatland vegetation = woods climate = continental relig
 malchin = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = western_pomeranian raw_material = wheat}
 waren = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = western_pomeranian raw_material = livestock}
 neubrandenburg = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = western_pomeranian raw_material = clay}
-strelitz = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = markish raw_material = beeswax}
+strelitz = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = polabian raw_material = beeswax}
 malchow = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = western_pomeranian raw_material = fish}
 lake_muritz = { topography = lakes climate = continental}
 stralsund = { topography = flatland vegetation = woods climate = oceanic religion = spring_kin culture = western_pomeranian raw_material = amber natural_harbor_suitability = 0.50}
@@ -1143,17 +1143,17 @@ kolobrzeg = { topography = flatland vegetation = grasslands climate = continenta
 swidwin = { topography = flatland vegetation = woods climate = continental religion = nahuatl culture = saurid_culture raw_material = fiber_crops}
 resko = { topography = flatland vegetation = woods climate = continental religion = nahuatl culture = saurid_culture raw_material = lumber}
 bobolice = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = eastern_pomeranian raw_material = lumber}
-nowoszczecin = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = markish raw_material = iron}
+nowoszczecin = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = polabian raw_material = iron}
 slupsk = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = eastern_pomeranian raw_material = amber natural_harbor_suitability = 0.00}
 lebork = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = kashubian raw_material = fish natural_harbor_suitability = 0.00}
 bytow = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = kashubian raw_material = lumber}
 miastko = { topography = flatland vegetation = forest climate = continental religion = spring_kin culture = eastern_pomeranian raw_material = wild_game}
 slawno = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = eastern_pomeranian raw_material = sand natural_harbor_suitability = 0.00}
 lebsko_lake = { topography = lakes climate = continental}
-pyrzyce = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = markish raw_material = medicaments}
-choszczno = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = markish raw_material = wild_game}
-szadzko = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = markish raw_material = millet}
-gryfow = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = markish raw_material = wild_game}
+pyrzyce = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = polabian raw_material = medicaments}
+choszczno = { topography = flatland vegetation = woods climate = continental religion = spring_kin culture = polabian raw_material = wild_game}
+szadzko = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = polabian raw_material = millet}
+gryfow = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = polabian raw_material = wild_game}
 drawsko = { topography = flatland vegetation = woods climate = continental religion = nahuatl culture = saurid_culture raw_material = legumes}
 vienna = { topography = flatland vegetation = farmland climate = continental religion = spring_kin culture = slovene raw_material = fiber_crops}
 austria_baden = { topography = flatland vegetation = grasslands climate = continental religion = spring_kin culture = slovene raw_material = clay}
@@ -1538,24 +1538,24 @@ mulhouse = { topography = flatland vegetation = farmland climate = oceanic relig
 london = { topography = flatland vegetation = farmland climate = oceanic religion = circle_brythonic culture = english raw_material = wheat natural_harbor_suitability = 0.80}
 harrow = { topography = flatland vegetation = farmland climate = oceanic religion = circle_brythonic culture = english raw_material = wheat}
 kingston = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = legumes}
-reigate = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = wheat}
-guildford = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = beeswax}
-woking = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = horses}
-southampton = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = wild_game natural_harbor_suitability = 0.75}
-portsmouth = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = lumber natural_harbor_suitability = 1.00}
-winchester = { topography = flatland vegetation = farmland climate = oceanic religion = circle_brythonic culture = english raw_material = fruit}
-lymington = { topography = flatland vegetation = forest climate = oceanic religion = circle_brythonic culture = english raw_material = salt natural_harbor_suitability = 0.25}
-wight = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = wild_game natural_harbor_suitability = 0.00}
-basingstoke = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = wool}
-dover = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = fish natural_harbor_suitability = 0.40}
-canterbury = { topography = flatland vegetation = farmland climate = oceanic religion = circle_brythonic culture = english raw_material = salt natural_harbor_suitability = 0.00}
-rochester = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = fruit natural_harbor_suitability = 0.60}
-hythe = { topography = wetlands vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = livestock natural_harbor_suitability = 0.00}
-tonbridge = { topography = flatland vegetation = forest climate = oceanic religion = circle_brythonic culture = english raw_material = wool}
-shoreham = { topography = flatland vegetation = forest climate = oceanic religion = circle_brythonic culture = english raw_material = lumber natural_harbor_suitability = 0.25}
-lewes = { topography = flatland vegetation = forest climate = oceanic religion = circle_brythonic culture = english raw_material = iron natural_harbor_suitability = 0.00}
-hastings = { topography = flatland vegetation = forest climate = oceanic religion = circle_brythonic culture = english raw_material = iron natural_harbor_suitability = 0.00}
-chichester = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = stone natural_harbor_suitability = 0.50}
+reigate = { topography = flatland vegetation = woods climate = oceanic religion = wealdism culture = lower_saxon raw_material = wheat}
+guildford = { topography = flatland vegetation = woods climate = oceanic religion = wealdism culture = lower_saxon raw_material = beeswax}
+woking = { topography = flatland vegetation = grasslands climate = oceanic religion = wealdism culture = lower_saxon raw_material = horses}
+southampton = { topography = flatland vegetation = grasslands climate = oceanic religion = wealdism culture = lower_saxon raw_material = wild_game natural_harbor_suitability = 0.75}
+portsmouth = { topography = flatland vegetation = woods climate = oceanic religion = wealdism culture = lower_saxon raw_material = lumber natural_harbor_suitability = 1.00}
+winchester = { topography = flatland vegetation = farmland climate = oceanic religion = wealdism culture = lower_saxon raw_material = fruit}
+lymington = { topography = flatland vegetation = forest climate = oceanic religion = wealdism culture = lower_saxon raw_material = salt natural_harbor_suitability = 0.25}
+wight = { topography = flatland vegetation = grasslands climate = oceanic religion = mertic culture = danish raw_material = wild_game natural_harbor_suitability = 0.00}
+basingstoke = { topography = flatland vegetation = grasslands climate = oceanic religion = wealdism culture = lower_saxon raw_material = wool}
+dover = { topography = flatland vegetation = grasslands climate = oceanic religion = wealdism culture = lower_saxon raw_material = fish natural_harbor_suitability = 0.40}
+canterbury = { topography = flatland vegetation = farmland climate = oceanic religion = wealdism culture = lower_saxon raw_material = salt natural_harbor_suitability = 0.00}
+rochester = { topography = flatland vegetation = grasslands climate = oceanic religion = wealdism culture = lower_saxon raw_material = fruit natural_harbor_suitability = 0.60}
+hythe = { topography = wetlands vegetation = woods climate = oceanic religion = wealdism culture = lower_saxon raw_material = livestock natural_harbor_suitability = 0.00}
+tonbridge = { topography = flatland vegetation = forest climate = oceanic religion = wealdism culture = lower_saxon raw_material = wool}
+shoreham = { topography = flatland vegetation = forest climate = oceanic religion = wealdism culture = lower_saxon raw_material = lumber natural_harbor_suitability = 0.25}
+lewes = { topography = flatland vegetation = forest climate = oceanic religion = wealdism culture = lower_saxon raw_material = iron natural_harbor_suitability = 0.00}
+hastings = { topography = flatland vegetation = forest climate = oceanic religion = wealdism culture = lower_saxon raw_material = iron natural_harbor_suitability = 0.00}
+chichester = { topography = flatland vegetation = woods climate = oceanic religion = wealdism culture = lower_saxon raw_material = stone natural_harbor_suitability = 0.50}
 dunstable = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = wool}
 bedford = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = legumes}
 oxford = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = medicaments}
@@ -1600,66 +1600,66 @@ kidderminster = { topography = flatland vegetation = woods climate = oceanic rel
 stafford = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = beeswax}
 stoke = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = lumber}
 tamworth = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = livestock}
-lancaster = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = livestock natural_harbor_suitability = 0.25}
+lancaster = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = livestock natural_harbor_suitability = 0.25}
 blackburn = { topography = hills vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = coal}
 liverpool = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = sand natural_harbor_suitability = 0.80}
 preston = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = wool natural_harbor_suitability = 0.20}
 manchester = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = coal}
 pennines_01 = { topography = hills_wasteland vegetation = sparse climate = continental}
 pennines_02 = { topography = hills_wasteland vegetation = sparse climate = continental}
-york = { topography = flatland vegetation = farmland climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = wheat}
-scarborough = { topography = hills vegetation = sparse climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = alum natural_harbor_suitability = 0.25}
-bedale = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = horses}
-richmond = { topography = hills vegetation = sparse climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = lead}
-whitby = { topography = hills vegetation = sparse climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = alum natural_harbor_suitability = 0.25}
+york = { topography = flatland vegetation = farmland climate = oceanic religion = merzud culture = norwegian raw_material = wheat}
+scarborough = { topography = hills vegetation = sparse climate = oceanic religion = merzud culture = norwegian raw_material = alum natural_harbor_suitability = 0.25}
+bedale = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = horses}
+richmond = { topography = hills vegetation = sparse climate = oceanic religion = merzud culture = norwegian raw_material = lead}
+whitby = { topography = hills vegetation = sparse climate = oceanic religion = merzud culture = norwegian raw_material = alum natural_harbor_suitability = 0.25}
 north_york_moors = { topography = hills_wasteland vegetation = sparse climate = oceanic}
-hull = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = fish natural_harbor_suitability = 0.40}
-bridlington = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = fiber_crops natural_harbor_suitability = 0.20}
-selby = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = horses}
-norton = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = wool}
+hull = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = fish natural_harbor_suitability = 0.40}
+bridlington = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = fiber_crops natural_harbor_suitability = 0.20}
+selby = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = horses}
+norton = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = wool}
 leeds = { topography = hills vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = iron}
 pontefract = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = wool}
-skipton = { topography = flatland vegetation = sparse climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = wool}
+skipton = { topography = flatland vegetation = sparse climate = oceanic religion = merzud culture = norwegian raw_material = wool}
 wakefield = { topography = flatland vegetation = sparse climate = oceanic religion = circle_brythonic culture = english raw_material = stone}
 doncaster = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = iron}
-ripon = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = beeswax}
+ripon = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = beeswax}
 pennines_04 = { topography = hills_wasteland vegetation = sparse climate = continental}
 pennines_05 = { topography = hills_wasteland vegetation = sparse climate = continental}
 pennines_06 = { topography = hills_wasteland vegetation = sparse climate = oceanic}
-newcastle = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = coal natural_harbor_suitability = 0.50}
-hexham = { topography = flatland vegetation = forest climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = coal}
-alnwick = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = wool natural_harbor_suitability = 0.00}
-morpeth = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = wool natural_harbor_suitability = 0.00}
-billingham = { topography = flatland vegetation = forest climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = wild_game}
-carlisle = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = clay natural_harbor_suitability = 0.50}
-cockermouth = { topography = flatland vegetation = forest climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = lead natural_harbor_suitability = 0.00}
-penrith = { topography = flatland vegetation = forest climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = copper}
-egremont = { topography = flatland vegetation = forest climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = wool natural_harbor_suitability = 0.00}
+newcastle = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = coal natural_harbor_suitability = 0.50}
+hexham = { topography = flatland vegetation = forest climate = oceanic religion = merzud culture = norwegian raw_material = coal}
+alnwick = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = wool natural_harbor_suitability = 0.00}
+morpeth = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = wool natural_harbor_suitability = 0.00}
+billingham = { topography = flatland vegetation = forest climate = oceanic religion = merzud culture = norwegian raw_material = wild_game}
+carlisle = { topography = flatland vegetation = woods climate = oceanic religion = merzud culture = norwegian raw_material = clay natural_harbor_suitability = 0.50}
+cockermouth = { topography = flatland vegetation = forest climate = oceanic religion = merzud culture = norwegian raw_material = lead natural_harbor_suitability = 0.00}
+penrith = { topography = flatland vegetation = forest climate = oceanic religion = merzud culture = norwegian raw_material = copper}
+egremont = { topography = flatland vegetation = forest climate = oceanic religion = merzud culture = norwegian raw_material = wool natural_harbor_suitability = 0.00}
 derwent_water = { topography = lakes climate = oceanic}
-kendal = { topography = wetlands vegetation = woods climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = iron natural_harbor_suitability = 0.00}
-appleby = { topography = flatland vegetation = sparse climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = clay}
-durham = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = wool natural_harbor_suitability = 0.00}
-darlington = { topography = hills vegetation = sparse climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = coal}
-stockton = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = northumbrian raw_material = wool natural_harbor_suitability = 0.30}
+kendal = { topography = wetlands vegetation = woods climate = oceanic religion = merzud culture = norwegian raw_material = iron natural_harbor_suitability = 0.00}
+appleby = { topography = flatland vegetation = sparse climate = oceanic religion = merzud culture = norwegian raw_material = clay}
+durham = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = wool natural_harbor_suitability = 0.00}
+darlington = { topography = hills vegetation = sparse climate = oceanic religion = merzud culture = norwegian raw_material = coal}
+stockton = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = wool natural_harbor_suitability = 0.30}
 pennines_03 = { topography = hills_wasteland vegetation = sparse climate = continental}
 chester = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = salt natural_harbor_suitability = 0.10}
 macclesfield = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = livestock natural_harbor_suitability = 0.00}
 nantwich = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = salt}
-norwich = { topography = flatland vegetation = farmland climate = oceanic religion = circle_brythonic culture = english raw_material = fruit}
-lynn = { topography = wetlands vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = wool natural_harbor_suitability = 0.00}
-yarmouth = { topography = wetlands vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = fish natural_harbor_suitability = 0.40}
-thetford = { topography = flatland vegetation = farmland climate = oceanic religion = circle_brythonic culture = english raw_material = wool}
-fakenham = { topography = flatland vegetation = farmland climate = oceanic religion = circle_brythonic culture = english raw_material = millet natural_harbor_suitability = 0.00}
-colchester = { topography = flatland vegetation = farmland climate = oceanic religion = circle_brythonic culture = english raw_material = fish natural_harbor_suitability = 0.00}
-chelmsford = { topography = flatland vegetation = farmland climate = oceanic religion = circle_brythonic culture = english raw_material = wheat}
-prittlewell = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = legumes natural_harbor_suitability = 0.00}
-hedingham = { topography = flatland vegetation = farmland climate = oceanic religion = circle_brythonic culture = english raw_material = wool}
+norwich = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = northumbrian raw_material = fruit}
+lynn = { topography = wetlands vegetation = grasslands climate = oceanic religion = wotanism culture = northumbrian raw_material = wool natural_harbor_suitability = 0.00}
+yarmouth = { topography = wetlands vegetation = grasslands climate = oceanic religion = wotanism culture = northumbrian raw_material = fish natural_harbor_suitability = 0.40}
+thetford = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = northumbrian raw_material = wool}
+fakenham = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = northumbrian raw_material = millet natural_harbor_suitability = 0.00}
+colchester = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = northumbrian raw_material = fish natural_harbor_suitability = 0.00}
+chelmsford = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = northumbrian raw_material = wheat}
+prittlewell = { topography = flatland vegetation = grasslands climate = oceanic religion = wotanism culture = northumbrian raw_material = legumes natural_harbor_suitability = 0.00}
+hedingham = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = northumbrian raw_material = wool}
 walden = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = saffron}
-barking = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = wheat natural_harbor_suitability = 0.20}
-ipswich = { topography = flatland vegetation = sparse climate = oceanic religion = circle_brythonic culture = english raw_material = horses natural_harbor_suitability = 0.50}
-bury = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = wheat}
-lowestoft = { topography = flatland vegetation = sparse climate = oceanic religion = circle_brythonic culture = english raw_material = fiber_crops natural_harbor_suitability = 0.00}
-lavenham = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = wool}
+barking = { topography = flatland vegetation = grasslands climate = oceanic religion = wotanism culture = northumbrian raw_material = wheat natural_harbor_suitability = 0.20}
+ipswich = { topography = flatland vegetation = sparse climate = oceanic religion = wotanism culture = northumbrian raw_material = horses natural_harbor_suitability = 0.50}
+bury = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = northumbrian raw_material = wheat}
+lowestoft = { topography = flatland vegetation = sparse climate = oceanic religion = wotanism culture = northumbrian raw_material = fiber_crops natural_harbor_suitability = 0.00}
+lavenham = { topography = flatland vegetation = grasslands climate = oceanic religion = wotanism culture = northumbrian raw_material = wool}
 cambridge = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = beeswax}
 ely = { topography = wetlands vegetation = sparse climate = oceanic religion = circle_brythonic culture = english raw_material = wheat}
 huntingdon = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = wool}
@@ -1670,27 +1670,27 @@ launceston = { topography = flatland vegetation = grasslands climate = oceanic r
 truro = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = cornish raw_material = copper natural_harbor_suitability = 0.85}
 bodmin = { topography = flatland vegetation = sparse climate = oceanic religion = circle_irish culture = cornish raw_material = fish natural_harbor_suitability = 0.00}
 scilly_isles = { topography = flatland_wasteland vegetation = sparse climate = oceanic}
-wells = { topography = wetlands vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = stone}
-taunton = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = fruit}
-bath = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = lead}
-portishead = { topography = wetlands vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = wool natural_harbor_suitability = 0.10}
-minehead = { topography = hills vegetation = sparse climate = oceanic religion = circle_brythonic culture = english raw_material = beeswax natural_harbor_suitability = 0.10}
-plymouth = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = tin natural_harbor_suitability = 0.75}
-exeter = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = fish natural_harbor_suitability = 0.30}
-barnstaple = { topography = hills vegetation = sparse climate = oceanic religion = circle_brythonic culture = english raw_material = silver natural_harbor_suitability = 0.00}
-bideford = { topography = flatland vegetation = sparse climate = oceanic religion = circle_brythonic culture = english raw_material = wool natural_harbor_suitability = 0.00}
-bampton = { topography = flatland vegetation = sparse climate = oceanic religion = circle_brythonic culture = english raw_material = tin}
-okehampton = { topography = hills vegetation = sparse climate = oceanic religion = circle_brythonic culture = english raw_material = tin}
+wells = { topography = wetlands vegetation = woods climate = oceanic religion = circle_irish culture = cornish raw_material = stone}
+taunton = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = cornish raw_material = fruit}
+bath = { topography = flatland vegetation = grasslands climate = oceanic religion = wealdism culture = lower_saxon raw_material = lead}
+portishead = { topography = wetlands vegetation = grasslands climate = oceanic religion = circle_irish culture = cornish raw_material = wool natural_harbor_suitability = 0.10}
+minehead = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = cornish raw_material = beeswax natural_harbor_suitability = 0.10}
+plymouth = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = cornish raw_material = tin natural_harbor_suitability = 0.75}
+exeter = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = cornish raw_material = fish natural_harbor_suitability = 0.30}
+barnstaple = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = cornish raw_material = silver natural_harbor_suitability = 0.00}
+bideford = { topography = flatland vegetation = sparse climate = oceanic religion = circle_irish culture = cornish raw_material = wool natural_harbor_suitability = 0.00}
+bampton = { topography = flatland vegetation = sparse climate = oceanic religion = circle_irish culture = cornish raw_material = tin}
+okehampton = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = cornish raw_material = tin}
 dartmoor = { topography = hills_wasteland vegetation = sparse climate = oceanic}
-poole = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = stone natural_harbor_suitability = 1.00}
-weymouth = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = marble natural_harbor_suitability = 0.25}
-dorchester = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = clay natural_harbor_suitability = 0.00}
-shaftesbury = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = wool}
-salisbury = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = wheat}
-trowbridge = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = wild_game}
+poole = { topography = flatland vegetation = woods climate = oceanic religion = wealdism culture = lower_saxon raw_material = stone natural_harbor_suitability = 1.00}
+weymouth = { topography = flatland vegetation = grasslands climate = oceanic religion = wealdism culture = lower_saxon raw_material = marble natural_harbor_suitability = 0.25}
+dorchester = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = cornish raw_material = clay natural_harbor_suitability = 0.00}
+shaftesbury = { topography = flatland vegetation = woods climate = oceanic religion = wealdism culture = lower_saxon raw_material = wool}
+salisbury = { topography = flatland vegetation = woods climate = oceanic religion = wealdism culture = lower_saxon raw_material = wheat}
+trowbridge = { topography = flatland vegetation = woods climate = oceanic religion = wealdism culture = lower_saxon raw_material = wild_game}
 chippenham = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = livestock}
-amesbury = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = wool}
-bristol = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = fiber_crops natural_harbor_suitability = 0.80}
+amesbury = { topography = flatland vegetation = grasslands climate = oceanic religion = wealdism culture = lower_saxon raw_material = wool}
+bristol = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = welsh raw_material = fiber_crops natural_harbor_suitability = 0.80}
 gloucester = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = iron natural_harbor_suitability = 0.20}
 cheltenham = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = fruit}
 cirencester = { topography = flatland vegetation = forest climate = oceanic religion = circle_brythonic culture = english raw_material = livestock}

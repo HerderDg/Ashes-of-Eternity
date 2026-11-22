@@ -233,10 +233,10 @@ SPB = {
 	religion_definition = wotanism
 }
 
-SWB = {
+SWB = { #Saxeland
 	color = hsv { 0 0.7 0.38 }
 
-	culture_definition = danish
+	culture_definition = lower_saxon
 	religion_definition = wealdism
 }
 
