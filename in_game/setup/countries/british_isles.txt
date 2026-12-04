@@ -1,38 +1,4 @@
-﻿ENG = {
-	color = map_ENG
-	color2 = rgb { 16 41 202 }
-	
-	unit_color0 = hsv360 {	0 76 53 }
-	unit_color1 = hsv360 {	230 64 36 }
-	unit_color2 = hsv360 {	37 84 89 }
-
-	culture_definition = english
-	religion_definition = circle_brythonic
-
-	description_category = administrative
-	difficulty = 3
-
-	
-}
-
-SCO = {
-	color = map_SCO
-	color2 = rgb { 16 41 202 }
-	
-	unit_color0 = yellow
-	unit_color1 = red
-	unit_color2 = blue
-
-	culture_definition = scottish
-	religion_definition = circle_brythonic
-
-	description_category = military
-	difficulty = 4
-
-	
-}
-
-SBL = {
+﻿SBL = {
 	color = map_SBL
 	color2 = rgb { 16 41 202 }
 	
@@ -62,23 +28,6 @@ CLR = {
 
 CWM = {
 	color = hsv { 0.58 0.71 0.38 }
-	color2 = rgb { 16 41 202 }
-
-	culture_definition = anglo_irish
-	religion_definition = circle_irish
-}
-
-ULS = {
-	
-	color = hsv360 { 25 84 90 }
-	color2 = rgb { 16 41 202 }
-
-	culture_definition = anglo_irish
-	religion_definition = circle_irish
-}
-
-ORD = { # Ormond
-	color = map_ORD
 	color2 = rgb { 16 41 202 }
 
 	culture_definition = anglo_irish
@@ -133,14 +82,6 @@ OSS = {
 	religion_definition = circle_irish
 }
 
-MCM = {
-	color = hsv360 { 0 20 93  }
-	color2 = rgb { 16 41 202 }
-
-	culture_definition = irish
-	religion_definition = circle_irish
-}
-
 OIL = {
 	color = hsv360 { 153 37 100 }
 	color2 = rgb { 16 41 202 }
@@ -165,38 +106,6 @@ DHM = {
 	religion_definition = circle_brythonic
 }
 
-CET = {
-	color = hsv360 { 335 53 74 }
-	color2 = rgb { 16 41 202 }
-
-	culture_definition = northumbrian
-	religion_definition = circle_brythonic
-}
-
-LAN = {
-	color = hsv360 { 51 25 100 }
-	color2 = rgb { 16 41 202 }
-
-	culture_definition = english
-	religion_definition = circle_brythonic
-}
-
-CNN = {
-	color = hsv360 { 190 50 38 }
-	color2 = rgb { 16 41 202 }
-
-	culture_definition = irish
-	religion_definition = circle_irish
-}
-
-MTH = {
-	color = hsv360 { 193 78 92 }
-	color2 = rgb { 16 41 202 }
-
-	culture_definition = irish
-	religion_definition = circle_irish
-}
-
 ANN = {
 	color = hsv360 { 225 50 67 }
 	color2 = rgb { 16 41 202 }
@@ -219,18 +128,6 @@ PLE = {
 	
 }
 
-WLS = {
-	color = map_WLS
-	color2 = rgb { 16 41 202 }
-
-	culture_definition = welsh
-	religion_definition = circle_irish
-	
-	unit_color0 = hsv360{ 358 70 45 }
-	unit_color1 = green
-	unit_color2 = red
-}
-
 
 TYR = {
 	color = hsv360 { 33 52 84 }
@@ -251,14 +148,6 @@ AMH = {
 
 INI = {
 	color = hsv360 { 288 21 63 }
-	color2 = rgb { 16 41 202 }
-
-	culture_definition = irish
-	religion_definition = circle_irish
-}
-
-LEI = {
-	color = hsv { 0.4 1 0.38 }
 	color2 = rgb { 16 41 202 }
 
 	culture_definition = irish
@@ -297,14 +186,6 @@ IVG = {
 	religion_definition = circle_irish
 }
 
-HYM = {
-	color = hsv360 { 30 40 50 }
-	color2 = rgb { 16 41 202 }
-
-	culture_definition = irish
-	religion_definition = circle_irish
-}
-
 IMA = {
 	color = hsv360 { 60 48 45 }
 	color2 = rgb { 16 41 202 }
@@ -337,37 +218,12 @@ ELY = { # Ely
 	religion_definition = circle_irish
 }
 
-FCL = { # Firceall
-	color = hsv360 { 90 46 49 }
-	color2 = rgb { 16 41 202 }
-
-	culture_definition = irish
-	religion_definition = circle_irish
-}
-
-LOI = {
-	color = map_norse_gael
-	color2 = rgb { 16 41 202 }
-
-	culture_definition = norse_gael
-	religion_definition = circle_irish
-}
-
 FMA = {
 	color = hsv360 { 147 55 49 }
 	color2 = rgb { 16 41 202 }
 
 	culture_definition = irish
 	religion_definition = circle_irish
-}
-
-BFN = {
-	color = hsv360 { 31 70 70 }
-	color2 = rgb { 16 41 202 }
-
-	culture_definition = irish
-	religion_definition = circle_irish
-
 }
 
 CVN = {
@@ -388,14 +244,6 @@ MYO = {
 }
 
 
-THO = {
-	color = hsv360 { 270 37 81 }
-	color2 = rgb { 16 41 202 }
-
-	culture_definition = irish
-	religion_definition = circle_irish
-}
-
 SLN = {
 	color = hsv360 { 90 30 42 }
 	color2 = rgb { 16 41 202 }
@@ -412,21 +260,6 @@ FLY = {
 	religion_definition = circle_irish
 }
 
-GWR = {
-	color = hsv360 { 185 75 95 }
-	color2 = hsv { 0 0 0.38 }
-
-	culture_definition = welsh
-	religion_definition = circle_irish
-}
-GMG = {
-	color = hsv360 { 125 80 95 }
-	color2 = hsv { 0 0 0.38 }
-
-	culture_definition = welsh
-	religion_definition = circle_brythonic
-}
-
 AUD = {
 	color = hsv360 { 355 85 95 }
 	color2 = hsv { 0 0 0.38 }
@@ -434,13 +267,7 @@ AUD = {
 	culture_definition = english
 	religion_definition = circle_brythonic
 }
-BRO = {
-	color = hsv360 { 215 75 90 }
-	color2 = hsv { 0 0 0.38 }
 
-	culture_definition = welsh
-	religion_definition = circle_brythonic
-}
 POS = {
 	color = hsv360 { 150 80 95 }
 	color2 = hsv { 0 0 0.38 }
@@ -456,28 +283,7 @@ CMS = {
 	culture_definition = english
 	religion_definition = circle_brythonic
 }
-PMB = {
-	color = hsv360 { 165 80 95 }
-	color2 = hsv { 0 0 0.38 }
 
-	culture_definition = english
-	religion_definition = circle_brythonic
-}
-
-GDD = {
-	color = map_GDD
-	color2 = hsv { 0 0 0.38 }
-
-	culture_definition = welsh
-	religion_definition = circle_irish
-}
-PWS = {
-	color = map_PWS
-	color2 = hsv { 0 0 0.38 }
-
-	culture_definition = welsh
-	religion_definition = circle_brythonic
-}
 DHB = {
 	color = map_DHB
 	color2 = hsv { 0 0 0.38 }
@@ -505,46 +311,6 @@ GWT = {
 
 	culture_definition = welsh
 	religion_definition = circle_brythonic
-}
-
-MNN = {
-	color = map_MNN
-	color2 = rgb { 16 41 202 }
-
-	culture_definition = norse_gael
-	religion_definition = circle_irish
-}
-ORK = {
-	color = map_norn
-	color2 = rgb { 16 41 202 }
-
-	culture_definition = orkiz_culture
-	religion_definition = merzud
-}
-MOY = {
-	color = map_highland
-	color2 = rgb { 16 41 202 }
-
-	culture_definition = highland
-	religion_definition = circle_brythonic
-}
-ROS = {
-	color = rgb { 117  127  174 }
-	color2 = rgb { 16 41 202 }
-
-	culture_definition = highland
-	religion_definition = circle_brythonic
-}
-NOL = {
-	color = map_NOL
-	color2 = rgb { 16 41 202 }
-	
-	unit_color0 = yellow
-	unit_color1 = purple
-	unit_color2 = red
-
-	culture_definition = norwegian
-	religion_definition = norse
 }
 
 GLY = {

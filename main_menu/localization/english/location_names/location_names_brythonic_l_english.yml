@@ -19,14 +19,13 @@
 # basingstoke.brythonic_language: "Afonbas" # Basingstoke
 # # Province 'kent_province' (Kent) #
 # dover.brythonic_language: "Dofr" # Dover
-# canterbury.brythonic_language: "Caergaint" # Canterbury
+
 # rochester.brythonic_language: "Rhwddr" # Rochester
 # hythe.brythonic_language: "Ystwyth" # Hythe
 # tonbridge.brythonic_language: "Ponttwyn" # Tunbridge
 # # Province 'sussex_province' (Sussex) #
 # shoreham.brythonic_language: "Abertraeth" # Shoreham
 # lewes.brythonic_language: "Llewys" # Lewes
-# hastings.brythonic_language: "Hasting" # Hastings
 # chichester.brythonic_language: "Caerfaddon" # Chichester
 # # Province 'bedfordshire_province' (Bedfordshire) #
 # dunstable.brythonic_language: "Trefdwnstabl" # Dunstable
@@ -92,7 +91,6 @@
 # ## Area 'northumbria_area' (Northumbria) ##
 # # Province 'lancashire_province' (Lancashire) #
 # lancaster.brythonic_language: "Caerlanc" # Lancaster
-# blackburn.brythonic_language: "Aberddu" # Blackburn
 # liverpool.brythonic_language: "Lerpwl" # Liverpool
 # preston.brythonic_language: "Prestatwn" # Preston
 # manchester.brythonic_language: "Manceinion" # Manchester
@@ -109,7 +107,6 @@
 # norton.brythonic_language: "Trefnor" # Norton
 # # Province 'west_riding_province' (West Riding) #
 # leeds.brythonic_language: "Lleds" # Leeds
-# pontefract.brythonic_language: "Pontffrac" # Pontefract
 # skipton.brythonic_language: "Ysgibtwn" # Skipton
 # wakefield.brythonic_language: "Maescodi" # Huddersfield
 # doncaster.brythonic_language: "Caerdon" # Doncaster
@@ -173,7 +170,7 @@
 # # Province 'somerset_province' (Somerset) #
 # wells.brythonic_language: "Gwynfynydd" # Wells
 # taunton.brythonic_language: "Tawynton" # Taunton
-# bath.brythonic_language: "Caerfaddon" # Bath
+
 # portishead.brythonic_language: "Penporth" # Portishead
 # minehead.brythonic_language: "Penfwyn" # Minehead
 # # Province 'devon_province' (Devon) #
@@ -194,7 +191,7 @@
 # chippenham.brythonic_language: "Cibyn" # Chippenham
 # amesbury.brythonic_language: "Caerafon" # Amesbury
 # # Province 'gloucestershire_province' (Gloucestershire) #
-# bristol.brythonic_language: "Bryste" # Bristol
+
 # gloucester.brythonic_language: "Caerloyw" # Gloucester
 # cheltenham.brythonic_language: "Celtan" # Cheltenham
 # cirencester.brythonic_language: "Caerceri" # Cirencester
@@ -470,6 +467,93 @@
 # orkney.brythonic_language: "Erc"
 # shetland.brythonic_language: "Sietlan"
 # torshavn.brythonic_language: "Torshafn"
+
+#Bryeint
+ blackburn.brythonic_language: "Cair Dŵrdu"
+ chester.brythonic_language: "Caer"
+ chesterfield.brythonic_language: "Cair Maes"
+ derby.brythonic_language: "Derwennydd"
+ doncaster.brythonic_language: "Dinas y Garrai"
+ glossop.brythonic_language: "Dyffryn Gwyrdd"
+ kendal.brythonic_language: "Cendyffryn"
+ lancaster.brythonic_language: "Cairhirfryn" 
+ leeds.brythonic_language: "Elfeddyn"
+ liverpool.brythonic_language: "Llynlleifiad"
+ macclesfield.brythonic_language: "Maes Llewelyn"
+ manchester.brythonic_language: "Manceinion"
+ nantwich.brythonic_language: "Yr Heledd Wen"
+ pontefract.brythonic_language: "Gwynn Drochidd"
+ preston.brythonic_language: "Derwyddion"
+ ripon.brythonic_language: "Ffordd Garreg"
+ skipton.brythonic_language: "Defaidon"
+ stoke.brythonic_language: "Tref-yn-Trannon"
+ wakefield.brythonic_language: "Penwynion"
+
+#Saxeland
+ abingdon.brythonic_language: "Aberdunn"
+ amesbury.brythonic_language: "Gwaun Maen"
+ basingstoke.brythonic_language: "Glanloddon"
+ bath.brythonic_language: "Caerffynn"
+ bristol.brythonic_language: "Caerodor"
+ canterbury.brythonic_language: "Cair Gaint"
+ chichester.brythonic_language: "Cair Faddon"
+ chippenham.brythonic_language: "Dolmarchnad"
+ dover.brythonic_language: "Dyffrys"
+ guildford.brythonic_language: "Ysgoladd"
+ hastings.brythonic_language: "Aberpwll"
+ hythe.brythonic_language: "Mawrglann"
+ lewes.brythonic_language: "Llechwedd"
+ lymington.brythonic_language: "Llefan"
+ poole.brythonic_language: "Penbwll"
+ portsmouth.brythonic_language: "Cair Adurn"
+ reading.brythonic_language: "Tredeccet"
+ reigate.brythonic_language: "Dolgrug"
+ rochester.brythonic_language: "Dinnbrif"
+ salisbury.brythonic_language: "Caersallog"
+ shaftesbury.brythonic_language: "Caerpaladr"
+ shoreham.brythonic_language: "Treflan"
+ southampton.brythonic_language: "Abertresd"
+ tonbridge.brythonic_language: "Drygseddref"
+ trowbridge.brythonic_language: "Drygseddwyn"
+ weymouth.brythonic_language: "Abergwy"
+ winchester.brythonic_language: "Cair Wynt"
+ windsor.brythonic_language: "Glanawyr"
+ woking.brythonic_language: "Glynnwog"
+
+#Wight
+ wight.brythonic_language: "Gwyth"
+
+#Eotaland
+ barking.brythonic_language: "Bedwenog"
+ bury.brythonic_language: "Cair Irwyll"
+ chelmsford.brythonic_language: "Rhydghael"
+ colchester.brythonic_language: "Golundunn"
+ fakenham.brythonic_language: "Llanwen"
+ hedingham.brythonic_language: "Gwendunn"
+ ipswich.brythonic_language: "Abergyf"
+ lavenham.brythonic_language: "Trefllewen"
+ lowestoft.brythonic_language: "Penmordunn"
+ lynn.brythonic_language: "Llynnon"
+ norwich.brythonic_language: "Cair Ecen"
+ prittlewell.brythonic_language: "Treclebr"
+ thetford.brythonic_language: "Cair Rhyd"
+ walden.brythonic_language: "Nantcoed"
+ yarmouth.brythonic_language: "Abergawr"
+
+#Jorvik
+ bedale.brythonic_language: "Glannure"
+ bridlington.brythonic_language: "Brigidunn"
+ darlington.brythonic_language: "Carudunn"
+ hull.brythonic_language: "Aber Hwll"
+ norton.brythonic_language: "Gogleddref"
+ richmond.brythonic_language: "Rhiwben"
+ scarborough.brythonic_language: "Aber Derwynt"
+ selby.brythonic_language: "Llanhelyg"
+ stockton.brythonic_language: "Brendunn"
+ whitby.brythonic_language: "Llangwyn"
+ york.brythonic_language: "Ebrauc"
+
+
 
 
 

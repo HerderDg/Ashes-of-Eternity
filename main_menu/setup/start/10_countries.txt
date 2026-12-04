@@ -3803,66 +3803,14 @@ countries = {
 
 		}
 
-		
-
 		starting_technology_level = 3
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
-			ruler = eng_edward_iii
-
-			ruler_term = {	 character = eng_alfred_the_great start_date = 886.1.1 end_date = 899.10.26 regnal_number = 0	}
-			ruler_term = {	 character = eng_edward_the_elder start_date = 899.10.26 end_date = 924.7.17 regnal_number = 0	}
-			ruler_term = {	 character = eng_athelstan_the_glorious start_date = 924.7.17 end_date = 939.10.27 regnal_number = 0	}
-			ruler_term = {	 character = eng_edmund_the_magnificent start_date = 939.10.27 end_date = 946.5.26 regnal_number = 0	}
-			ruler_term = {	 character = eng_eadred start_date = 946.5.26 end_date = 955.11.23 regnal_number = 0	}
-			ruler_term = {	 character = eng_eadwig start_date = 955.11.23 end_date = 959.10.1 regnal_number = 0	}
-			ruler_term = {	 character = eng_edgar_the_peaceful start_date = 959.10.1 end_date = 975.7.8 regnal_number = 0	}
-			ruler_term = {	 character = eng_edward_the_martyr start_date = 975.7.8 end_date = 978.3.18 regnal_number = 0	}
-			ruler_term = {	 character = eng_ethelred_the_unready start_date = 978.3.18 end_date = 1013.12.25 regnal_number = 0	}
-
-			ruler_term = {	 character = eng_sweyn_forkbeard start_date = 1013.12.25 end_date = 1014.2.3 regnal_number = 0	}
-
-			ruler_term = {	 character = eng_ethelred_the_unready start_date = 1014.2.3 end_date = 1016.4.23 regnal_number = 0	}
-
-			ruler_term = { character = eng_edmund_ironside start_date = 1016.4.23 end_date = 1016.11.18 regnal_number = 0 }
-
-			ruler_term = { character = eng_cnut_the_great start_date = 1016.11.18 end_date = 1035.11.12 regnal_number = 0 }
-			ruler_term = { character = eng_harold_harefoot start_date = 1035.11.12 end_date = 1040.3.17 regnal_number = 0 }
-
-			ruler_term = { character = eng_harthacnute start_date = 1040.3.17 end_date = 1042.6.8 regnal_number = 0 }
-
-			ruler_term = { character = eng_edward_the_confessor start_date = 1042.6.8 end_date = 1066.1.5 regnal_number = 0 }
-
-			ruler_term = {	 character = eng_harold_godwinson start_date = 1066.1.6 end_date = 1066.10.14 regnal_number = 0	}
-
-			# regnal numbering usually starts with the Norman Invasion
-			ruler_term = {	 character = eng_william_the_conquerer start_date = 1066.12.25 end_date = 1087.9.9 regnal_number = 1	}
-			ruler_term = {	 character = eng_william_ii_rufus start_date = 1087.9.26 end_date = 1100.7.2 regnal_number = 2	}
-			ruler_term = {	 character = eng_henry_i start_date = 1100.7.5 end_date = 1135.12.1 regnal_number = 1	}
-
-			ruler_term = {	 character = eng_stephen_i start_date = 1135.12.22 end_date = 1154.10.25 regnal_number = 1	}
-
-			ruler_term = {	 character = eng_henry_ii_curtmantle start_date = 1154.12.19 end_date = 1189.7.6 regnal_number = 2	}
-			ruler_term = {	 character = eng_richard_i_lionheart start_date = 1189.9.3 end_date = 1199.4.6 regnal_number = 1	}
-			ruler_term = {	 character = eng_john_lackland start_date = 1199.5.27 end_date = 1216.10.19 regnal_number = 1	}
-
-			ruler_term = {	 character = eng_henry_iii start_date = 1216.10.28 end_date = 1272.11.16 regnal_number = 3	}
-			ruler_term = {	 character = eng_edward_i start_date = 1272.11.20 end_date = 1307.7.8 regnal_number = 1	}
-			ruler_term = {	 character = eng_edward_ii start_date = 1307.7.8 end_date = 1327.1.20 regnal_number = 2	}
-			ruler_term = {	 character = eng_edward_iii start_date = 1327.1.25 regnal_number = 3 }
-
-			regnal_numbers = {
-				name_william = 2
-				name_henry = 3
-				name_stephen = 1
-				name_richard = 2
-				name_john = 1
-				name_edward = 3
-			}
+			ruler = random
 
 			reforms = {
-				magna_carta_reform
+				celtic_traditions_reform
 			}
 			privilege = {
 				#nobles
@@ -3916,13 +3864,12 @@ countries = {
 		}
 
 		accepted_cultures = {
-			northumbrian
+			celtic_gnomes_culture
 		}
-		tolerated_cultures = { cornish welsh }
+		tolerated_cultures = { vreadhis_domain welsh }
 
-		court_language = norman_dialect
 		country_rank = rank_kingdom
-		capital = cambridge
+		capital = lincoln
 
 		include = "expl_western_europe"
 
@@ -3954,9 +3901,12 @@ countries = {
 
 		government = {
 			ruler_term = { character = eng_hugh_le_despenser start_date = 1337.1.1 regnal_number = 1 }
-
+			reforms = {
+				celtic_traditions_reform
+			}
 			ruler = eng_hugh_le_despenser
 		}
+
 		tolerated_cultures = { welsh }
 	}
 
@@ -3966,7 +3916,7 @@ countries = {
 			norwich lowestoft colchester walden chelmsford hedingham
 			barking lavenham prittlewell
 		}
-
+		include = "expl_western_europe"
 		capital = norwich
 		government = {
 			ruler = random
@@ -4002,7 +3952,9 @@ countries = {
 
 		government = {
 			ruler_term = { character = eng_humphrey_de_bohun_6th_earl_of_hereford start_date = 1336.1.20 regnal_number = 1 }
-
+			reforms = {
+				celtic_traditions_reform
+			}
 			ruler = eng_humphrey_de_bohun_6th_earl_of_hereford
 		}
 		tolerated_cultures = { welsh }
@@ -4055,7 +4007,9 @@ countries = {
 		capital = pembroke
 
 		government = {		
-
+			reforms = {
+				celtic_traditions_reform
+			}
 			regency = overlord_regency
 			active_regent = eng_edward_iii
 			start_regency_date = 1327.1.25
@@ -4106,28 +4060,25 @@ countries = {
 			london harrow kingston
 		}
 
-		include = "catholic_monarchy_english_lordship"
 		include = "expl_western_europe"
 
 		government = {
-			ruler_term = { character = eng_henry_lancaster start_date = 1322.3.22 }
-
-			ruler = eng_henry_lancaster
+			ruler = random
 		}
 
 		accepted_cultures = {
-			english
+			
 		}
 
 		tolerated_cultures = {
-			welsh
+			welsh brythonic_halflings
 		}
 
 		capital = london
 	}
 
 
-	CET = { #Palatinate of Chester
+	CET = { #Bryeint
 		own_control_core = {
 			chester macclesfield nantwich liverpool manchester blackburn preston skipton lancaster kendal
 			stoke derby glossop chesterfield doncaster pontefract wakefield leeds ripon 
@@ -4140,18 +4091,14 @@ countries = {
 		include = "expl_western_europe"
 
 		government = {
-			regency = overlord_regency
-			active_regent = eng_edward_iii
-			start_regency_date = 1333.3.18
-			end_regency_date = 1340.3.5
-			heir = eng_edward_the_black_prince
+			regency = random
 		}
 
 		tolerated_cultures = {
-			welsh
+			vreadhis_domain norse_gael welsh english
 		}
 
-		capital = chester
+		capital = liverpool
 	}
 
 	WLS = { # Wales
@@ -4159,7 +4106,6 @@ countries = {
 			penrith appleby carlisle cockermouth egremont 
 			kirkcudbright kenmure stranraer ayr dumfries 
 		}
-		include = "catholic_monarchy_english_lordship"
 		include = "expl_western_europe"
 
 		government = {
@@ -4177,18 +4123,18 @@ countries = {
 				medieval_levy_law = longbow_competitions
 			}
 			reforms = {
-				magna_carta_reform
+				celtic_traditions_reform
 				iron_ring_reform
 			}
 			privilege = {
 				noble_fortification_licenses
 				peasants_yeomanry
 			}
-			ruler = eng_edward_iii
+			ruler = random
 		}
 		country_rank = rank_kingdom
-		capital = penrith
-		accepted_cultures = { welsh }
+		capital = carlisle
+		accepted_cultures = { welsh celtic_gnomes_culture }
 	}
 
 	CRN = { # Cornwall
@@ -4204,12 +4150,15 @@ countries = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = random
+			reforms = {
+				celtic_traditions_reform
+			}
 		}
 		country_rank = rank_kingdom
 		capital = plymouth
 	}
 
-	GDD = { # Gwynedd
+	GDD = { # Ceredigion
 		own_control_core = {
 			# Principality of Wales
 			aberystwyth cardigan carnarvon harlech conwy carmarthen penllyn denbigh
@@ -4220,7 +4169,12 @@ countries = {
 		}
 		include = "catholic_monarchy_welsh_releasable"
 		country_rank = rank_kingdom
-		capital = aberystwyth
+		capital = cardigan
+		government = {
+			reforms = {
+				celtic_traditions_reform
+			}
+		}
 	}
 
 	PWS = { # Powys
@@ -4231,6 +4185,11 @@ countries = {
 		include = "catholic_monarchy_welsh_releasable"
 		country_rank = rank_kingdom
 		capital = montgomery
+		government = {
+			reforms = {
+				celtic_traditions_reform
+			}
+		}
 	}
 
 	DHB = { # Deheubarth
@@ -4394,7 +4353,7 @@ countries = {
 		}
 
 		our_cores_conquered_by_others = {
-
+			linlithgow ayr lanark kenmure stranraer edinburgh dunbar duns selkirk
 		}
 
 		include = "expl_northern_europe"
@@ -4403,61 +4362,8 @@ countries = {
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
+			ruler = random
 
-			ruler_term = { character = sco_kenneth_i start_date = 843.1.1 end_date = 858.2.13 regnal_number = 1 }
-			ruler_term = { character = sco_donald_i start_date = 858.2.14 end_date = 862.4.13 regnal_number = 1 }
-			ruler_term = { character = sco_constantine_i start_date = 862.4.14 end_date = 877.11.29 regnal_number = 1 }
-			ruler_term = { character = sco_aedh start_date = 877.11.30 end_date = 878.4.26 regnal_number = 1 }
-			ruler_term = { character = sco_eochaid start_date = 878.4.27 end_date = 889.1.1 regnal_number = 1 }
-			ruler_term = { character = sco_donald_ii start_date = 889.1.2 end_date = 900.1.1 regnal_number = 2 }
-			ruler_term = { character = sco_constantine_ii start_date = 900.1.2 end_date = 943.1.1 regnal_number = 2 }
-			ruler_term = { character = sco_malcolm_i start_date = 943.1.2 end_date = 954.1.1 regnal_number = 1 }
-			ruler_term = { character = sco_indulf start_date = 954.1.2 end_date = 962.1.1 regnal_number = 1 }
-			ruler_term = { character = sco_dubh start_date = 962.1.2 end_date = 967.1.1 regnal_number = 1 }
-			ruler_term = { character = sco_culen start_date = 967.1.2 end_date = 971.1.1 regnal_number = 1 }
-			ruler_term = { character = sco_kenneth_ii start_date = 971.1.2 end_date = 995.1.1 regnal_number = 2 }
-			ruler_term = { character = sco_constantine_iii start_date = 995.1.2 end_date = 997.1.1 regnal_number = 3 }
-			ruler_term = { character = sco_kenneth_iii start_date = 997.1.2 end_date = 1005.1.1 regnal_number = 3 }
-			ruler_term = { character = sco_malcolm_ii start_date = 1005.1.2 end_date = 1034.1.1 regnal_number = 2 }
-			ruler_term = { character = sco_duncan_i start_date = 1034.1.2 end_date = 1040.8.14 regnal_number = 1 }
-			ruler_term = { character = sco_macbeth start_date = 1040.8.15 end_date = 1057.8.15 regnal_number = 1 }
-			ruler_term = { character = sco_lulach start_date = 1057.8.16 end_date = 1058.3.17 regnal_number = 1 }
-			ruler_term = { character = sco_malcolm_iii start_date = 1058.3.18 end_date = 1093.11.13 regnal_number = 3 }
-			ruler_term = { character = sco_donald_iii start_date = 1093.11.14 end_date = 1094.5.1 regnal_number = 3 }
-			ruler_term = { character = sco_duncan_ii start_date = 1094.5.2 end_date = 1094.11.12 regnal_number = 2 }
-			ruler_term = { character = sco_donald_iii start_date = 1094.11.13 end_date = 1097.1.1 regnal_number = 3 }
-			ruler_term = { character = sco_edgar start_date = 1097.1.2 end_date = 1107.1.8 regnal_number = 1 }
-			ruler_term = { character = sco_alexander_i start_date = 1107.1.9 end_date = 1124.4.23 regnal_number = 1 }
-			ruler_term = { character = sco_david_i start_date = 1124.4.24 end_date = 1153.5.24 regnal_number = 1 }
-			ruler_term = { character = sco_malcolm_iv start_date = 1153.5.25 end_date = 1165.12.9 regnal_number = 4 }
-			ruler_term = { character = sco_william_the_lion start_date = 1165.12.10 end_date = 1214.12.4 regnal_number = 1 }
-			ruler_term = { character = sco_alexander_ii start_date = 1214.12.5 end_date = 1249.7.6 regnal_number = 2 }
-			ruler_term = { character = sco_alexander_iii start_date = 1249.7.7 end_date = 1286.3.19 regnal_number = 3 }
-			ruler_term = { character = sco_john_balliol_of_scotland start_date = 1292.11.17 end_date = 1296.7.10 regnal_number = 1 }
-			ruler_term = { character = sco_robert_the_bruce start_date = 1306.3.25 end_date = 1329.6.7 regnal_number = 1 }
-			ruler_term = { character = sco_david_ii start_date = 1329.6.7 end_date = 1333.5.14 regnal_number = 2 } # exile in france
-
-			regency = nobles_estate_regency
-			active_regent = sco_andrew_murray
-			start_regency_date = 1333.5.14
-			end_regency_date = 1340.3.5
-			heir = sco_david_ii
-			designated_heir_reason = prince_in_exile
-
-			regnal_numbers = {
-				name_robert = 1
-				name_john = 1
-				name_alexander = 3
-				name_william = 1
-				name_malcolm = 4
-				name_david = 1
-				name_edgar = 1
-				name_duncan = 2
-				name_donald = 3
-				name_lulach = 1
-				name_kenneth = 3
-				name_constantine = 3
-			}
 			privilege = {
 				#nobles
 				scottish_clans
@@ -4496,22 +4402,19 @@ countries = {
 			outward_vs_inward = -20
 
 			reforms = {
-				scottish_shires_reform
+				celtic_traditions_reform
 			}
 		}
-		court_language = norman_dialect
+
 		country_rank = rank_kingdom
-		capital = dunfermline
+		capital = perth
 		accepted_cultures = { highland }
 		tolerated_cultures = { norse_gael }
 
 		currency_data = {
 			gold = 200
-			stability = 30 # Starting Turnmoil with Balliol
 			prestige = 25
 			government_power = 80
-			war_exhaustion = 1.5 # Starting Turnmoil with Balliol
-			army_tradition = 15
 		}
 	}
 
@@ -4599,26 +4502,24 @@ countries = {
 			uist lewis mull islay harris skye arran gairloch
 			oban inverary cowal 
 			lochaber
+			ardtornish kintyre
 		}
 		own_control_conquered = {
-			# Scotland
-			ardtornish kintyre
+
 		}
 
 		our_cores_conquered_by_others = {
 			mann 
 		}
 
-		tolerated_cultures = { highland }
+		tolerated_cultures = { scottish celtic_gnomes_culture }
 
-		include = "catholic_monarchy_scottish_earldom"
 		include = "expl_northern_europe"
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
-			ruler = loi_eoin_mac_aonghais
-			ruler_term = { character = loi_aonghais start_date = 1310.1.1 end_date = 1330.1.1 }
-			ruler_term = { character = loi_eoin_mac_aonghais start_date = 1336.1.1 }
+			ruler = random
+
 			privilege = {
 				#nobles
 				scottish_clans
@@ -4696,17 +4597,15 @@ countries = {
 			carbery
 		}
 
-		include = "gaelic_tribe"
 		include = "expl_western_europe"
 		government = {
-			ruler = mcm_cormac_mac_carthaigh
-			ruler_term = {
-				character = mcm_cormac_mac_carthaigh
-				start_date = 1329.5.7
+			ruler = random
+			reforms = {
+				celtic_traditions_reform
 			}
 		}
-		country_rank = rank_duchy # remnants of an old provincial kingdom
-		capital = killarney
+		country_rank = rank_kingdom 
+		capital = cork
 	}
 	BEA = { # Beare
 		own_control_core = {
@@ -4921,23 +4820,21 @@ countries = {
 	LEI = { # Leinster
 		own_control_core = {
 			ferns wexford new_ross wicklow
-
 			waterford
 		}
 
 		our_cores_conquered_by_others = {
-			athy kildare naas glendalough dublin  # the fifth of leinster
+
 		}
 
-		tolerated_cultures = { anglo_irish }
+		tolerated_cultures = {  }
 
 		include = "gaelic_tribe"
 		include = "expl_western_europe"
 		government = {
-			ruler = lei_domhnall_mac_art_caomhanach
-			ruler_term = {	 character = lei_domhnall_mac_art_caomhanach start_date = 1323.1.1	}
+			ruler = random
 		}
-		country_rank = rank_duchy # remnants of an old provincial kingdom
+		country_rank = rank_county
 		capital = wexford
 	}
 	TRY = {
@@ -4990,7 +4887,7 @@ countries = {
 
 		capital = armagh
 	}
-	CNN = { # Connacht Connaught
+	CNN = { # Fomhoraigh
 		own_control_core = {
 			roscommon castlereagh burrishoole
 			castlebar erris ballaghaderreen
@@ -5001,11 +4898,10 @@ countries = {
 		include = "gaelic_tribe_no_coast"
 		include = "expl_western_europe"
 		government = {
-			ruler = cnn_toirdelbach_o_conchobair
-			ruler_term = {	character = cnn_toirdelbach_o_conchobair start_date = 1324.1.1	}
+			ruler = random
 		}
-		country_rank = rank_duchy # remnants of an old provincial kingdom
-		capital = roscommon
+		country_rank = rank_county
+		capital = castlebar
 	}
 	ANN = { # Annaly
 		own_control_core = {
@@ -5032,8 +4928,8 @@ countries = {
 
 		include = "gaelic_tribe_not_present"
 		include = "expl_western_europe"
-		country_rank = rank_duchy # remnants of an old provincial kingdom
-		capital = athlone
+		country_rank = rank_kingdom 
+		capital = dublin
 	}
 	CMA = { # Connemara
 		own_control_core = {
@@ -5081,16 +4977,15 @@ countries = {
 		}
 
 		our_cores_conquered_by_others = {
-			cavan killycolly
+
 		}
 
 		include = "gaelic_tribe"
 		include = "expl_western_europe"
 		government = {
-			ruler_term = {	 character = bfn_ualgarg_mor_o_ruairc start_date = 1316.1.1 }
-			ruler = bfn_ualgarg_mor_o_ruairc
+			ruler = random
 		}
-		capital = dromahair
+		capital = kells
 	}
 	CVN = { # East Breffny Cavan
 		own_control_core = {
@@ -5117,9 +5012,12 @@ countries = {
 		include = "gaelic_tribe_no_coast"
 		include = "expl_western_europe"
 		government = {
-			ruler = hym_o_kelly
+			ruler = random
+			reforms = {
+				celtic_traditions_reform
+			}
 		}
-		capital = athlone
+		capital = kilconnell
 	}
 	ELY = { # Ely
 		own_control_core = {
@@ -5149,7 +5047,8 @@ countries = {
 			ruler = clr_ulick_de_burgh_of_annaghkeen
 		}
 
-		include = "catholic_monarchy_english_lordship_irish_earldom"
+		include = "gaelic_tribe_no_coast"
+		include = "expl_western_europe"
 		capital = galway
 		accepted_cultures = { irish }
 	}
@@ -5165,7 +5064,8 @@ countries = {
 			ruler = cwm_edmond_mac_an_iarla_de_burgh
 		}
 
-		include = "catholic_monarchy_english_lordship_irish_earldom_no_coast"
+		include = "gaelic_tribe_no_coast"
+		include = "expl_western_europe"
 		capital = castleconnell
 		tolerated_cultures = { irish }
 	}
@@ -5185,35 +5085,18 @@ countries = {
 
 
 		our_cores_conquered_by_others = {
-			# Glens
-			
-			# CLA clandeboye
-			
-			#CWM Clanwilliam
-			
-			# CLR Clanricarde
-			
-			# MYO Mayo
-			
+
 		}
 
+		include = "expl_western_europe"
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
-			ruler_term = {	 character = uls_walter_de_burgh start_date = 1271.7.28	end_date = 1312.1.1 }
-			ruler_term = {	 character = uls_richard_og_de_burgh_2nd_earl_ulster start_date = 1312.1.1	end_date = 1326.7.29 }
-			ruler_term = {	 character = uls_william_donn_de_burgh_3rd_earl_ulster start_date = 1326.7.29	end_date = 1333.6.6 }
-
-			regency = lordship_of_ireland_regency
-			active_regent = eng_edward_iii
-			start_regency_date = 1333.6.6
-			end_regency_date = 1350.3.5
-			heir = uls_elizabeth_de_burgh_4th_countess_ulster
+			ruler = random
 		}
-		tolerated_cultures = { irish }
+		tolerated_cultures = { celtic_gnomes_culture feytouched }
 
-		include = "catholic_monarchy_english_lordship_irish_earldom"
-		capital = carrickfergus
+		capital = belfast
 	}
 	MYO = { # Mayo
 		own_control_core = {
@@ -5237,16 +5120,19 @@ countries = {
 			carrickbeg tipperary castleconnell
 		}
 
+		include = "expl_western_europe"
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
-			ruler = ord_james_butler_i
-			ruler_term = {	 character = ord_james_butler_i start_date = 1333.1.1	}
+			ruler = random
+			reforms = {
+				celtic_traditions_reform
+			}
 		}
-		tolerated_cultures = { irish }
+		tolerated_cultures = {  }
 
-		include = "catholic_monarchy_english_lordship_irish_earldom_no_coast"
 		capital = clonmel
+		country_rank = rank_duchy
 	}
 	DCI = { # Decies
 		own_control_core = {
@@ -5332,16 +5218,13 @@ countries = {
 		include = "gaelic_tribe"
 		include = "expl_western_europe"
 		government = {
-			ruler_term = {	 character = tho_conor_o_brien 				start_date = 1242.1.1 end_date = 1268.1.1 }
-			ruler_term = {	 character = tho_brian_mac_conor_o_brien		start_date = 1268.1.1 end_date = 1276.1.1 }
-			ruler_term = {	 character = tho_turlough_o_brien 			start_date = 1276.1.1 end_date = 1306.1.1 }
-			ruler_term = {	 character = tho_duncan_mac_turlough_o_brien start_date = 1306.1.1 end_date = 1311.1.1 }
-			ruler_term = {	 character = tho_dermot_mac_duncan_o_brien 	start_date = 1311.1.1 end_date = 1313.1.1 }
-			ruler_term = {	 character = tho_duncan_mac_donald_o_brien 	start_date = 1313.1.1 end_date = 1317.1.1 }
-			ruler_term = {	 character = tho_murtagh_o_brien				start_date = 1317.1.1 }
-			ruler = tho_murtagh_o_brien
+			ruler = random
+			reforms = {
+				celtic_traditions_reform
+			}
 		}
-		capital = ennis
+		capital = galway
+		country_rank = rank_duchy
 	}
 	SLN = {
 		own_control_core = {
@@ -5378,9 +5261,13 @@ countries = {
 		include = "gaelic_tribe_no_coast_no_censor"
 		include = "expl_western_europe"
 		government = {
-			ruler = fcl_o_molloy
+			ruler = random
+			reforms = {
+				celtic_traditions_reform
+			}
 		}
-		capital = tullamore
+		capital = ardagh
+		country_rank = rank_kingdom
 	}
 
 	#------------------ South India -------------------------
@@ -13662,46 +13549,7 @@ countries = {
 		include = "expl_western_europe"
 		
 		government = {
-			ruler = bri_yann_iii_dreux
-
-			ruler_term = { character = bri_guy_thouars start_date = 1199.9.1 end_date = 1201.9.1 regnal_number = 1 } # As Marital Co-Ruler
-
-			ruler_term = { character = bri_alix_i_thouars start_date = 1203.4.3 end_date = 1213.1.1 regnal_number = 1 }
-			ruler_term = {
-				character = bri_alix_i_thouars start_date = 1213.1.1 end_date = 1221.10.21 regnal_number = 1
-				character = bri_pierre_i_dreux start_date = 1213.1.1 end_date = 1221.10.21 regnal_number = 1 # Lieutenant of Brittany
-			}
-
-			ruler_term = { character = bri_yann_i_dreux start_date = 1221.10.21 end_date = 1286.10.8 regnal_number = 1 }
-			ruler_term = { character = bri_yann_ii_dreux start_date = 1286.10.8 end_date = 1305.11.18 regnal_number = 2 }
-			ruler_term = { character = bri_arthur_ii_dreux start_date = 1305.11.18 end_date = 1312.8.27 regnal_number = 2 }
-			ruler_term = { character = bri_yann_iii_dreux start_date = 1312.8.27 regnal_number = 3 }
-
-			regnal_numbers = {
-				#Judicaël = 1
-				#Morvan = 1
-				#Wiomarc'h = 1
-				#Nominoë = 1
-				#Erispoë = 1
-				name_salomon = 1
-				name_alan = 4
-				#Gourmaëlon
-				#Drogon = 1
-				#Hoël = 2
-				#Guérech = 1
-				#Conan = 4
-				name_godfrey = 2
-				name_hedwig = 1
-				#Hoël = 2
-				name_bertha = 1
-				name_constance = 1
-				name_arthur = 2
-				name_wido = 1
-				name_alice = 1
-				name_peter = 1
-				name_john = 3
-			}
-
+			ruler = random
 
 			centralization_vs_decentralization = 30
 			aristocracy_vs_plutocracy = -35
@@ -13718,12 +13566,13 @@ countries = {
 			outward_vs_inward = -10
 
 		}
-		court_language = angevin_dialect
-		capital = angers
-		country_rank = rank_kingdom
 
+		capital = rennes
+		country_rank = rank_kingdom
+		accepted_cultures = {
+		}
 		tolerated_cultures = {
-			breton
+			angevin
 			poitevin
 		}
 
@@ -13952,51 +13801,14 @@ countries = {
 
 		starting_technology_level = 3
 		include = "expl_western_europe"
-		include = "catholic_monarchy_no_coast_no_censor"
+
 		government = {
-			type = monarchy
-			heir_selection = cognatic_primogeniture
-			regency = consort_regency
-			active_regent = auv_margaret_evreux
-			start_regency_date = 1332.8.6
-			end_regency_date = 1344.5.8
-			heir = auv_jeanne_auvergne
-			reforms = {
-				french_appanage_reform
-			}
-
-			ruler_term = { character = auv_gui_i_auvergne start_date = 979.1.1 end_date = 989.1.1 regnal_number = 1 }
-			ruler_term = { character = auv_guilhem_iv_auvergne start_date = 989.1.1 end_date = 1016.1.1 regnal_number = 4 }
-			ruler_term = { character = auv_robert_i_auvergne start_date = 1016.1.1 end_date = 1032.1.1 regnal_number = 1 }
-			ruler_term = { character = auv_guilhem_v_auvergne start_date = 1032.1.1 end_date = 1064.1.1 regnal_number = 5 }
-			ruler_term = { character = auv_robert_ii_auvergne start_date = 1064.1.1 end_date = 1096.1.1 regnal_number = 2 }
-			ruler_term = { character = auv_guilhem_vi_auvergne start_date = 1096.1.1 end_date = 1136.1.1 regnal_number = 6 }
-			ruler_term = { character = auv_robert_iii_auvergne start_date = 1136.1.1 end_date = 1147.1.1 regnal_number = 3 }
-			ruler_term = { character = auv_guilhem_vii_auvergne start_date = 1147.1.1 end_date = 1155.1.1 regnal_number = 7	}
-			ruler_term = {
-				character = auv_guilhem_vii_auvergne start_date = 1155.1.1 end_date = 1169.1.1 regnal_number = 7
-				character = auv_guilhem_viii_auvergne start_date = 1155.1.1 end_date = 1169.1.1 regnal_number = 8
-			}
-			ruler_term = { character = auv_guilhem_viii_auvergne start_date = 1169.1.1 end_date = 1182.1.1 regnal_number = 8 }
-			ruler_term = { character = auv_robert_iv_auvergne start_date = 1182.1.1 end_date = 1194.1.1 regnal_number = 4 }
-			ruler_term = { character = auv_guilhem_ix_auvergne start_date = 1194.1.1 end_date = 1197.1.1 regnal_number = 9 }
-			ruler_term = { character = auv_gui_ii_auvergne start_date = 1197.1.1 end_date = 1222.1.1 regnal_number = 2 }
-			ruler_term = { character = auv_guilhem_x_auvergne start_date = 1222.1.1 end_date = 1247.1.1 regnal_number = 10 }
-			ruler_term = { character = auv_robert_v_auvergne start_date = 1247.1.1 end_date = 1277.1.7 regnal_number = 5 }
-			ruler_term = { character = auv_guilhem_xi_auvergne start_date = 1277.1.7 end_date = 1280.1.1 regnal_number = 11 }
-			ruler_term = { character = auv_robert_vi_auvergne start_date = 1280.1.1 end_date = 1314.1.1 regnal_number = 6 }
-			ruler_term = { character = auv_robert_vii_auvergne start_date = 1314.1.1 end_date = 1325.10.13 regnal_number = 7 }
-			ruler_term = { character = auv_guilhem_xii_auvergne start_date = 1325.10.13 end_date = 1332.8.6 regnal_number = 12 }
-
-			regnal_numbers = {
-				name_wido = 2
-				name_william = 12
-				name_robert = 7
-				name_joanna = 1
-			}
+			type = republic
+			heir_selection = oligarchic_elective
+			ruler = random
 		}
 
-		capital = vic_le_comte
+		capital = montpellier
 	}
 
 
@@ -14045,14 +13857,7 @@ countries = {
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
-			ruler = rcc_jean_de_rochechouart
-
-			ruler_term = { character = rcc_jean_de_rochechouart start_date = 1318.1.1 regnal_number = 1 }
-
-			regnal_numbers = {
-				name_aimeric = 11
-				name_simeon = 1
-			}
+			ruler = random
 		}
 
 		capital = ussel
@@ -14203,51 +14008,11 @@ countries = {
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
-			ruler = bou_louis_i_bourbon
-			heir = bou_jacques_bourbon_marche
-
-			ruler_term = { character = per_boson_i_perigord start_date = 955.1.1 end_date = 988.1.1 regnal_number = 1 }
-			ruler_term = { character = per_adalbert_i_perigord start_date = 988.1.1 end_date = 997.1.1 regnal_number = 1 }
-			ruler_term = { character = per_boson_ii_perigord start_date = 997.1.1 end_date = 1009.1.1 regnal_number = 2 }
-			ruler_term = { character = mrc_bernard_i_lamarche start_date = 1009.1.1 end_date = 1047.1.1 regnal_number = 1 }
-			ruler_term = { character = mrc_adalbert_ii_lamarche start_date = 1047.1.1 end_date = 1088.1.1 regnal_number = 2 }
-			ruler_term = { character = mrc_boson_iii_lamarche start_date = 1088.1.1 end_date = 1091.1.1 regnal_number = 3 }
-			ruler_term = { character = mrc_eudes_lamarche start_date = 1091.1.1 end_date = 1098.1.1 regnal_number = 1 }
-			ruler_term = { character = mrc_almodis_lamarche start_date = 1098.1.1 end_date = 1106.1.1 regnal_number = 1 }
-
-			ruler_term = { character = mrc_hugues_ix_lusignan start_date = 1199.1.1 end_date = 1219.8.11 regnal_number = 1 }
-			ruler_term = { character = mrc_hugues_x_lusignan start_date = 1219.8.11 end_date = 1249.6.5 regnal_number = 2 }
-			ruler_term = { character = mrc_hugues_xi_lusignan start_date = 1249.6.5 end_date = 1250.4.6 regnal_number = 3 }
-			ruler_term = { character = mrc_hugues_xii_lusignan start_date = 1250.4.6 end_date = 1270.8.25 regnal_number = 4 }
-			ruler_term = { character = mrc_hugues_xiii_lusignan start_date = 1270.8.25 end_date = 1303.11.1 regnal_number = 5 }
-			ruler_term = { character = mrc_guy_i_lusignan start_date = 1303.11.1 end_date = 1308.11.1 regnal_number = 1 }
-			ruler_term = { character = fra_yolande_lusignan start_date = 1308.11.1 end_date = 1314.10.12 regnal_number = 1 }
-
-			ruler_term = { character = fra_charles_iv_capet start_date = 1314.10.12 end_date = 1322.1.3 regnal_number = 1 }
-
-			ruler_term = { character = bou_louis_i_bourbon start_date = 1322.1.3 regnal_number = 1 }
-
-			regnal_numbers = {
-				name_boson = 3
-				name_albert = 4
-				name_bernard = 1
-				name_otto = 2
-				name_almodis = 1
-				name_roger = 2
-				name_henry = 1
-				name_richard = 1
-				name_john = 1
-				name_hugh = 5
-				name_wido = 1
-				name_yolande = 1
-				name_charles = 1
-				name_louis = 1
-			}
+			ruler = random
 		}
 
 		tolerated_cultures = {
-			limousin
-			poitevin
+			vreadhis_domain feytouched forest_gnomes_cultures
 		}
 
 		capital = gueret
@@ -14385,35 +14150,15 @@ countries = {
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
-			ruler = foi_gaston_ii_foix
-
-			ruler_term = { character = foi_bernard_roger_foix start_date = 1012.1.1 end_date = 1034.1.1 regnal_number = 1 }
-			ruler_term = { character = foi_roger_i_foix start_date = 1034.1.1 end_date = 1064.1.1 regnal_number = 1 }
-			ruler_term = { character = foi_roger_ii_foix start_date = 1064.1.1 end_date = 1124.1.1 regnal_number = 2 }
-			ruler_term = { character = foi_roger_iii_foix start_date = 1124.1.1 end_date = 1148.1.1 regnal_number = 3 }
-			ruler_term = { character = foi_roger_bernard_i_foix start_date = 1148.1.1 end_date = 1188.11.1 regnal_number = 1 }
-			ruler_term = { character = foi_raymond_roger_foix start_date = 1188.11.1 end_date = 1223.4.3 regnal_number = 1 }
-			ruler_term = { character = foi_roger_bernard_ii_foix start_date = 1223.4.3 end_date = 1241.5.26 regnal_number = 2 }
-			ruler_term = { character = foi_roger_iv_foix start_date = 1241.5.26 end_date = 1265.2.24 regnal_number = 4 }
-			ruler_term = { character = foi_roger_bernard_iii_foix start_date = 1265.2.24 end_date = 1302.3.3 regnal_number = 3 }
-			ruler_term = { character = foi_gaston_i_foix start_date = 1302.3.3 end_date = 1315.12.13 regnal_number = 1 }
-			ruler_term = { character = foi_gaston_ii_foix start_date = 1315.12.13 regnal_number = 2 }
-
-			regnal_numbers = {
-				name_bernard.name_roger = 1
-				name_roger = 4
-				name_roger.name_bernard = 3
-				name_raymond.name_roger = 1
-				name_gaston = 2
-			}
-
+			ruler = random
 		}
 
 		tolerated_cultures = {
-			gascon
+			forest_gnomes_cultures
 		}
+		country_rank = rank_kingdom
 
-		capital = foix
+		capital = albi
 	}
 
 	#Béarn (In PU with Foix)
@@ -14510,55 +14255,16 @@ countries = {
 		include = "expl_western_europe"
 		
 		government = {
-			type = monarchy
-			heir_selection = cognatic_primogeniture
-			ruler = amg_jean_i_armagnac
-
-			ruler_term = { character = amg_bernard_i_armagnac start_date = 965.1.1 end_date = 995.1.1 regnal_number = 1 }
-			ruler_term = { character = amg_geraud_i_armagnac start_date = 995.1.1 end_date = 1020.1.1 regnal_number = 1 }
-			ruler_term = { character = amg_bernard_ii_armagnac start_date = 1020.1.1 end_date = 1063.1.1 regnal_number = 2 }
-			ruler_term = { character = amg_geraud_ii_armagnac start_date = 1063.1.1 end_date = 1103.1.1 regnal_number = 2 }
-			ruler_term = { character = amg_bernard_iii_armagnac start_date = 1103.1.1 end_date = 1110.1.1 regnal_number = 3 }
-			ruler_term = { character = amg_geraud_iii_armagnac start_date = 1110.1.1 end_date = 1160.1.1 regnal_number = 3 }
-			ruler_term = { character = amg_bernard_iv_armagnac start_date = 1160.1.1 end_date = 1193.1.1 regnal_number = 4 }
-			ruler_term = { character = amg_geraud_iv_armagnac start_date = 1193.1.1 end_date = 1215.1.1 regnal_number = 4 }
-			ruler_term = { character = amg_geraud_v_armagnac start_date = 1215.1.1 end_date = 1219.9.30 regnal_number = 5 }
-			ruler_term = { character = amg_pierre_gerard_armagnac start_date = 1219.9.30 end_date = 1242.1.1 regnal_number = 1 }
-			ruler_term = { character = amg_bernard_v_armagnac start_date = 1242.1.1 end_date = 1245.7.22 regnal_number = 5 }
-			ruler_term = {
-				character = amg_mascarose_i_armagnac start_date = 1245.7.22 end_date = 1246.3.25 regnal_number = 1
-				character = amg_arnaud_odon_lomagne start_date = 1245.7.22 end_date = 1246.3.25 regnal_number = 1
-			}
-
-			ruler_term = { character = amg_arnaud_odon_lomagne start_date = 1246.3.25 end_date = 1255.1.1 regnal_number = 1 }
-			ruler_term = {
-				character = amg_mascarose_ii_lomagne start_date = 1255.1.1 end_date = 1256.1.1 regnal_number = 2
-				character = fra_eschivat_iv_chabanais start_date = 1255.1.1 end_date = 1256.1.1 regnal_number = 1
-			}
-
-			ruler_term = { character = amg_geraud_vi_armagnac start_date = 1256.1.1 end_date = 1285.1.1 regnal_number = 6 }
-			ruler_term = { character = amg_bernard_vi_armagnac start_date = 1285.1.1 end_date = 1319.1.1 regnal_number = 6 }
-			ruler_term = { character = amg_jean_i_armagnac start_date = 1319.1.1 regnal_number = 1 }
-
-			regnal_numbers = {
-				name_bernard = 6
-				name_gerald = 6
-				name_peter.name_gerard = 1
-				name_mascarose = 2
-				name_arnold.name_otto = 1
-				name_eschivat = 1
-				name_john = 1
-			}
-			reforms = {
-				french_ducal_vassal_reform
-			}
+			type = republic
+			heir_selection = oligarchic_elective
+			ruler = random
 		}
 
 		tolerated_cultures = {
-			languedocien
+			
 		}
 
-		capital = auch
+		capital = marseille
 	}
 
 
@@ -15116,57 +14822,7 @@ countries = {
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
-			ruler = per_roger_bernard_perigord
-			
-			ruler_term = {
-				character = per_boson_i_perigord start_date = 975.1.1 end_date = 979.1.1 regnal_number = 1
-				character = per_helie_i_perigord start_date = 975.1.1 end_date = 979.1.1 regnal_number = 1
-				character = per_adalbert_i_perigord start_date = 975.1.1 end_date = 979.1.1 regnal_number = 1
-			}
-			ruler_term = {
-				character = per_boson_i_perigord start_date = 979.1.1 end_date = 988.1.1 regnal_number = 1			
-				character = per_adalbert_i_perigord start_date = 979.1.1 end_date = 988.1.1 regnal_number = 1
-			}
-			ruler_term = { character = per_adalbert_i_perigord start_date = 988.1.1 end_date = 997.1.1 regnal_number = 1 }
-			ruler_term = { character = per_boson_ii_perigord start_date = 997.1.1 end_date = 1010.1.1 regnal_number = 2 }
-			ruler_term = { character = per_helie_ii_perigord start_date = 1010.1.1 end_date = 1031.1.1 regnal_number = 2 }
-			ruler_term = { character = per_boson_iii_perigord start_date = 1031.1.1 end_date = 1044.1.1 regnal_number = 3 }
-			ruler_term = { character = per_audebert_ii_perigord start_date = 1044.1.1 end_date = 1072.1.1 regnal_number = 2 }
-			ruler_term = { character = per_helie_iii_perigord start_date = 1072.1.1 end_date = 1104.1.1 regnal_number = 3 }
-			ruler_term = { character = per_guillaume_iii_perigord start_date = 1104.1.1 end_date = 1115.1.1 regnal_number = 3 }
-			ruler_term = { character = per_helie_v_rudel_perigord start_date = 1115.1.1 end_date = 1149.1.1 regnal_number = 5 }
-			ruler_term = { character = per_boson_iv_perigord start_date = 1149.1.1 end_date = 1166.1.1 regnal_number = 4 }
-			ruler_term = { character = per_helie_vi_perigord start_date = 1166.1.1 end_date = 1203.1.1 regnal_number = 6 }
-			ruler_term = { character = per_helie_vii_perigord start_date = 1203.1.1 end_date = 1209.1.1 regnal_number = 7 }
-			ruler_term = { character = per_archambaud_ii_perigord start_date = 1209.1.1 end_date = 1239.1.1 regnal_number = 2 }
-			ruler_term = { character = per_helie_viii_perigord start_date = 1239.1.1 end_date = 1251.1.1 regnal_number = 8 }
-			ruler_term = { character = per_archambaud_iii_perigord start_date = 1251.1.1 end_date = 1294.1.1 regnal_number = 3 }
-			ruler_term = { character = per_helie_ix_perigord start_date = 1294.1.1 end_date = 1311.1.1 regnal_number = 9 }
-			ruler_term = { character = per_archambaud_iv_perigord start_date = 1311.1.1 end_date = 1334.1.1 regnal_number = 4 }
-			ruler_term = { character = per_roger_bernard_perigord start_date = 1334.1.1 regnal_number = 1 }
-
-			regnal_numbers = {
-				#Émenon = 1
-				#Vulgrin = 1
-				name_william = 3
-				name_bernard = 1
-				name_arnold = 1
-				name_ralph = 1
-				name_richard = 1
-				name_boson = 4
-				name_elias = 9
-				name_albert = 2
-				name_archibald = 4
-				name_roger.name_bernard = 1
-			}
-
-			reforms = {
-				french_ducal_vassal_reform
-			}
-		}
-
-		accepted_cultures = {
-			languedocien
+			ruler = random
 		}
 
 		capital = perigueux
@@ -15278,59 +14934,16 @@ countries = {
 		include = "expl_western_europe"
 		
 		government = {
-			type = monarchy
-			heir_selection = cognatic_primogeniture
-			ruler = aum_jean_burgundy_castile
-			reforms = {
-				french_ducal_vassal_reform
-			}
+			type = theocracy
+			heir_selection = theocratic_elective
+			ruler = random
 
-			ruler_term = { character = aum_etienne_i_blois start_date = 1090.1.1 end_date = 1127.1.1 regnal_number = 1 }
-			ruler_term = { character = eng_guillaume_i_blois start_date = 1127.1.1 end_date = 1179.8.20 regnal_number = 1 }
-			ruler_term = { character = eng_hawise_i_blois start_date = 1179.8.20 end_date = 1194.1.1 regnal_number = 1 }
-
-			ruler_term = { character = bgn_renaud_dammartin start_date = 1204.1.1 end_date = 1206.1.1 regnal_number = 1 }
-			ruler_term = { character = aum_simon_i_dammartin start_date = 1206.1.1 end_date = 1214.1.1 regnal_number = 1 }
-
-			ruler_term = {
-				character = aum_philippe_hurepel_clermont start_date = 1214.1.1 end_date = 1234.1.1 regnal_number = 1
-				character = bgn_mathilde_ii_dammartin start_date = 1214.1.1 end_date = 1234.1.1 regnal_number = 1 # Co-Ruler
-			}
-
-			ruler_term = { character = aum_simon_i_dammartin start_date = 1234.1.1 end_date = 1239.9.21 regnal_number = 1 } # Restored
-			ruler_term = {
-				character = aum_jeanne_i_ponthieu start_date = 1239.9.21 end_date = 1252.5.30 regnal_number = 1
-				character = cas_fernando_iii_burgundy start_date = 1239.9.21 end_date = 1252.5.30 regnal_number = 1 # Marital Co-Ruler
-			}
-			ruler_term = {
-				character = aum_jeanne_i_ponthieu start_date = 1252.5.30 end_date = 1264.1.1 regnal_number = 1
-				character = aum_ferdinand_ii_ponthieu start_date = 1252.5.30 end_date = 1264.1.1 regnal_number = 2
-			}
-			ruler_term = {
-				character = aum_jeanne_i_ponthieu start_date = 1264.1.1 end_date = 1279.3.16 regnal_number = 1
-				character = aum_jean_i_ponthieu start_date = 1264.1.1 end_date = 1279.3.16 regnal_number = 1
-			}
-			ruler_term = { character = aum_jean_i_ponthieu start_date = 1279.3.16 end_date = 1302.7.11 regnal_number = 1 }
-			ruler_term = { character = aum_jean_burgundy_castile start_date = 1302.7.11 regnal_number = 2 }
-
-			regnal_numbers = {
-				#Guérimfred = 1
-				name_hugh = 1
-				name_enguerrand = 1
-				name_adelaide = 1
-				name_stephen = 1
-				name_william = 3
-				name_hedwig = 1
-				name_reginald = 1
-				name_simeon = 1
-				name_philip = 1
-				name_matilda = 1
-				name_joanna = 1
-				name_ferdinand = 2
-				name_john = 2
-			}
 		}
-		capital = aumale
+		accepted_cultures = {
+			vreadhis_domain feytouched
+		}
+	
+		capital = paris
 	}
 
 	#Roucy (Vassal, Fief Mouvant)
@@ -15459,6 +15072,10 @@ countries = {
 			ruler = random
 		}
 		capital = bourges
+		country_rank = rank_duchy
+		accepted_cultures = {
+			forest_gnomes_cultures
+		}
 	}
 
 	#Maine (in Union with Normandy & Anjou)
@@ -16120,38 +15737,14 @@ countries = {
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
-			ruler = fra_jean_ii_valois
-
-			ruler_term = { character = eng_william_the_conquerer start_date = 1035.7.2 end_date = 1087.9.9 regnal_number = 1 }
-			ruler_term = { character = eng_henry_i start_date = 1106.9.28 end_date = 1135.12.1 regnal_number = 1 }
-
-			ruler_term = { character = eng_stephen_i start_date = 1135.12.22 end_date = 1144.1.19 regnal_number = 1 }
-
-			ruler_term = { character = anj_geoffroy_v_anjou start_date = 1144.1.19 end_date = 1151.9.7 regnal_number = 1 }
-			ruler_term = { character = eng_henry_ii_curtmantle start_date = 1151.9.7 end_date = 1189.7.6 regnal_number = 2 }
-			ruler_term = { character = eng_richard_i_lionheart start_date = 1189.9.3 end_date = 1199.4.6 regnal_number = 1 }
-			ruler_term = { character = eng_john_lackland start_date = 1199.5.27 end_date = 1204.4.28 regnal_number = 1 }
-			# Annexed to France 1204-1332
-
-			ruler_term = { character = fra_jean_ii_valois start_date = 1332.2.17 regnal_number = 2 }
-
-			regnal_numbers = {
-				#Rollo = 1
-				name_william = 2
-				name_richard = 3
-				name_robert = 2
-				name_henry = 2
-				name_stephen = 1
-				name_godfrey = 1
-				name_john = 2
-			}
+			ruler = random
 
 			laws = {
 				legal_code_law = couteume_de_normaundie
 			}
 
 			reforms = {
-				french_appanage_reform
+				
 			}
 		}
 		country_rank = rank_duchy
@@ -16168,44 +15761,21 @@ countries = {
 		include = "expl_western_europe"
 		
 		government = {
-			type = monarchy
-			heir_selection = cognatic_primogeniture
-			ruler = nrb_amalric_iii_lara
-
-			ruler_term = { character = cas_pedro_manrique_lara start_date = 1192.1.1 end_date = 1202.1.1 regnal_number = 2 }
-			ruler_term = { character = nrb_amalric_i_lara start_date = 1202.1.1 end_date = 1270.12.1 regnal_number = 1 }
-			ruler_term = { character = nrb_aimeric_iv_lara start_date = 1270.12.1 end_date = 1298.10.1 regnal_number = 4 }
-			ruler_term = { character = nrb_amalric_ii_lara start_date = 1298.10.1 end_date = 1328.6.19 regnal_number = 2 }
-			ruler_term = { character = nrb_aimeric_v_lara start_date = 1328.6.19 end_date = 1336.6.1 regnal_number = 5 }
-			ruler_term = { character = nrb_amalric_iii_lara start_date = 1336.6.1 regnal_number = 3 }
-
-			regnal_numbers = {
-				#Lindoin = 1
-				name_alberic = 2
-				#Mayeul = 1
-				name_otto = 1
-				#Volverade = 1
-				#Matfred = 1
-				name_raymond = 2
-				name_berengar = 1
-				name_bernard = 1
-				name_peter = 2
-				name_aimeric = 5
-				name_ermengard = 1
-				name_amalric = 3
-			}
+			type = republic
+			heir_selection = oligarchic_elective
+			ruler = random
 
 			reforms = {
-				french_ducal_vassal_reform
+				
 			}
 		}
 		tolerated_cultures = {
-			sephardi
+			aragonese provencal tunisian
 		}
 		capital = narbonne
 	}
 
-	#Orleans (Revolter) Becomes an appanage in 1344
+	#Carnun
 	ORL = {
 		own_control_core = {
 			orleans blois beaugency chateaudun
@@ -16218,13 +15788,13 @@ countries = {
 
 		starting_technology_level = 3
 		include = "expl_western_europe"
-		include = "catholic_monarchy_not_present"
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
 			ruler = random
 		}
 		capital = orleans
+		country_rank = rank_kingdom
 	}
 
 	#Picardy (Revolter)
@@ -16552,31 +16122,7 @@ countries = {
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
-			ruler = fla_louis_i_dampierre
-
-			ruler_term = { character = fla_thierry_alsace start_date = 1128.7.28 end_date = 1168.1.17 regnal_number = 1 }
-			ruler_term = { character = fla_philippe_i_alsace start_date = 1168.1.17 end_date = 1191.6.1 regnal_number = 1 }
-			ruler_term = { character = fla_marguerite_i_alsace start_date = 1191.6.1 end_date = 1194.11.15 regnal_number = 1 }
-
-			ruler_term = { character = fla_fernando_portugal start_date = 1212.1.1 end_date = 1223.7.27 regnal_number = 1 } # As Marital Co-Ruler
-
-			ruler_term = { character = fla_guillaume_iii_dampierre start_date = 1247.1.1 end_date = 1251.6.6 regnal_number = 3 } #Associated
-
-			ruler_term = { character = fla_guy_i_dampierre start_date = 1279.1.1 end_date = 1305.3.7 regnal_number = 1 }
-			ruler_term = { character = fla_robert_iii_dampierre start_date = 1305.3.7 end_date = 1322.9.17 regnal_number = 3 }
-			ruler_term = { character = fla_louis_i_dampierre start_date = 1322.9.17 regnal_number = 1 }
-
-			regnal_numbers = {
-				name_arnulf = 3
-				name_baldwin = 9
-				name_charles = 1
-				name_joanna = 1
-				name_louis = 1
-				name_margaret = 2
-				name_robert = 3
-				name_wido = 1
-				name_william = 1
-			}
+			ruler = random
 
 			aristocracy_vs_plutocracy = 20
 			serfdom_vs_free_subjects = 10
@@ -16585,7 +16131,8 @@ countries = {
 			individualism_vs_communalism = -20
 
 		}
-		capital = bruges
+		country_rank = rank_kingdom
+		capital = arras
 		court_language = french_language
 	}
 

@@ -157,3 +157,19 @@ southern_trolls = { #dzikie trolle
 		orkid_group
 	}
 }
+
+fomori = { #dzikie trolle        
+	language = inuit_language
+	
+	color = map_CNN
+	
+	tags = { native_american_tag north_american_gfx american_gfx }
+
+	opinions = {
+
+	}
+	
+	culture_groups = {
+		orkid_group mystical_group
+	}
+}

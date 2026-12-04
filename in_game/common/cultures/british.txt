@@ -1,9 +1,9 @@
 ﻿english = {
-	language = english_dialect
+	language = welsh_dialect
 	
 	color = map_ENG
 	
-	tags = { english_gfx british_gfx western_european_gfx european_gfx }
+	tags = { welsh_gfx celtic_gfx british_gfx western_european_gfx european_gfx }
 
 	country_modifier = {
 	}
@@ -13,14 +13,13 @@
 	}
 
 	opinions = {
-		irish = enemy
-		highland = negative
 		norse_gael = negative
-		welsh = negative
-		cornish = negative
-		anglo_irish = kindred
-		norman = positive
-		northumbrian = kindred
+		welsh = positive
+		cornish = positive
+		brythonic_halflings = positive
+		norwegian = enemy
+		northumbrian = enemy
+		lower_saxon = enemy
 	}
 
 	culture_groups = {
@@ -38,6 +37,8 @@
 		red
 		yellow
 	}
+
+		use_patronym = yes
 }
 
 scottish = {
@@ -67,8 +68,10 @@ irish = {
 
 	opinions = {
 		highland = kindred
+		galician = kindred
 		norse_gael = positive
 		english = enemy
+		fomori = enemy
 		anglo_irish = negative
 	}
 
@@ -147,7 +150,7 @@ highland = {
 }
 
 norse_gael = {
-	language = scottish_gaelic_dialect
+	language = welsh_dialect
 	
 	color = map_norse_gael
 	
@@ -155,22 +158,19 @@ norse_gael = {
 
 	culture_groups = {
 		celtic_group
-		scottish_group
 		british_group
-		scandinavian_group
 	}
 	
 	opinions = {
 		irish = positive
+		welsh = kindred
 		highland = positive
-		norwegian = positive
-		icelandic = positive
+		brythonic_halflings = positive
+		norwegian = enemy
 		english = negative
 	}
 
 	use_patronym = yes
-
-	dynasty_name_type = patronym
 }
 
 anglo_irish = {
@@ -182,12 +182,13 @@ anglo_irish = {
 
 	culture_groups = {
 		hibernian_group
-		british_group
+		celtic_group
+		orkid_group
 	}
 
 	opinions = {
 		irish = negative
-		english = kindred
-		norman = positive
+		fomori = negative
+		norse_gael = positive
 	}
 }

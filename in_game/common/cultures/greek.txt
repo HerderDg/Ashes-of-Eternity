@@ -96,3 +96,24 @@ gothic_culture = {
 		greek_group
 	}
 }
+
+provencal = { #Massalian
+	language = greek_language
+	
+	color = map_PRO
+	
+	tags = { greek_gfx east_mediterranean_gfx mediterranean_gfx eastern_european_gfx european_gfx }
+
+	opinions = {
+		arpitan = positive
+		auvergnat = positive
+		gascon = positive
+		languedocien = positive
+		limousin = positive
+	}
+	
+	culture_groups = {
+		greek_group
+		french_group
+	}
+}

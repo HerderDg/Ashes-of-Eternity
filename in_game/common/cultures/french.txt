@@ -11,10 +11,10 @@ french = {
 		angevin = kindred
 		berrichon = kindred
 		burgundian = kindred
-		champenais = kindred
+		champenais = enemy
 		franc_comtois = kindred
 		gallo = kindred
-		lorrain = kindred
+		lorrain = enemy
 		norman = kindred
 		picard = kindred
 		poitevin = kindred
@@ -28,7 +28,7 @@ french = {
 }
 
 breton = { 
-	language = breton_dialect
+	language = french_language
 	
 	color = map_BRI
 	
@@ -41,7 +41,6 @@ breton = {
 	}
 	
 	culture_groups = {
-		celtic_group
 		french_group
 	}
 }
@@ -75,10 +74,10 @@ gallo = {
 		angevin = kindred
 		berrichon = kindred
 		burgundian = kindred
-		champenais = kindred
+		champenais = enemy
 		franc_comtois = kindred
 		french = kindred
-		lorrain = kindred
+		lorrain = enemy
 		norman = kindred
 		picard = kindred
 		poitevin = kindred
@@ -101,11 +100,11 @@ burgundian = {
 	opinions = {
 		angevin = kindred
 		berrichon = kindred
-		champenais = kindred
+		champenais = enemy
 		franc_comtois = kindred
 		french = kindred
 		gallo = kindred
-		lorrain = kindred
+		lorrain = enemy
 		norman = kindred
 		picard = kindred
 		poitevin = kindred
@@ -129,40 +128,12 @@ picard = {
 		angevin = kindred
 		berrichon = kindred
 		burgundian = kindred
-		champenais = kindred
+		champenais = enemy
 		franc_comtois = kindred
 		french = kindred
 		gallo = kindred
-		lorrain = kindred
+		lorrain = enemy
 		norman = kindred
-		poitevin = kindred
-		saintongeais = kindred
-		walloon = kindred
-	}
-	
-	culture_groups = {
-		french_group
-		netherlandish_group
-	}
-}
-
-champenais = {
-	language = francique_dialect
-	
-	color = map_CHP
-	
-	tags = { french_gfx western_european_gfx european_gfx }
-
-	opinions = {
-		angevin = kindred
-		berrichon = kindred
-		burgundian = kindred
-		franc_comtois = kindred
-		french = kindred
-		gallo = kindred
-		lorrain = kindred
-		norman = kindred
-		picard = kindred
 		poitevin = kindred
 		saintongeais = kindred
 		walloon = kindred
@@ -172,6 +143,7 @@ champenais = {
 		french_group
 	}
 }
+
 
 franc_comtois = {
 	language = burgundian_dialect
@@ -184,10 +156,10 @@ franc_comtois = {
 		angevin = kindred
 		berrichon = kindred
 		burgundian = kindred
-		champenais = kindred
+		champenais = enemy
 		french = kindred
 		gallo = kindred
-		lorrain = kindred
+		lorrain = enemy
 		norman = kindred
 		picard = kindred
 		poitevin = kindred
@@ -201,35 +173,8 @@ franc_comtois = {
 	}
 }
 
-lorrain = {
-	language = francique_dialect
-	
-	color = map_LOR
-	
-	tags = { french_gfx western_european_gfx european_gfx }
-
-	opinions = {
-		angevin = kindred
-		berrichon = kindred
-		burgundian = kindred
-		champenais = kindred
-		franc_comtois = kindred
-		french = kindred
-		gallo = kindred
-		norman = kindred
-		picard = kindred
-		poitevin = kindred
-		saintongeais = kindred
-		walloon = kindred
-	}
-	
-	culture_groups = {
-		french_group
-	}
-}
-
 auvergnat = {
-	language = occitan_dialect
+	language = poitevin_dialect
 	
 	color = map_AUV
 	
@@ -241,7 +186,7 @@ auvergnat = {
 		gascon = kindred
 		limousin = kindred
 		languedocien = kindred
-		provencal = kindred
+		provencal = positive
 		vivaro_alpine = kindred
 	}
 	
@@ -260,11 +205,11 @@ berrichon = {
 	opinions = {
 		angevin = kindred
 		burgundian = kindred
-		champenais = kindred
+		champenais = enemy
 		franc_comtois = kindred
 		french = kindred
 		gallo = kindred
-		lorrain = kindred
+		lorrain = enemy
 		norman = kindred
 		picard = kindred
 		poitevin = kindred
@@ -278,7 +223,7 @@ berrichon = {
 }
 
 limousin = {
-	language = occitan_dialect
+	language = poitevin_dialect
 	
 	color = rgb { 66 70 50 }
 	
@@ -290,7 +235,7 @@ limousin = {
 		catalan = kindred
 		gascon = kindred
 		languedocien = kindred
-		provencal = kindred
+		provencal = positive
 		vivaro_alpine = kindred
 	}
 	
@@ -310,11 +255,11 @@ saintongeais = {
 		angevin = kindred
 		berrichon = kindred
 		burgundian = kindred
-		champenais = kindred
+		champenais = enemy
 		franc_comtois = kindred
 		french = kindred
 		gallo = kindred
-		lorrain = kindred
+		lorrain = enemy
 		norman = kindred
 		picard = kindred
 		poitevin = kindred
@@ -336,11 +281,11 @@ angevin = {
 	opinions = {
 		berrichon = kindred
 		burgundian = kindred
-		champenais = kindred
+		champenais = enemy
 		franc_comtois = kindred
 		french = kindred
 		gallo = kindred
-		lorrain = kindred
+		lorrain = enemy
 		norman = kindred
 		picard = kindred
 		poitevin = kindred
@@ -364,11 +309,11 @@ poitevin = {
 		angevin = kindred
 		berrichon = kindred
 		burgundian = kindred
-		champenais = kindred
+		champenais = enemy
 		franc_comtois = kindred
 		french = kindred
 		gallo = kindred
-		lorrain = kindred
+		lorrain = enemy
 		norman = kindred
 		picard = kindred
 		saintongeais = kindred
@@ -380,31 +325,8 @@ poitevin = {
 	}
 }
 
-gascon = { 
-	language = gascon_dialect
-	
-	color = map_AQN
-	
-	tags = { occitan_gfx french_gfx west_mediterranean_gfx mediterranean_gfx western_european_gfx european_gfx }
-
-	opinions = {
-		arpitan = positive
-		auvergnat = kindred
-		basque = positive
-		languedocien = kindred
-		limousin = kindred
-		provencal = kindred
-		vivaro_alpine = kindred
-	}
-	
-	culture_groups = {
-		pyrenean_group
-		french_group
-	}	
-}
-
 languedocien = { 
-	language = occitan_dialect
+	language = poitevin_dialect
 	
 	color = map_TOU
 	
@@ -416,7 +338,7 @@ languedocien = {
 		catalan = kindred
 		gascon = kindred
 		limousin = kindred
-		provencal = kindred
+		provencal = positive
 		vivaro_alpine = kindred
 	}
 	
@@ -448,7 +370,7 @@ arpitan = {
 }
 
 vivaro_alpine = { 
-	language = occitan_dialect
+	language = poitevin_dialect
 	
 	color = map_vivaro_alpine
 	
@@ -461,41 +383,11 @@ vivaro_alpine = {
 		gascon = kindred
 		languedocien = kindred
 		limousin = kindred
-		provencal = kindred
+		provencal = positive
 	}
 	
 	culture_groups = {
 		french_group
-	}
-}
-
-walloon = { 
-	language = francique_dialect
-
-	
-	color = map_LIE
-	
-	tags = { french_gfx western_european_gfx european_gfx }
-
-	opinions = {
-		angevin = kindred
-		berrichon = kindred
-		burgundian = kindred
-		champenais = kindred
-		franc_comtois = kindred
-		french = kindred
-		gallo = kindred
-		lorrain = kindred
-		norman = kindred
-		picard = kindred
-		poitevin = kindred
-		saintongeais = kindred
-	}
-	
-	culture_groups = {
-		netherlandish_group
-		french_group
-		german_group
 	}
 }
 
@@ -512,37 +404,15 @@ norman = {
 		angevin = kindred
 		berrichon = kindred
 		burgundian = kindred
-		champenais = kindred
+		champenais = enemy
 		franc_comtois = kindred
 		french = kindred
 		gallo = kindred
-		lorrain = kindred
+		lorrain = enemy
 		picard = kindred
 		poitevin = kindred
 		saintongeais = kindred
 		walloon = kindred
-	}
-	
-	culture_groups = {
-		french_group
-	}
-}
-
-provencal = { 
-	language = occitan_dialect
-	
-	color = map_PRO
-	
-	tags = { occitan_gfx french_gfx west_mediterranean_gfx mediterranean_gfx western_european_gfx european_gfx }
-
-	opinions = {
-		arpitan = positive
-		auvergnat = kindred
-		catalan = kindred
-		gascon = kindred
-		languedocien = kindred
-		limousin = kindred
-		vivaro_alpine = kindred
 	}
 	
 	culture_groups = {

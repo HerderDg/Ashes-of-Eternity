@@ -41,7 +41,7 @@ celtic_gnomes_culture: "Gruagach" #celtic gnomes (ireland, wales, pictland)
 undergnomes_culture: "Morkludic" #eastern gnomes (ural/caucasus)
 high_gnomes_culture: "Genayemic" #far eastern gnomes
 chinese_gnomes_culture: "Turén" #chinese gnomes
-brythonic_halflings: "Holbytlar" #hobbits
+brythonic_halflings: "Celagic" #hobbits
 african_halflings: "Bakuyan" #west african halflings
 papuan_halflings: "Tanjungi" #papuan halflings
 american_halflings: "Pokwigie" #new england halflings
@@ -82,6 +82,7 @@ northern_ogres: "Yutan" #skandynawskie ogry
 avogrun_culture: "Avogrun" #stepowe ogry
 ice_trolls: "Sjoll" #lodowe trolle
 southern_trolls: "Ghorboll" #dzikie trolle
+fomori: "Fomori" #FIMIRS!
 
 mystical_group: "Planetouched"
 mystical_group_desc: ""

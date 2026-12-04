@@ -7,7 +7,6 @@
 
 	culture_groups = {
 		finnic_group
-		scandinavian_group
 	}
 }
 
@@ -65,7 +64,9 @@ sapmi = {
 	color = map_sapmi
 	
 	tags = { sami_gfx finnish_gfx eastern_european_gfx european_gfx }
-	
+	culture_groups = {
+		finnic_group
+	}	
 }
 
 ingrian = {

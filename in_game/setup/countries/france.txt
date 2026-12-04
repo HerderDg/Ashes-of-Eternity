@@ -79,7 +79,7 @@ AMG = {
 	#color = map_FRA
 	color = rgb { 38 65 223 }
 
-	culture_definition = griko_culture
+	culture_definition = provencal
 	religion_definition = hellenism_religion
 }
 
@@ -88,7 +88,7 @@ AUV = {
 	color = map_AUV
 	color2 = rgb { 218 155 75 }
 
-	culture_definition = sardinian
+	culture_definition = aragonese
 	religion_definition = magonid
 }
 
@@ -409,11 +409,11 @@ MON = {
 	religion_definition = circle_gaulish
 }
 
-#Aumale
+#Parision
 AUM = {
 	#color = map_FRA
 	color = rgb { 44 145 78 }
-	culture_definition = norman
+	culture_definition = french
 	religion_definition = circle_gaulish
 }
 
@@ -523,7 +523,7 @@ FRT = {
 MRC = {
 	color = rgb { 114 196 155 }
 
-	culture_definition = berrichon
+	culture_definition = limousin
 	religion_definition = circle_gaulish
 }
 
@@ -539,8 +539,8 @@ VNT = {
 RCC = {
 	color = rgb { 53 128 62 }
 
-	culture_definition = limousin
-	religion_definition = circle_gaulish
+	culture_definition = vreadhis_domain
+	religion_definition = artaic
 }
 
 #Carlat

@@ -14,7 +14,6 @@
 	}
 
 	culture_groups = {
-		lithuanian_group
 		baltic_group
 	}
 }
@@ -117,7 +116,6 @@ samogitian = { #Baltic
 	}
 
 	culture_groups = {
-		lithuanian_group
 		baltic_group
 	}
 }

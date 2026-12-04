@@ -29,3 +29,19 @@ rat_king_religion = { #gnoll religion
 	opinions = {
 	}
 }
+
+airtua = { #merfolk religion
+	color = map_chaoui
+	group = animist_faith
+
+	religious_aspects = 1
+	
+	definition_modifier = {
+		tolerance_heretic = 1
+		tolerance_heathen = 1
+		merchant_maintenance_cost  = -0.1
+	}
+	
+	opinions = {
+	}
+}

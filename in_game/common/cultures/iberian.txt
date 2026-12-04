@@ -32,7 +32,7 @@ aragonese = {
 	
 	culture_groups = {
 		iberian_group
-		pyrenean_group
+		maghrebi_group
 	}
 }
 
@@ -44,14 +44,31 @@ basque = {
 	tags = { basque_gfx iberian_gfx west_mediterranean_gfx mediterranean_gfx western_european_gfx european_gfx }
 
 	opinions = {
+		gascon = kindred
 	}
 
 	use_patronym = yes
 	
 	culture_groups = {
-		iberian_group
 		pyrenean_group
 	}
+}
+
+
+gascon = { 
+	language = basque_language
+	
+	color = map_AQN
+	
+	tags = { basque_gfx iberian_gfx west_mediterranean_gfx mediterranean_gfx western_european_gfx european_gfx }
+
+	opinions = {
+		basque = kindred
+	}
+	
+	culture_groups = {
+		pyrenean_group
+	}	
 }
 
 castilian = { 
@@ -86,6 +103,7 @@ catalan = {
 	
 	culture_groups = {
 		iberian_group
+		maghrebi_group
 	}
 }
 

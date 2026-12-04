@@ -280,6 +280,23 @@
  rank_kingdom_celtic_welsh_ADJ: "brenhinol"
  rank_kingdom_celtic_welsh_ruler_male: "Brenin"
  rank_kingdom_celtic_welsh_ruler_female: "Brenhines"
+ 
+ rank_kingdom_celtic_lloegyr: "Thigernaeth"
+ rank_kingdom_celtic_lloegyr_ruler_male: "Gworthigern"
+ rank_kingdom_celtic_lloegyr_ruler_female: "Gworthigernes" 
+
+ rank_kingdom_celtic_gaulish_kingdom: "Tigernia"
+ rank_kingdom_celtic_gaulish_kingdom_ruler_male: "Rixs"
+ rank_kingdom_celtic_gaulish_kingdom_ruler_female: "Rigana"  
+ 
+ rank_kingdom_celtic_gaulish_tribe: "Touta"
+ rank_kingdom_celtic_gaulish_tribe_ruler_male: "Toutosenos"
+ rank_kingdom_celtic_gaulish_tribe_ruler_female: "Toutosena"  
+
+ rank_theocracy_gaulish: "Druidaton"
+ rank_theocracy_gaulish_ruler_male: "Senodruis"
+ rank_theocracy_gaulish_ruler_female: "Senadriada"   
+ 
  #
  rank_kingdom_persian: "Realm"
  rank_kingdom_persian_ruler_male: "Šâh"
@@ -675,7 +692,7 @@
  rank_duchy_voivode_ruler_female: "Princessa"
  #
  rank_duchy_celtic_welsh: "Tywysogaeth"
- rank_duchy_celtic_welsh_ruler_male: "Twysog"
+ rank_duchy_celtic_welsh_ruler_male: "Tywysog"
  rank_duchy_celtic_welsh_ruler_female: "Tywysoges"
  #
  rank_duchy_indian: "Rāj"

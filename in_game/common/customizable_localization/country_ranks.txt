@@ -1,6 +1,140 @@
 ﻿country_flavor = {
 	type = country
 
+
+	text = {
+		localization_key = rank_county_mormaerdom
+		trigger = {
+			NOT = { has_reform = government_reform:irish_earldom_reform }
+			culture = { has_culture_group = culture_group:scottish_group }
+			court_language ?= language:gaelic_language
+			has_reform = government_reform:celtic_traditions_reform
+		}
+	}
+
+	text = {
+		localization_key = rank_kingdom_celtic_welsh
+		trigger = {
+			NOT = {
+				tag = ENG
+			}
+			country_rank_is_kingdom = yes
+			OR = {
+				culture.language ?= language:brythonic_language
+				court_language ?= language:brythonic_language
+			}
+			has_reform = government_reform:celtic_traditions_reform
+		}
+	}
+	
+	text = {
+		localization_key = rank_kingdom_celtic_lloegyr
+		trigger = {
+			tag = ENG
+			country_rank_is_kingdom = yes
+			OR = {
+				culture.language ?= language:brythonic_language
+				court_language ?= language:brythonic_language
+			}
+			has_reform = government_reform:celtic_traditions_reform
+		}
+	}
+
+	text = {
+		localization_key = rank_kingdom_celtic_gaulish_kingdom
+		trigger = {
+			country_rank_is_kingdom = yes
+			OR = {
+				culture.language ?= language:french_language
+				court_language ?= language:french_language
+			}
+			religion.group = religion_group:celtic
+		}
+	}
+	
+	text = {
+		localization_key = rank_kingdom_celtic_gaulish_tribe
+		trigger = {
+			OR = {
+				country_rank_is_county = yes
+				country_rank_is_duchy = yes
+			}
+			OR = {
+				culture.language ?= language:french_language
+				court_language ?= language:french_language
+			}
+			religion.group = religion_group:celtic
+			OR = {
+				government_type = government_type:monarchy
+				government_type = government_type:tribe
+			}
+		}
+	}
+	
+	text = {
+		localization_key = rank_theocracy_gaulish
+		trigger = {
+			government_type = government_type:theocracy			
+			religion.group = religion_group:celtic
+		}
+	}			
+
+	text = {
+		localization_key = rank_kingdom_celtic
+		trigger = {
+
+			country_rank_is_kingdom = yes
+			has_reform = government_reform:celtic_traditions_reform
+		}
+	}
+
+	# Tribe
+	text = {
+		localization_key = rank_duchy_celtic_welsh
+		trigger = {
+
+			country_rank_is_duchy = yes
+			OR = {
+				court_language ?= language:brythonic_language
+				AND = {
+					exists = culture
+					exists = culture.language
+					culture.language = language:brythonic_language
+				}
+			}
+			has_reform = government_reform:celtic_traditions_reform
+		}
+	}
+
+	text = {
+		localization_key = rank_duchy_celtic_irish
+		trigger = {
+
+			country_rank_is_duchy = yes
+			culture = { has_culture_group = culture_group:hibernian_group }
+			OR = {
+				culture.language = language:gaelic_language
+				court_language ?= language:gaelic_language
+			}
+			has_reform = government_reform:celtic_traditions_reform
+		}
+	}
+	
+	text = {
+		localization_key = rank_county_celtic_irish
+		trigger = {
+			OR = {
+				culture = culture:irish
+				culture = culture:anglo_irish
+			}
+			OR = {
+				culture.language = language:gaelic_language
+				court_language ?= language:gaelic_language
+			}
+			has_reform = government_reform:celtic_traditions_reform
+		}
+	}
+
 	text = {
 		localization_key = country_rank_elven
 		trigger = {
@@ -20,6 +154,7 @@
 			culture ?= { has_culture_group = culture_group:orkid_group }
 			NOT = {
 				country_rank_is_empire = yes
+				tag = ULS
 			}
 		}
 	}	
@@ -1080,27 +1215,6 @@
 			tag = PLC
 		}
 	}
-	text = {
-		localization_key = rank_kingdom_celtic_welsh
-		trigger = {
-
-			country_rank_is_kingdom = yes
-			OR = {
-				culture.language ?= language:brythonic_language
-				court_language ?= language:brythonic_language
-			}
-			has_reform = government_reform:celtic_traditions_reform
-		}
-	}
-
-	text = {
-		localization_key = rank_kingdom_celtic
-		trigger = {
-
-			country_rank_is_kingdom = yes
-			has_reform = government_reform:celtic_traditions_reform
-		}
-	}
 
 	text = {
 		localization_key = rank_kingdom_united_kingdom_british
@@ -1491,40 +1605,6 @@
 
 			country_rank_is_duchy = yes
 			government_type = government_type:theocracy
-		}
-	}
-
-
-
-	# Tribe
-	text = {
-		localization_key = rank_duchy_celtic_welsh
-		trigger = {
-
-			country_rank_is_duchy = yes
-			OR = {
-				court_language ?= language:brythonic_language
-				AND = {
-					exists = culture
-					exists = culture.language
-					culture.language = language:brythonic_language
-				}
-			}
-			has_reform = government_reform:celtic_traditions_reform
-		}
-	}
-
-	text = {
-		localization_key = rank_duchy_celtic_irish
-		trigger = {
-
-			country_rank_is_duchy = yes
-			culture = { has_culture_group = culture_group:hibernian_group }
-			OR = {
-				culture.language = language:gaelic_language
-				court_language ?= language:gaelic_language
-			}
-			has_reform = government_reform:celtic_traditions_reform
 		}
 	}
 
@@ -2145,21 +2225,6 @@
 	# Tribe
 
 	text = {
-		localization_key = rank_county_celtic_irish
-		trigger = {
-			OR = {
-				culture = culture:irish
-				culture = culture:anglo_irish
-			}
-			OR = {
-				culture.language = language:gaelic_language
-				court_language ?= language:gaelic_language
-			}
-			has_reform = government_reform:celtic_traditions_reform
-		}
-	}
-
-	text = {
 		localization_key = rank_county_tribe_maori
 		trigger = {
 
@@ -2271,16 +2336,6 @@
 					culture.language = language:scandinavian_language
 				}
 			}
-		}
-	}
-
-	text = {
-		localization_key = rank_county_mormaerdom
-		trigger = {
-			NOT = { has_reform = government_reform:irish_earldom_reform }
-			culture = { has_culture_group = culture_group:scottish_group }
-			court_language ?= language:gaelic_language
-			has_reform = government_reform:celtic_traditions_reform
 		}
 	}
 

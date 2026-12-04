@@ -24,6 +24,10 @@
  rat_king_religion_ADJ: "Rat King" 
  rat_king_religion_desc: "The $common_folk_religion_desc$" 
 
+ airtua: "Airtua" #merfolk god - derivate of Artaic - water is the prime element above any other with its goddess Aingana, mother of all
+ airtua_ADJ: "Airtua"
+ airtua_desc: "The $common_folk_religion_desc$" 
+
  amalurtz_religion: "Amalurtz" #basque faith
  amalurtz_religion_ADJ: "Amalurtzi"
  amalurtz_religion_desc: "The $common_folk_religion_desc$"
@@ -86,6 +90,8 @@
  dwarven_faith_ADJ: "Dwarven"
  uralic_group: "Uralic Faith"
  uralic_group_ADJ: "Uralic"
+ animist_faith: "Animist Faith"
+ animist_faith_ADJ: "Animist"
 
  spring_kin: "Spring Kin" #cult of Rod, magic of nature, fertility and creation
  spring_kin_ADJ: "Vesnorodic"

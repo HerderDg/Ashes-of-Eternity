@@ -1,16 +1,18 @@
 market_manager = {
 	#europe
-	add_market = lubeck
-	add_market = riga
+	add_market = slesvig
+	add_market = berlin
+	add_market = elblag
 	add_market = venice
 	add_market = novgorod
-	add_market = genoa
-	add_market = london
+	add_market = marseille
+	add_market = lincoln
 	add_market = dublin
 	add_market = edinburgh
 	add_market = bruges
 	add_market = dubrovnik
-	add_market = constantinople
+	add_market = athens
+	add_market = canakkale
 	add_market = paris
 	add_market = barcelona
 	add_market = sevilla
@@ -20,18 +22,22 @@ market_manager = {
 	add_market = moscow
 	add_market = kaffa
 	add_market = astrakhan
-	add_market = pest
-	add_market = prague
-	add_market = bordeaux	
+	add_market = bacs
+	add_market = nitra
+	add_market = angers	
+	add_market = bilbao
 	add_market = skalholt	
 	add_market = gardr
+	add_market = groningen
 	add_market = naples
 
 	add_market = oslo #should be Bergen but too low access
-	add_market = stockholm
-	add_market = burgos
+	add_market = enkoping
+	add_market = kola
+
+	add_market = lugo
 	add_market = tbilisi
-	add_market = nuremberg
+	add_market = munich
 	add_market = lisbon 
 
 	
@@ -60,7 +66,7 @@ market_manager = {
 	
 	# Middle East
 	add_market = baghdad
-	add_market = damascus
+	add_market = tripoli_syria
 	add_market = trebizond
 	add_market = tabriz
 	add_market = isfahan

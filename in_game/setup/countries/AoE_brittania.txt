@@ -25,3 +25,244 @@ CRN = { #Dewnenys
 	culture_definition = cornish
 	religion_definition = circle_irish
 }
+
+LAN = { #Lynn Dain
+	color = hsv360 { 51 25 100 }
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = english
+	religion_definition = circle_brythonic
+}
+
+GMG = { #Silwerydd
+	color = hsv360 { 125 80 95 }
+	color2 = hsv { 0 0 0.38 }
+
+	culture_definition = welsh
+	religion_definition = circle_brythonic
+}
+
+GWR = { #Gwyr
+	color = hsv360 { 185 75 95 }
+	color2 = hsv { 0 0 0.38 }
+
+	culture_definition = welsh
+	religion_definition = circle_irish
+}
+
+GDD = { #Ceredigion
+	color = map_GDD
+	color2 = hsv { 0 0 0.38 }
+
+	culture_definition = welsh
+	religion_definition = circle_brythonic
+}
+
+PWS = { #Gorddwlad
+	color = map_PWS
+	color2 = hsv { 0 0 0.38 }
+
+	culture_definition = welsh
+	religion_definition = circle_brythonic
+}
+
+PMB = { #Ard Fhraoich
+	color = hsv360 { 165 80 95 }
+	color2 = hsv { 0 0 0.38 }
+
+	culture_definition = welsh
+	religion_definition = circle_irish
+}
+
+CET = { #Bryeint
+	color = hsv360 { 335 53 74 }
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = brythonic_halflings
+	religion_definition = circle_brythonic
+}
+
+NOL = { #Jorvik
+	color = map_NOL
+	color2 = rgb { 16 41 202 }
+	
+	unit_color0 = yellow
+	unit_color1 = purple
+	unit_color2 = red
+
+	culture_definition = norwegian
+	religion_definition = merzud
+}
+
+
+WLS = { #Rheged
+	color = map_WLS
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = welsh
+	religion_definition = circle_brythonic
+	
+	unit_color0 = hsv360{ 358 70 45 }
+	unit_color1 = green
+	unit_color2 = red
+}
+
+BRO = { #Gododdin
+	color = hsv360 { 215 75 90 }
+	color2 = hsv { 0 0 0.38 }
+
+	culture_definition = welsh
+	religion_definition = circle_brythonic
+}
+
+
+SCO = { #Eluwedd
+	color = map_SCO
+	color2 = rgb { 16 41 202 }
+	
+	unit_color0 = yellow
+	unit_color1 = red
+	unit_color2 = blue
+
+	culture_definition = scottish
+	religion_definition = circle_irish
+
+	description_category = military
+	difficulty = 4
+}
+
+ENG = { #Lloegyr
+	color = map_ENG
+	color2 = rgb { 16 41 202 }
+	
+	unit_color0 = hsv360 {	0 76 53 }
+	unit_color1 = hsv360 {	230 64 36 }
+	unit_color2 = hsv360 {	37 84 89 }
+
+	culture_definition = english
+	religion_definition = circle_brythonic
+
+	description_category = administrative
+	difficulty = 3
+}
+
+LOI = { #Dal Riata
+	color = map_norse_gael
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = anglo_irish
+	religion_definition = circle_irish
+}
+
+MOY = { #Uerteru
+	color = map_highland
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = highland
+	religion_definition = merzud
+}
+
+ROS = { #Cat
+	color = rgb { 117  127  174 }
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = highland
+	religion_definition = merzud
+}
+
+MNN = { #Mann
+	color = map_MNN
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = norse_gael
+	religion_definition = circle_irish
+}
+
+ORK = { #Orkimar
+	color = map_norn
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = orkiz_culture
+	religion_definition = merzud
+}
+
+ULS = { #Tir Bolg
+	
+	color = hsv360 { 25 84 90 }
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = anglo_irish
+	religion_definition = circle_irish
+}
+
+BFN = { #Sabhallach
+	color = hsv360 { 31 70 70 }
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = anglo_irish
+	religion_definition = circle_irish
+}
+
+CNN = { #Fomhoraigh
+	color = hsv360 { 190 50 38 }
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = fomori
+	religion_definition = merzud
+}
+
+HYM = { #Ui Mhaine
+	color = hsv360 { 30 40 50 }
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = irish
+	religion_definition = merzud
+}
+
+FCL = { # Temair Nua
+	color = hsv360 { 90 46 49 }
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = irish
+	religion_definition = circle_irish
+}
+
+THO = { #Mumhain
+	color = hsv360 { 270 37 81 }
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = irish
+	religion_definition = circle_irish
+}
+
+MCM = { #Mileach
+	color = hsv360 { 0 20 93  }
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = irish
+	religion_definition = circle_irish
+}
+
+ORD = { # Erainnon
+	color = map_ORD
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = irish
+	religion_definition = circle_irish
+}
+
+LEI = { #Sluagh Sidhe
+	color = hsv { 0.4 1 0.38 }
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = feytouched
+	religion_definition = mertic
+}
+
+MTH = { #Tir na De
+	color = hsv360 { 193 78 92 }
+	color2 = rgb { 16 41 202 }
+
+	culture_definition = vreadhis_domain
+	religion_definition = circle_irish
+}

@@ -163,6 +163,7 @@ sardinian = {
 	
 	culture_groups = {
 		italian_group
+		maghrebi_group
 	}
 }
 
@@ -178,6 +179,7 @@ sicilian = {
 	
 	culture_groups = {
 		italian_group
+		maghrebi_group
 	}
 }
 

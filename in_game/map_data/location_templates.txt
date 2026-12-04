@@ -54,7 +54,7 @@ norrkoping = { topography = flatland vegetation = grasslands climate = continent
 alvastra = { topography = flatland vegetation = farmland climate = continental religion = norse culture = gutnish raw_material = millet}
 vadstena = { topography = flatland vegetation = grasslands climate = continental religion = norse culture = gutnish raw_material = horses}
 vattern = { topography = lakes climate = continental}
-kalmar = { topography = flatland vegetation = woods climate = continental religion = wealdism culture = swedish raw_material = stone natural_harbor_suitability = 0.25}
+kalmar = { topography = flatland vegetation = woods climate = continental religion = wealdism culture = icelandic raw_material = stone natural_harbor_suitability = 0.25}
 tjust = { topography = flatland vegetation = woods climate = continental religion = wealdism culture = swedish raw_material = fish natural_harbor_suitability = 0.00}
 sevede = { topography = flatland vegetation = woods climate = continental religion = wealdism culture = swedish raw_material = lumber natural_harbor_suitability = 0.00}
 handbord = { topography = flatland vegetation = woods climate = continental religion = wealdism culture = swedish raw_material = fish natural_harbor_suitability = 0.00}
@@ -105,9 +105,9 @@ aarhus = { topography = flatland vegetation = farmland climate = continental rel
 grindsted = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = danish raw_material = sand}
 silkeborg = { topography = flatland vegetation = woods climate = oceanic religion = wealdism culture = danish raw_material = lumber}
 kalo = { topography = flatland vegetation = grasslands climate = oceanic religion = wealdism culture = danish raw_material = fish natural_harbor_suitability = 0.00}
-thisted = { topography = wetlands vegetation = grasslands climate = oceanic religion = wealdism culture = danish raw_material = wheat natural_harbor_suitability = 0.00}
-skagen = { topography = flatland vegetation = grasslands climate = oceanic religion = wealdism culture = danish raw_material = salt natural_harbor_suitability = 0.00}
-hjorring = { topography = wetlands vegetation = grasslands climate = oceanic religion = wealdism culture = danish raw_material = sand natural_harbor_suitability = 0.00}
+thisted = { topography = wetlands vegetation = grasslands climate = oceanic religion = wotanism culture = northumbrian raw_material = wheat natural_harbor_suitability = 0.00}
+skagen = { topography = flatland vegetation = grasslands climate = oceanic religion = wotanism culture = northumbrian raw_material = salt natural_harbor_suitability = 0.00}
+hjorring = { topography = wetlands vegetation = grasslands climate = oceanic religion = wotanism culture = northumbrian raw_material = sand natural_harbor_suitability = 0.00}
 roskilde = { topography = flatland vegetation = farmland climate = continental religion = wealdism culture = danish raw_material = wheat natural_harbor_suitability = 0.50}
 ringsted = { topography = flatland vegetation = grasslands climate = oceanic religion = wealdism culture = icelandic raw_material = wheat natural_harbor_suitability = 0.00}
 kalundborg = { topography = wetlands vegetation = grasslands climate = oceanic religion = wealdism culture = icelandic raw_material = medicaments natural_harbor_suitability = 0.00}
@@ -137,7 +137,7 @@ laholm = { topography = flatland vegetation = grasslands climate = continental r
 halmstad = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = danish raw_material = wheat natural_harbor_suitability = 0.00}
 kungsbacka = { topography = flatland vegetation = woods climate = continental religion = wealdism culture = danish raw_material = fish natural_harbor_suitability = 0.00}
 ronneby = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = icelandic raw_material = wheat natural_harbor_suitability = 0.00}
-bregne = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = swedish raw_material = livestock natural_harbor_suitability = 1.00}
+bregne = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = icelandic raw_material = livestock natural_harbor_suitability = 1.00}
 solvesborg = { topography = flatland vegetation = grasslands climate = continental religion = wealdism culture = icelandic raw_material = wheat natural_harbor_suitability = 0.25}
 hudiksvall = { topography = flatland vegetation = woods climate = arctic religion = norse culture = norn_culture raw_material = fish natural_harbor_suitability = 0.00}
 alfta = { topography = flatland vegetation = forest climate = arctic religion = norse culture = norn_culture raw_material = lumber}
@@ -751,7 +751,7 @@ hertogenbosch = { topography = wetlands vegetation = woods climate = oceanic rel
 eindhoven = { topography = flatland vegetation = grasslands climate = oceanic religion = wotanism culture = low_franconian raw_material = legumes}
 brussels = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = low_franconian raw_material = clay}
 leuven = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = low_franconian raw_material = millet}
-nivelles = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = walloon raw_material = wheat}
+nivelles = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = champenais raw_material = wheat}
 borgloon = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = low_franconian raw_material = millet}
 hasselt = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = low_franconian raw_material = livestock}
 bree = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = low_franconian raw_material = legumes}
@@ -761,9 +761,9 @@ hulst = { topography = wetlands vegetation = farmland climate = oceanic religion
 kortriik = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = low_franconian raw_material = fiber_crops}
 oudenaarde = { topography = flatland vegetation = grasslands climate = oceanic religion = wotanism culture = low_franconian raw_material = stone}
 sint_niklaas = { topography = flatland vegetation = grasslands climate = oceanic religion = wotanism culture = low_franconian raw_material = fiber_crops natural_harbor_suitability = 0.00}
-lille = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = walloon raw_material = wheat}
+lille = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = champenais raw_material = wheat}
 douai = { topography = flatland vegetation = farmland climate = oceanic religion = circle_brythonic culture = picard raw_material = wheat}
-tournai = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = walloon raw_material = stone}
+tournai = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = champenais raw_material = stone}
 bruges = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = low_franconian raw_material = dyes natural_harbor_suitability = 0.25}
 cassel = { topography = flatland vegetation = grasslands climate = oceanic religion = wotanism culture = low_franconian raw_material = wheat}
 dunkirk = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = low_franconian raw_material = sand natural_harbor_suitability = 0.50}
@@ -808,29 +808,29 @@ harderwijk = { topography = flatland vegetation = grasslands climate = oceanic r
 nijmegen = { topography = flatland vegetation = grasslands climate = oceanic religion = wotanism culture = low_franconian raw_material = wheat}
 tiel = { topography = flatland vegetation = grasslands climate = oceanic religion = wotanism culture = low_franconian raw_material = wheat}
 zutphen = { topography = flatland vegetation = grasslands climate = oceanic religion = wotanism culture = low_franconian raw_material = clay}
-luxembourg = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = walloon raw_material = iron}
-arlon = { topography = hills vegetation = forest climate = oceanic religion = wotanism culture = walloon raw_material = iron}
+luxembourg = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = champenais raw_material = iron}
+arlon = { topography = hills vegetation = forest climate = oceanic religion = wotanism culture = champenais raw_material = iron}
 thionville = { topography = hills vegetation = woods climate = oceanic religion = wotanism culture = ripuarian_franconian raw_material = lumber}
-vianden = { topography = hills vegetation = woods climate = continental religion = wotanism culture = walloon raw_material = wild_game}
-mons = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = walloon raw_material = coal}
-ath = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = walloon raw_material = millet}
-chimay = { topography = flatland vegetation = grasslands climate = oceanic religion = wotanism culture = walloon raw_material = iron}
-enghien = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = walloon raw_material = stone}
-maubeuge = { topography = flatland vegetation = grasslands climate = oceanic religion = wotanism culture = walloon raw_material = fruit}
+vianden = { topography = hills vegetation = woods climate = continental religion = wotanism culture = champenais raw_material = wild_game}
+mons = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = champenais raw_material = coal}
+ath = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = champenais raw_material = millet}
+chimay = { topography = flatland vegetation = grasslands climate = oceanic religion = wotanism culture = champenais raw_material = iron}
+enghien = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = champenais raw_material = stone}
+maubeuge = { topography = flatland vegetation = grasslands climate = oceanic religion = wotanism culture = champenais raw_material = fruit}
 valenciennes = { topography = flatland vegetation = farmland climate = oceanic religion = circle_brythonic culture = picard raw_material = wheat}
-liege = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = walloon raw_material = saltpeter}
-limbourg = { topography = hills vegetation = grasslands climate = oceanic religion = wotanism culture = walloon raw_material = lead}
-st_vith = { topography = hills vegetation = forest climate = continental religion = wotanism culture = walloon raw_material = livestock}
-stavelot = { topography = hills vegetation = woods climate = oceanic religion = wotanism culture = walloon raw_material = wild_game}
-namur = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = walloon raw_material = iron}
-dinant = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = walloon raw_material = marble}
-orchimont = { topography = hills vegetation = woods climate = oceanic religion = wotanism culture = walloon raw_material = wheat}
-walcourt = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = walloon raw_material = livestock}
-bastogne = { topography = hills vegetation = forest climate = continental religion = wotanism culture = walloon raw_material = lumber}
-bouillon = { topography = hills vegetation = forest climate = oceanic religion = wotanism culture = walloon raw_material = lumber}
-la_roche = { topography = hills vegetation = woods climate = oceanic religion = wotanism culture = walloon raw_material = stone}
-montmedy = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = walloon raw_material = fur}
-neufchateau_luxembourg = { topography = hills vegetation = woods climate = oceanic religion = wotanism culture = walloon raw_material = wild_game}
+liege = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = champenais raw_material = saltpeter}
+limbourg = { topography = hills vegetation = grasslands climate = oceanic religion = wotanism culture = champenais raw_material = lead}
+st_vith = { topography = hills vegetation = forest climate = continental religion = wotanism culture = champenais raw_material = livestock}
+stavelot = { topography = hills vegetation = woods climate = oceanic religion = wotanism culture = champenais raw_material = wild_game}
+namur = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = champenais raw_material = iron}
+dinant = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = champenais raw_material = marble}
+orchimont = { topography = hills vegetation = woods climate = oceanic religion = wotanism culture = champenais raw_material = wheat}
+walcourt = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = champenais raw_material = livestock}
+bastogne = { topography = hills vegetation = forest climate = continental religion = wotanism culture = champenais raw_material = lumber}
+bouillon = { topography = hills vegetation = forest climate = oceanic religion = wotanism culture = champenais raw_material = lumber}
+la_roche = { topography = hills vegetation = woods climate = oceanic religion = wotanism culture = champenais raw_material = stone}
+montmedy = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = champenais raw_material = fur}
+neufchateau_luxembourg = { topography = hills vegetation = woods climate = oceanic religion = wotanism culture = champenais raw_material = wild_game}
 lubeck = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = holsatian raw_material = fish natural_harbor_suitability = 0.60}
 heiligenhafen = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = holsatian raw_material = salt natural_harbor_suitability = 0.00}
 ratzeburg = { topography = flatland vegetation = grasslands climate = oceanic religion = spring_kin culture = western_pomeranian raw_material = livestock}
@@ -1589,22 +1589,22 @@ kettering = { topography = flatland vegetation = grasslands climate = oceanic re
 coventry = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = wheat}
 birmingham = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = wool}
 stratford = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = livestock}
-shrewsbury = { topography = flatland vegetation = forest climate = oceanic religion = circle_brythonic culture = english raw_material = wild_game}
-oswestry = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = livestock}
-ludlow = { topography = hills vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = lead}
-hereford = { topography = flatland vegetation = forest climate = oceanic religion = circle_brythonic culture = english raw_material = lumber}
-ewyas = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = welsh raw_material = lumber}
-wigmore = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = wool}
+shrewsbury = { topography = flatland vegetation = forest climate = oceanic religion = circle_brythonic culture = welsh raw_material = wild_game}
+oswestry = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = welsh raw_material = livestock}
+ludlow = { topography = hills vegetation = woods climate = oceanic religion = circle_brythonic culture = welsh raw_material = lead}
+hereford = { topography = flatland vegetation = forest climate = oceanic religion = circle_brythonic culture = welsh raw_material = lumber}
+ewyas = { topography = hills vegetation = woods climate = oceanic religion = circle_brythonic culture = welsh raw_material = lumber}
+wigmore = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = welsh raw_material = wool}
 worcester = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = salt}
 kidderminster = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = lumber}
 stafford = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = beeswax}
 stoke = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = lumber}
 tamworth = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = livestock}
-lancaster = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = livestock natural_harbor_suitability = 0.25}
-blackburn = { topography = hills vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = coal}
-liverpool = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = sand natural_harbor_suitability = 0.80}
-preston = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = wool natural_harbor_suitability = 0.20}
-manchester = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = coal}
+lancaster = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = livestock natural_harbor_suitability = 0.25}
+blackburn = { topography = hills vegetation = woods climate = oceanic religion = circle_brythonic culture = brythonic_halflings raw_material = coal}
+liverpool = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = brythonic_halflings raw_material = sand natural_harbor_suitability = 0.80}
+preston = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = brythonic_halflings raw_material = wool natural_harbor_suitability = 0.20}
+manchester = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = brythonic_halflings raw_material = coal}
 pennines_01 = { topography = hills_wasteland vegetation = sparse climate = continental}
 pennines_02 = { topography = hills_wasteland vegetation = sparse climate = continental}
 york = { topography = flatland vegetation = farmland climate = oceanic religion = merzud culture = norwegian raw_material = wheat}
@@ -1617,34 +1617,34 @@ hull = { topography = flatland vegetation = grasslands climate = oceanic religio
 bridlington = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = fiber_crops natural_harbor_suitability = 0.20}
 selby = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = horses}
 norton = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = wool}
-leeds = { topography = hills vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = iron}
+leeds = { topography = hills vegetation = woods climate = oceanic religion = artaic culture = vreadhis_domain raw_material = iron}
 pontefract = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = wool}
-skipton = { topography = flatland vegetation = sparse climate = oceanic religion = merzud culture = norwegian raw_material = wool}
-wakefield = { topography = flatland vegetation = sparse climate = oceanic religion = circle_brythonic culture = english raw_material = stone}
+skipton = { topography = flatland vegetation = sparse climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = wool}
+wakefield = { topography = flatland vegetation = sparse climate = oceanic religion = artaic culture = vreadhis_domain raw_material = stone}
 doncaster = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = iron}
-ripon = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = beeswax}
+ripon = { topography = flatland vegetation = grasslands climate = oceanic religion = artaic culture = vreadhis_domain raw_material = beeswax}
 pennines_04 = { topography = hills_wasteland vegetation = sparse climate = continental}
 pennines_05 = { topography = hills_wasteland vegetation = sparse climate = continental}
 pennines_06 = { topography = hills_wasteland vegetation = sparse climate = oceanic}
-newcastle = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = coal natural_harbor_suitability = 0.50}
-hexham = { topography = flatland vegetation = forest climate = oceanic religion = merzud culture = norwegian raw_material = coal}
-alnwick = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = wool natural_harbor_suitability = 0.00}
-morpeth = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = wool natural_harbor_suitability = 0.00}
-billingham = { topography = flatland vegetation = forest climate = oceanic religion = merzud culture = norwegian raw_material = wild_game}
-carlisle = { topography = flatland vegetation = woods climate = oceanic religion = merzud culture = norwegian raw_material = clay natural_harbor_suitability = 0.50}
-cockermouth = { topography = flatland vegetation = forest climate = oceanic religion = merzud culture = norwegian raw_material = lead natural_harbor_suitability = 0.00}
-penrith = { topography = flatland vegetation = forest climate = oceanic religion = merzud culture = norwegian raw_material = copper}
-egremont = { topography = flatland vegetation = forest climate = oceanic religion = merzud culture = norwegian raw_material = wool natural_harbor_suitability = 0.00}
+newcastle = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = coal natural_harbor_suitability = 0.50}
+hexham = { topography = flatland vegetation = forest climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = coal}
+alnwick = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = wool natural_harbor_suitability = 0.00}
+morpeth = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = wool natural_harbor_suitability = 0.00}
+billingham = { topography = flatland vegetation = forest climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = wild_game}
+carlisle = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = clay natural_harbor_suitability = 0.50}
+cockermouth = { topography = flatland vegetation = forest climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = lead natural_harbor_suitability = 0.00}
+penrith = { topography = flatland vegetation = forest climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = copper}
+egremont = { topography = flatland vegetation = forest climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = wool natural_harbor_suitability = 0.00}
 derwent_water = { topography = lakes climate = oceanic}
-kendal = { topography = wetlands vegetation = woods climate = oceanic religion = merzud culture = norwegian raw_material = iron natural_harbor_suitability = 0.00}
-appleby = { topography = flatland vegetation = sparse climate = oceanic religion = merzud culture = norwegian raw_material = clay}
-durham = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = wool natural_harbor_suitability = 0.00}
+kendal = { topography = wetlands vegetation = woods climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = iron natural_harbor_suitability = 0.00}
+appleby = { topography = flatland vegetation = sparse climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = clay}
+durham = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = wool natural_harbor_suitability = 0.00}
 darlington = { topography = hills vegetation = sparse climate = oceanic religion = merzud culture = norwegian raw_material = coal}
 stockton = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = norwegian raw_material = wool natural_harbor_suitability = 0.30}
 pennines_03 = { topography = hills_wasteland vegetation = sparse climate = continental}
-chester = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = salt natural_harbor_suitability = 0.10}
-macclesfield = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = livestock natural_harbor_suitability = 0.00}
-nantwich = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = salt}
+chester = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = brythonic_halflings raw_material = salt natural_harbor_suitability = 0.10}
+macclesfield = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = brythonic_halflings raw_material = livestock natural_harbor_suitability = 0.00}
+nantwich = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = brythonic_halflings raw_material = salt}
 norwich = { topography = flatland vegetation = farmland climate = oceanic religion = wotanism culture = northumbrian raw_material = fruit}
 lynn = { topography = wetlands vegetation = grasslands climate = oceanic religion = wotanism culture = northumbrian raw_material = wool natural_harbor_suitability = 0.00}
 yarmouth = { topography = wetlands vegetation = grasslands climate = oceanic religion = wotanism culture = northumbrian raw_material = fish natural_harbor_suitability = 0.40}
@@ -1690,68 +1690,68 @@ salisbury = { topography = flatland vegetation = woods climate = oceanic religio
 trowbridge = { topography = flatland vegetation = woods climate = oceanic religion = wealdism culture = lower_saxon raw_material = wild_game}
 chippenham = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = english raw_material = livestock}
 amesbury = { topography = flatland vegetation = grasslands climate = oceanic religion = wealdism culture = lower_saxon raw_material = wool}
-bristol = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = welsh raw_material = fiber_crops natural_harbor_suitability = 0.80}
-gloucester = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = iron natural_harbor_suitability = 0.20}
+bristol = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = welsh raw_material = fiber_crops natural_harbor_suitability = 0.80}
+gloucester = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = welsh raw_material = iron natural_harbor_suitability = 0.20}
 cheltenham = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = fruit}
 cirencester = { topography = flatland vegetation = forest climate = oceanic religion = circle_brythonic culture = english raw_material = livestock}
-inverness = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = highland raw_material = millet natural_harbor_suitability = 0.40}
-urquhart = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = highland raw_material = millet natural_harbor_suitability = 0.40}
+inverness = { topography = hills vegetation = woods climate = oceanic religion = merzud culture = highland raw_material = millet natural_harbor_suitability = 0.40}
+urquhart = { topography = hills vegetation = woods climate = oceanic religion = merzud culture = highland raw_material = millet natural_harbor_suitability = 0.40}
 elgin = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = scottish raw_material = millet natural_harbor_suitability = 0.00}
-badenoch = { topography = hills vegetation = forest climate = oceanic religion = circle_irish culture = highland raw_material = lumber}
+badenoch = { topography = hills vegetation = forest climate = oceanic religion = merzud culture = highland raw_material = lumber}
 loch_ness = { topography = lakes climate = continental}
 cairngorm = { topography = mountain_wasteland vegetation = sparse climate = arctic}
-dingwall = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = highland raw_material = wild_game natural_harbor_suitability = 0.00}
-gairloch = { topography = mountains vegetation = sparse climate = oceanic religion = circle_irish culture = highland raw_material = livestock natural_harbor_suitability = 0.50}
-ullapool = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = highland raw_material = fish natural_harbor_suitability = 0.60}
+dingwall = { topography = hills vegetation = sparse climate = oceanic religion = merzud culture = highland raw_material = wild_game natural_harbor_suitability = 0.00}
+gairloch = { topography = mountains vegetation = sparse climate = oceanic religion = merzud culture = highland raw_material = livestock natural_harbor_suitability = 0.50}
+ullapool = { topography = hills vegetation = sparse climate = oceanic religion = merzud culture = highland raw_material = fish natural_harbor_suitability = 0.60}
 fannichs = { topography = mountain_wasteland vegetation = sparse climate = oceanic}
-dornoch = { topography = wetlands vegetation = sparse climate = oceanic religion = circle_irish culture = highland raw_material = wild_game natural_harbor_suitability = 0.25}
-durness = { topography = wetlands vegetation = sparse climate = oceanic religion = circle_irish culture = highland raw_material = clay natural_harbor_suitability = 0.00}
-tongue = { topography = wetlands vegetation = sparse climate = oceanic religion = circle_irish culture = highland raw_material = clay natural_harbor_suitability = 0.25}
-thurso = { topography = flatland vegetation = grasslands climate = oceanic religion = norse culture = norwegian raw_material = fish natural_harbor_suitability = 0.25}
+dornoch = { topography = wetlands vegetation = sparse climate = oceanic religion = merzud culture = highland raw_material = wild_game natural_harbor_suitability = 0.25}
+durness = { topography = wetlands vegetation = sparse climate = oceanic religion = merzud culture = highland raw_material = clay natural_harbor_suitability = 0.00}
+tongue = { topography = wetlands vegetation = sparse climate = oceanic religion = merzud culture = highland raw_material = clay natural_harbor_suitability = 0.25}
+thurso = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = orkiz_culture raw_material = fish natural_harbor_suitability = 0.25}
 ben_klibreck = { topography = mountain_wasteland vegetation = sparse climate = oceanic}
-inverary = { topography = hills vegetation = forest climate = oceanic religion = circle_irish culture = highland raw_material = lumber natural_harbor_suitability = 0.40}
-oban = { topography = mountains vegetation = forest climate = oceanic religion = circle_irish culture = highland raw_material = clay natural_harbor_suitability = 0.50}
-cowal = { topography = mountains vegetation = forest climate = oceanic religion = circle_irish culture = highland raw_material = lumber natural_harbor_suitability = 0.00}
-lochaber = { topography = mountains vegetation = forest climate = oceanic religion = circle_irish culture = highland raw_material = alum natural_harbor_suitability = 0.00}
-ardtornish = { topography = mountains vegetation = woods climate = oceanic religion = circle_irish culture = highland raw_material = salt natural_harbor_suitability = 0.50}
+inverary = { topography = hills vegetation = forest climate = oceanic religion = merzud culture = highland raw_material = lumber natural_harbor_suitability = 0.40}
+oban = { topography = mountains vegetation = forest climate = oceanic religion = merzud culture = highland raw_material = clay natural_harbor_suitability = 0.50}
+cowal = { topography = mountains vegetation = forest climate = oceanic religion = merzud culture = highland raw_material = lumber natural_harbor_suitability = 0.00}
+lochaber = { topography = mountains vegetation = forest climate = oceanic religion = merzud culture = highland raw_material = alum natural_harbor_suitability = 0.00}
+ardtornish = { topography = mountains vegetation = woods climate = oceanic religion = merzud culture = highland raw_material = salt natural_harbor_suitability = 0.50}
 kintyre = { topography = hills vegetation = forest climate = oceanic religion = circle_irish culture = norse_gael raw_material = fish natural_harbor_suitability = 0.00}
 ben_nevis = { topography = mountain_wasteland vegetation = sparse climate = oceanic}
 carn_eige = { topography = mountain_wasteland vegetation = sparse climate = oceanic}
-lewis = { topography = wetlands vegetation = sparse climate = oceanic religion = circle_irish culture = norse_gael raw_material = wool natural_harbor_suitability = 0.00}
-uist = { topography = wetlands vegetation = sparse climate = oceanic religion = circle_irish culture = norse_gael raw_material = fish natural_harbor_suitability = 0.00}
-harris = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = norse_gael raw_material = wool natural_harbor_suitability = 0.00}
-skye = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = norse_gael raw_material = fish natural_harbor_suitability = 0.00}
+lewis = { topography = wetlands vegetation = sparse climate = oceanic religion = circle_irish culture = anglo_irish raw_material = wool natural_harbor_suitability = 0.00}
+uist = { topography = wetlands vegetation = sparse climate = oceanic religion = circle_irish culture = anglo_irish raw_material = fish natural_harbor_suitability = 0.00}
+harris = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = anglo_irish raw_material = wool natural_harbor_suitability = 0.00}
+skye = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = anglo_irish raw_material = fish natural_harbor_suitability = 0.00}
 arran = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = norse_gael raw_material = fish natural_harbor_suitability = 0.00}
 mull = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = norse_gael raw_material = fish natural_harbor_suitability = 0.00}
 islay = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = norse_gael raw_material = fiber_crops natural_harbor_suitability = 0.00}
 mann = { topography = hills vegetation = grasslands climate = oceanic religion = circle_irish culture = norse_gael raw_material = copper natural_harbor_suitability = 0.00}
-edinburgh = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = scottish raw_material = millet natural_harbor_suitability = 0.50}
-dunbar = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = scottish raw_material = millet natural_harbor_suitability = 0.10}
+edinburgh = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = millet natural_harbor_suitability = 0.50}
+dunbar = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = millet natural_harbor_suitability = 0.10}
 linlithgow = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = scottish raw_material = livestock natural_harbor_suitability = 0.00}
 stirling = { topography = hills vegetation = grasslands climate = oceanic religion = circle_irish culture = scottish raw_material = wool natural_harbor_suitability = 0.00}
 stranraer = { topography = flatland vegetation = forest climate = oceanic religion = circle_irish culture = norse_gael raw_material = livestock natural_harbor_suitability = 0.75}
 ayr = { topography = flatland vegetation = forest climate = oceanic religion = circle_irish culture = norse_gael raw_material = lumber natural_harbor_suitability = 0.25}
-kirkcudbright = { topography = hills vegetation = forest climate = oceanic religion = circle_irish culture = norse_gael raw_material = wool natural_harbor_suitability = 0.30}
+kirkcudbright = { topography = hills vegetation = forest climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = wool natural_harbor_suitability = 0.30}
 irvine = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = norse_gael raw_material = livestock natural_harbor_suitability = 0.25}
 kenmure = { topography = hills vegetation = forest climate = oceanic religion = circle_irish culture = norse_gael raw_material = wool}
-dumfries = { topography = flatland vegetation = sparse climate = oceanic religion = circle_irish culture = scottish raw_material = fiber_crops natural_harbor_suitability = 0.00}
+dumfries = { topography = flatland vegetation = sparse climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = fiber_crops natural_harbor_suitability = 0.00}
 glasgow = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = scottish raw_material = wool natural_harbor_suitability = 0.80}
-lanark = { topography = hills vegetation = grasslands climate = oceanic religion = circle_irish culture = scottish raw_material = horses}
+lanark = { topography = hills vegetation = grasslands climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = horses}
 paisley = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = scottish raw_material = wool natural_harbor_suitability = 0.00}
 dumbarton = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = scottish raw_material = wool natural_harbor_suitability = 0.50}
 loch_lomond = { topography = lakes climate = oceanic}
-roxburgh = { topography = hills vegetation = grasslands climate = oceanic religion = circle_irish culture = scottish raw_material = beeswax}
-selkirk = { topography = mountains vegetation = woods climate = oceanic religion = circle_irish culture = scottish raw_material = fruit}
-duns = { topography = flatland vegetation = sparse climate = oceanic religion = circle_irish culture = scottish raw_material = wool natural_harbor_suitability = 0.00}
-berwick = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = scottish raw_material = fish natural_harbor_suitability = 0.20}
+roxburgh = { topography = hills vegetation = grasslands climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = beeswax}
+selkirk = { topography = mountains vegetation = woods climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = fruit}
+duns = { topography = flatland vegetation = sparse climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = wool natural_harbor_suitability = 0.00}
+berwick = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = norse_gael raw_material = fish natural_harbor_suitability = 0.20}
 dunfermline = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = scottish raw_material = fiber_crops natural_harbor_suitability = 0.30}
 st_andrews = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = scottish raw_material = wheat natural_harbor_suitability = 0.00}
 cupar = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = scottish raw_material = wheat natural_harbor_suitability = 0.00}
 perth = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = scottish raw_material = pearls natural_harbor_suitability = 0.00}
-aberfeldy = { topography = hills vegetation = forest climate = oceanic religion = circle_irish culture = highland raw_material = livestock}
+aberfeldy = { topography = hills vegetation = forest climate = oceanic religion = circle_irish culture = scottish raw_material = livestock}
 clackmannan = { topography = hills vegetation = forest climate = oceanic religion = circle_irish culture = scottish raw_material = livestock}
 scone = { topography = hills vegetation = forest climate = oceanic religion = circle_irish culture = scottish raw_material = pearls}
-strathearn = { topography = mountains vegetation = forest climate = oceanic religion = circle_irish culture = highland raw_material = wool}
+strathearn = { topography = mountains vegetation = forest climate = oceanic religion = circle_irish culture = scottish raw_material = wool}
 ochil_hills = { topography = hills_wasteland vegetation = sparse climate = oceanic}
 dundee = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = scottish raw_material = fruit natural_harbor_suitability = 0.30}
 forfar = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = scottish raw_material = wool}
@@ -1762,35 +1762,35 @@ buchan = { topography = flatland vegetation = forest climate = oceanic religion 
 banff = { topography = flatland vegetation = forest climate = oceanic religion = circle_irish culture = scottish raw_material = lumber natural_harbor_suitability = 0.20}
 mar = { topography = hills vegetation = grasslands climate = oceanic religion = circle_irish culture = scottish raw_material = wool}
 inverurie = { topography = hills vegetation = grasslands climate = oceanic religion = circle_irish culture = scottish raw_material = wool}
-carmarthen = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = welsh raw_material = beeswax natural_harbor_suitability = 0.25}
-pembroke = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = english raw_material = fish natural_harbor_suitability = 1.00}
-fishguard = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = welsh raw_material = wool natural_harbor_suitability = 0.10}
-kidwelly = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = welsh raw_material = iron natural_harbor_suitability = 0.00}
-cardigan = { topography = hills vegetation = grasslands climate = oceanic religion = circle_irish culture = welsh raw_material = livestock natural_harbor_suitability = 0.20}
-aberystwyth = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = welsh raw_material = silver natural_harbor_suitability = 0.20}
-carnarvon = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = welsh raw_material = copper natural_harbor_suitability = 0.30}
-anglesey = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = welsh raw_material = stone natural_harbor_suitability = 0.40}
-conwy = { topography = mountains vegetation = sparse climate = oceanic religion = circle_irish culture = welsh raw_material = pearls natural_harbor_suitability = 0.00}
-harlech = { topography = mountains vegetation = forest climate = oceanic religion = circle_irish culture = welsh raw_material = livestock natural_harbor_suitability = 0.00}
-flint = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = welsh raw_material = lead natural_harbor_suitability = 0.20}
-penllyn = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = welsh raw_material = wool}
-denbigh = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = welsh raw_material = clay natural_harbor_suitability = 0.00}
+carmarthen = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = welsh raw_material = beeswax natural_harbor_suitability = 0.25}
+pembroke = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = welsh raw_material = fish natural_harbor_suitability = 1.00}
+fishguard = { topography = hills vegetation = sparse climate = oceanic religion = circle_brythonic culture = welsh raw_material = wool natural_harbor_suitability = 0.10}
+kidwelly = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = welsh raw_material = iron natural_harbor_suitability = 0.00}
+cardigan = { topography = hills vegetation = grasslands climate = oceanic religion = circle_brythonic culture = welsh raw_material = livestock natural_harbor_suitability = 0.20}
+aberystwyth = { topography = hills vegetation = woods climate = oceanic religion = circle_brythonic culture = welsh raw_material = silver natural_harbor_suitability = 0.20}
+carnarvon = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = welsh raw_material = copper natural_harbor_suitability = 0.30}
+anglesey = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = welsh raw_material = stone natural_harbor_suitability = 0.40}
+conwy = { topography = mountains vegetation = sparse climate = oceanic religion = circle_brythonic culture = welsh raw_material = pearls natural_harbor_suitability = 0.00}
+harlech = { topography = mountains vegetation = forest climate = oceanic religion = circle_brythonic culture = welsh raw_material = livestock natural_harbor_suitability = 0.00}
+flint = { topography = hills vegetation = woods climate = oceanic religion = circle_brythonic culture = welsh raw_material = lead natural_harbor_suitability = 0.20}
+penllyn = { topography = hills vegetation = sparse climate = oceanic religion = circle_brythonic culture = welsh raw_material = wool}
+denbigh = { topography = hills vegetation = sparse climate = oceanic religion = circle_brythonic culture = welsh raw_material = clay natural_harbor_suitability = 0.00}
 snowdon = { topography = mountain_wasteland vegetation = sparse climate = continental}
-montgomery = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = welsh raw_material = wool}
-machynlleth = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = welsh raw_material = lead}
-llangollen = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = welsh raw_material = iron}
+montgomery = { topography = hills vegetation = sparse climate = oceanic religion = circle_brythonic culture = welsh raw_material = wool}
+machynlleth = { topography = hills vegetation = sparse climate = oceanic religion = circle_brythonic culture = welsh raw_material = lead}
+llangollen = { topography = hills vegetation = sparse climate = oceanic religion = circle_brythonic culture = welsh raw_material = iron}
 berwyn_range = { topography = hills_wasteland vegetation = sparse climate = oceanic}
-brecknock = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = welsh raw_material = iron}
-builth = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = welsh raw_material = livestock}
-radnor = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = welsh raw_material = medicaments}
+brecknock = { topography = hills vegetation = sparse climate = oceanic religion = circle_brythonic culture = welsh raw_material = iron}
+builth = { topography = hills vegetation = sparse climate = oceanic religion = circle_brythonic culture = welsh raw_material = livestock}
+radnor = { topography = hills vegetation = sparse climate = oceanic religion = circle_brythonic culture = welsh raw_material = medicaments}
 brecon_beacons = { topography = mountain_wasteland vegetation = sparse climate = oceanic}
 cambrian_mountains = { topography = hills_wasteland vegetation = sparse climate = oceanic}
-cardiff = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = welsh raw_material = wheat natural_harbor_suitability = 0.25}
-monmouth = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = welsh raw_material = fruit natural_harbor_suitability = 0.00}
-newport = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = welsh raw_material = iron natural_harbor_suitability = 0.25}
-neath = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = welsh raw_material = stone natural_harbor_suitability = 0.20}
-swansea = { topography = hills vegetation = grasslands climate = oceanic religion = circle_irish culture = welsh raw_material = coal natural_harbor_suitability = 0.50}
-caerphilly = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = welsh raw_material = coal}
+cardiff = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = welsh raw_material = wheat natural_harbor_suitability = 0.25}
+monmouth = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = welsh raw_material = fruit natural_harbor_suitability = 0.00}
+newport = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = welsh raw_material = iron natural_harbor_suitability = 0.25}
+neath = { topography = hills vegetation = woods climate = oceanic religion = circle_brythonic culture = welsh raw_material = stone natural_harbor_suitability = 0.20}
+swansea = { topography = hills vegetation = grasslands climate = oceanic religion = circle_brythonic culture = welsh raw_material = coal natural_harbor_suitability = 0.50}
+caerphilly = { topography = hills vegetation = woods climate = oceanic religion = circle_brythonic culture = welsh raw_material = coal}
 rhine_estuary = { topography = coastal_ocean climate = oceanic}
 scheldt_estuary = { topography = narrows climate = oceanic}
 holland_coast = { topography = coastal_ocean climate = oceanic}
@@ -1839,10 +1839,10 @@ butt_of_lewis = { topography = coastal_ocean climate = oceanic}
 north_eastern_atlantic25 = { topography = ocean climate = continental}
 north_eastern_atlantic26 = { topography = ocean climate = oceanic}
 north_eastern_atlantic27 = { topography = ocean climate = oceanic}
-dublin = { topography = flatland vegetation = farmland climate = oceanic religion = circle_brythonic culture = anglo_irish raw_material = wheat natural_harbor_suitability = 0.80}
-fingal = { topography = flatland vegetation = farmland climate = oceanic religion = circle_irish culture = irish raw_material = fish natural_harbor_suitability = 0.40}
-wicklow = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = irish raw_material = wheat natural_harbor_suitability = 0.20}
-glendalough = { topography = hills vegetation = forest climate = oceanic religion = circle_irish culture = irish raw_material = lead}
+dublin = { topography = flatland vegetation = farmland climate = oceanic religion = circle_irish culture = vreadhis_domain raw_material = wheat natural_harbor_suitability = 0.80}
+fingal = { topography = flatland vegetation = farmland climate = oceanic religion = circle_irish culture = vreadhis_domain raw_material = fish natural_harbor_suitability = 0.40}
+wicklow = { topography = hills vegetation = woods climate = oceanic religion = mertic culture = feytouched raw_material = wheat natural_harbor_suitability = 0.20}
+glendalough = { topography = hills vegetation = forest climate = oceanic religion = circle_irish culture = vreadhis_domain raw_material = lead}
 wicklow_mountains = { topography = hills_wasteland vegetation = sparse climate = oceanic}
 trim = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = irish raw_material = wheat}
 kells = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = irish raw_material = stone}
@@ -1851,71 +1851,71 @@ longford = { topography = flatland vegetation = grasslands climate = oceanic rel
 ardagh = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = irish raw_material = horses}
 ballymore = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = irish raw_material = livestock}
 tullamore = { topography = wetlands vegetation = woods climate = oceanic religion = circle_irish culture = irish raw_material = wild_game}
-navan = { topography = flatland vegetation = farmland climate = oceanic religion = circle_irish culture = irish raw_material = wheat}
-wexford = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = anglo_irish raw_material = livestock natural_harbor_suitability = 0.10}
-new_ross = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = anglo_irish raw_material = lumber natural_harbor_suitability = 0.25}
-ferns = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = irish raw_material = fish natural_harbor_suitability = 0.00}
-carlow = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = irish raw_material = livestock}
-kildare = { topography = wetlands vegetation = grasslands climate = oceanic religion = circle_irish culture = irish raw_material = horses}
-naas = { topography = flatland vegetation = farmland climate = oceanic religion = circle_irish culture = irish raw_material = beeswax}
-athy = { topography = wetlands vegetation = woods climate = oceanic religion = circle_irish culture = irish raw_material = wheat}
+navan = { topography = flatland vegetation = farmland climate = oceanic religion = circle_irish culture = vreadhis_domain raw_material = wheat}
+wexford = { topography = flatland vegetation = grasslands climate = oceanic religion = mertic culture = feytouched raw_material = livestock natural_harbor_suitability = 0.10}
+new_ross = { topography = flatland vegetation = woods climate = oceanic religion = mertic culture = feytouched raw_material = lumber natural_harbor_suitability = 0.25}
+ferns = { topography = flatland vegetation = woods climate = oceanic religion = mertic culture = feytouched raw_material = fish natural_harbor_suitability = 0.00}
+carlow = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = vreadhis_domain raw_material = livestock}
+kildare = { topography = wetlands vegetation = grasslands climate = oceanic religion = circle_irish culture = vreadhis_domain raw_material = horses}
+naas = { topography = flatland vegetation = farmland climate = oceanic religion = circle_irish culture = vreadhis_domain raw_material = beeswax}
+athy = { topography = wetlands vegetation = woods climate = oceanic religion = circle_irish culture = vreadhis_domain raw_material = wheat}
 dunamase = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = irish raw_material = livestock}
 daingean = { topography = wetlands vegetation = woods climate = oceanic religion = circle_irish culture = irish raw_material = livestock}
 kilkenny = { topography = flatland vegetation = farmland climate = oceanic religion = circle_irish culture = irish raw_material = stone}
 cullahill = { topography = flatland vegetation = forest climate = oceanic religion = circle_irish culture = irish raw_material = fiber_crops}
-carrickfergus = { topography = hills vegetation = grasslands climate = oceanic religion = circle_irish culture = irish raw_material = fruit natural_harbor_suitability = 0.30}
-belfast = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = irish raw_material = livestock natural_harbor_suitability = 0.75}
-ballymena = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = irish raw_material = beeswax}
-ballycastle = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = livestock natural_harbor_suitability = 0.00}
-dunluce = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = irish raw_material = livestock natural_harbor_suitability = 0.00}
+carrickfergus = { topography = hills vegetation = grasslands climate = oceanic religion = circle_irish culture = anglo_irish raw_material = fruit natural_harbor_suitability = 0.30}
+belfast = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = anglo_irish raw_material = livestock natural_harbor_suitability = 0.75}
+ballymena = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = anglo_irish raw_material = beeswax}
+ballycastle = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = anglo_irish raw_material = livestock natural_harbor_suitability = 0.00}
+dunluce = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = anglo_irish raw_material = livestock natural_harbor_suitability = 0.00}
 lough_neagh = { topography = lakes climate = oceanic}
-downpatrick = { topography = flatland vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = fish natural_harbor_suitability = 0.25}
-iveagh = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = irish raw_material = tin natural_harbor_suitability = 0.00}
-newtownards = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = irish raw_material = livestock natural_harbor_suitability = 0.20}
-dungannon = { topography = flatland vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = livestock}
-strabane = { topography = hills vegetation = grasslands climate = oceanic religion = circle_irish culture = irish raw_material = wheat}
-clogher = { topography = wetlands vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = fiber_crops}
-enniskillen = { topography = flatland vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = livestock}
-belcoo = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = livestock}
+downpatrick = { topography = flatland vegetation = sparse climate = oceanic religion = circle_irish culture = anglo_irish raw_material = fish natural_harbor_suitability = 0.25}
+iveagh = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = anglo_irish raw_material = tin natural_harbor_suitability = 0.00}
+newtownards = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = anglo_irish raw_material = livestock natural_harbor_suitability = 0.20}
+dungannon = { topography = flatland vegetation = sparse climate = oceanic religion = circle_irish culture = anglo_irish raw_material = livestock}
+strabane = { topography = hills vegetation = grasslands climate = oceanic religion = circle_irish culture = anglo_irish raw_material = wheat}
+clogher = { topography = wetlands vegetation = sparse climate = oceanic religion = circle_irish culture = anglo_irish raw_material = fiber_crops}
+enniskillen = { topography = flatland vegetation = sparse climate = oceanic religion = circle_irish culture = anglo_irish raw_material = livestock}
+belcoo = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = anglo_irish raw_material = livestock}
 lough_erne = { topography = lakes climate = oceanic}
-derry = { topography = hills vegetation = grasslands climate = oceanic religion = circle_irish culture = irish raw_material = horses natural_harbor_suitability = 0.60}
-coleraine = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = irish raw_material = millet natural_harbor_suitability = 0.00}
-magherafelt = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = irish raw_material = fiber_crops}
-donegal = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = fish natural_harbor_suitability = 0.50}
-kilmacrennan = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = salt natural_harbor_suitability = 0.00}
-inishowen = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = fish natural_harbor_suitability = 0.25}
-raphoe = { topography = flatland vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = livestock natural_harbor_suitability = 0.00}
-monaghan = { topography = flatland vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = livestock}
-carrickmacross = { topography = flatland vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = medicaments}
-armagh = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = irish raw_material = fruit}
-oriel = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = irish raw_material = millet natural_harbor_suitability = 0.00}
-dundalk = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = irish raw_material = sand natural_harbor_suitability = 0.10}
-drogheda = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = irish raw_material = wheat natural_harbor_suitability = 0.25}
+derry = { topography = hills vegetation = grasslands climate = oceanic religion = circle_irish culture = anglo_irish raw_material = horses natural_harbor_suitability = 0.60}
+coleraine = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = anglo_irish raw_material = millet natural_harbor_suitability = 0.00}
+magherafelt = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = anglo_irish raw_material = fiber_crops}
+donegal = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = anglo_irish raw_material = fish natural_harbor_suitability = 0.50}
+kilmacrennan = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = anglo_irish raw_material = salt natural_harbor_suitability = 0.00}
+inishowen = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = anglo_irish raw_material = fish natural_harbor_suitability = 0.25}
+raphoe = { topography = flatland vegetation = sparse climate = oceanic religion = circle_irish culture = anglo_irish raw_material = livestock natural_harbor_suitability = 0.00}
+monaghan = { topography = flatland vegetation = sparse climate = oceanic religion = circle_irish culture = anglo_irish raw_material = livestock}
+carrickmacross = { topography = flatland vegetation = sparse climate = oceanic religion = circle_irish culture = anglo_irish raw_material = medicaments}
+armagh = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = anglo_irish raw_material = fruit}
+oriel = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = anglo_irish raw_material = millet natural_harbor_suitability = 0.00}
+dundalk = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = anglo_irish raw_material = sand natural_harbor_suitability = 0.10}
+drogheda = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = anglo_irish raw_material = wheat natural_harbor_suitability = 0.25}
 galway = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = irish raw_material = millet natural_harbor_suitability = 0.50}
-clifden = { topography = wetlands vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = horses natural_harbor_suitability = 0.00}
+clifden = { topography = wetlands vegetation = sparse climate = oceanic religion = merzud culture = fomori raw_material = horses natural_harbor_suitability = 0.00}
 athenry = { topography = wetlands vegetation = forest climate = oceanic religion = circle_irish culture = irish raw_material = fiber_crops}
-tuam = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = irish raw_material = clay}
-kilconnell = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = irish raw_material = livestock}
+tuam = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = irish raw_material = clay}
+kilconnell = { topography = flatland vegetation = woods climate = oceanic religion = merzud culture = irish raw_material = livestock}
 lough_corrib = { topography = lakes climate = oceanic}
 lough_derg = { topography = lakes climate = oceanic}
-roscommon = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = irish raw_material = millet}
-castlereagh = { topography = wetlands vegetation = woods climate = oceanic religion = circle_irish culture = irish raw_material = fiber_crops}
-sligo = { topography = flatland vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = beeswax natural_harbor_suitability = 0.25}
-athlone = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = irish raw_material = fruit}
-skreen = { topography = wetlands vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = livestock natural_harbor_suitability = 0.00}
+roscommon = { topography = flatland vegetation = woods climate = oceanic religion = merzud culture = irish raw_material = millet}
+castlereagh = { topography = wetlands vegetation = woods climate = oceanic religion = merzud culture = irish raw_material = fiber_crops}
+sligo = { topography = flatland vegetation = sparse climate = oceanic religion = merzud culture = irish raw_material = beeswax natural_harbor_suitability = 0.25}
+athlone = { topography = flatland vegetation = woods climate = oceanic religion = merzud culture = irish raw_material = fruit}
+skreen = { topography = wetlands vegetation = sparse climate = oceanic religion = merzud culture = fomori raw_material = livestock natural_harbor_suitability = 0.00}
 lough_ree = { topography = lakes climate = oceanic}
-dromahair = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = livestock natural_harbor_suitability = 0.00}
-leitrim = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = wild_game}
-killeshandra = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = livestock}
-cavan = { topography = wetlands vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = horses}
-killycolly = { topography = flatland vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = livestock}
-castlebar = { topography = flatland vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = clay}
-burrishoole = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = salt natural_harbor_suitability = 0.00}
-erris = { topography = wetlands vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = fish natural_harbor_suitability = 0.00}
-ballaghaderreen = { topography = wetlands vegetation = sparse climate = oceanic religion = circle_irish culture = irish raw_material = clay}
+dromahair = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = anglo_irish raw_material = livestock natural_harbor_suitability = 0.00}
+leitrim = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = anglo_irish raw_material = wild_game}
+killeshandra = { topography = hills vegetation = sparse climate = oceanic religion = circle_irish culture = anglo_irish raw_material = livestock}
+cavan = { topography = wetlands vegetation = sparse climate = oceanic religion = circle_irish culture = anglo_irish raw_material = horses}
+killycolly = { topography = flatland vegetation = sparse climate = oceanic religion = circle_irish culture = anglo_irish raw_material = livestock}
+castlebar = { topography = flatland vegetation = sparse climate = oceanic religion = merzud culture = fomori raw_material = clay}
+burrishoole = { topography = hills vegetation = sparse climate = oceanic religion = merzud culture = fomori raw_material = salt natural_harbor_suitability = 0.00}
+erris = { topography = wetlands vegetation = sparse climate = oceanic religion = merzud culture = fomori raw_material = fish natural_harbor_suitability = 0.00}
+ballaghaderreen = { topography = wetlands vegetation = sparse climate = oceanic religion = merzud culture = fomori raw_material = clay}
 lough_mask = { topography = lakes climate = oceanic}
 lough_conn = { topography = lakes climate = oceanic}
-cork = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = anglo_irish raw_material = millet natural_harbor_suitability = 1.00}
+cork = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = anglo_irish raw_material = millet natural_harbor_suitability = 1.00}
 fermoy = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = irish raw_material = beeswax}
 kinsale = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = irish raw_material = wool natural_harbor_suitability = 0.85}
 youghal = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = irish raw_material = wool natural_harbor_suitability = 0.60}
@@ -1939,7 +1939,7 @@ clonmel = { topography = flatland vegetation = woods climate = oceanic religion 
 cashel = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = irish raw_material = wool}
 roscrea = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = irish raw_material = fiber_crops}
 moycarn = { topography = wetlands vegetation = woods climate = oceanic religion = circle_irish culture = irish raw_material = livestock}
-waterford = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_brythonic culture = anglo_irish raw_material = millet natural_harbor_suitability = 0.75}
+waterford = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = irish raw_material = millet natural_harbor_suitability = 0.75}
 dungarvan = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = irish raw_material = wool natural_harbor_suitability = 0.30}
 carrickbeg = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = irish raw_material = livestock natural_harbor_suitability = 0.00}
 dublin_bay = { topography = inland_sea climate = oceanic}
@@ -2012,38 +2012,38 @@ vichy = { topography = flatland vegetation = grasslands climate = oceanic religi
 chambon = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = limousin raw_material = livestock}
 herment = { topography = plateau vegetation = woods climate = oceanic religion = circle_gaulish culture = limousin raw_material = lumber}
 montaigut = { topography = plateau vegetation = grasslands climate = oceanic religion = circle_gaulish culture = limousin raw_material = stone}
-tour_auvergne = { topography = plateau vegetation = woods climate = continental religion = circle_gaulish culture = auvergnat raw_material = livestock}
+tour_auvergne = { topography = plateau vegetation = woods climate = continental religion = artaic culture = vreadhis_domain raw_material = livestock}
 dore_mountains = { topography = hills_wasteland vegetation = woods climate = arctic}
 aurillac = { topography = hills vegetation = woods climate = oceanic religion = circle_gaulish culture = auvergnat raw_material = livestock}
-mauriac = { topography = hills vegetation = woods climate = oceanic religion = circle_gaulish culture = auvergnat raw_material = fruit}
+mauriac = { topography = hills vegetation = woods climate = oceanic religion = artaic culture = vreadhis_domain raw_material = fruit}
 saint_flour = { topography = plateau vegetation = woods climate = oceanic religion = circle_gaulish culture = auvergnat raw_material = fur}
 quimper = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = breton raw_material = legumes natural_harbor_suitability = 1.00}
 carhaix = { topography = hills vegetation = grasslands climate = oceanic religion = circle_gaulish culture = breton raw_material = beeswax}
 chateaulin = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = breton raw_material = fish natural_harbor_suitability = 0.60}
 le_faou = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = breton raw_material = wheat natural_harbor_suitability = 0.60}
 quimperle = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = breton raw_material = livestock natural_harbor_suitability = 0.60}
-nantes = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = gallo raw_material = wine natural_harbor_suitability = 0.50}
-blain = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = gallo raw_material = livestock natural_harbor_suitability = 0.00}
-chateaubriant = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = gallo raw_material = iron}
-guerande = { topography = wetlands vegetation = grasslands climate = oceanic religion = circle_gaulish culture = gallo raw_material = salt natural_harbor_suitability = 0.00}
-machecoul = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = poitevin raw_material = salt natural_harbor_suitability = 0.00}
-ploermel = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = gallo raw_material = livestock}
-josselin = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = gallo raw_material = iron}
-monfort_sur_meu = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = gallo raw_material = beeswax}
-rohan = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = breton raw_material = lead}
-rennes = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = gallo raw_material = wheat}
-dol = { topography = wetlands vegetation = woods climate = oceanic religion = circle_gaulish culture = gallo raw_material = livestock natural_harbor_suitability = 0.00}
-fougeres = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = gallo raw_material = sand}
-saint_malo = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = gallo raw_material = legumes natural_harbor_suitability = 0.75}
-vitre = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = gallo raw_material = fiber_crops}
-saint_brieuc = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = gallo raw_material = clay natural_harbor_suitability = 0.00}
+nantes = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = breton raw_material = wine natural_harbor_suitability = 0.50}
+blain = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = breton raw_material = livestock natural_harbor_suitability = 0.00}
+chateaubriant = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = breton raw_material = iron}
+guerande = { topography = wetlands vegetation = grasslands climate = oceanic religion = circle_gaulish culture = breton raw_material = salt natural_harbor_suitability = 0.00}
+machecoul = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = breton raw_material = salt natural_harbor_suitability = 0.00}
+ploermel = { topography = flatland vegetation = forest climate = oceanic religion = artaic culture = vreadhis_domain raw_material = livestock}
+josselin = { topography = flatland vegetation = forest climate = oceanic religion = artaic culture = vreadhis_domain raw_material = iron}
+monfort_sur_meu = { topography = flatland vegetation = forest climate = oceanic religion = artaic culture = vreadhis_domain raw_material = beeswax}
+rohan = { topography = flatland vegetation = forest climate = oceanic religion = artaic culture = vreadhis_domain raw_material = lead}
+rennes = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = breton raw_material = wheat}
+dol = { topography = wetlands vegetation = woods climate = oceanic religion = circle_gaulish culture = breton raw_material = livestock natural_harbor_suitability = 0.00}
+fougeres = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = breton raw_material = sand}
+saint_malo = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = breton raw_material = legumes natural_harbor_suitability = 0.75}
+vitre = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = breton raw_material = fiber_crops}
+saint_brieuc = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = breton raw_material = clay natural_harbor_suitability = 0.00}
 brest = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = breton raw_material = fiber_crops natural_harbor_suitability = 1.00}
 chatelaudren = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = breton raw_material = wheat natural_harbor_suitability = 0.00}
 st_pol_de_leon = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = breton raw_material = horses natural_harbor_suitability = 0.00}
 treguier = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = breton raw_material = horses natural_harbor_suitability = 0.00}
 vannes = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = breton raw_material = tin natural_harbor_suitability = 0.00}
 hennebont = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = breton raw_material = wheat natural_harbor_suitability = 0.00}
-redon = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = gallo raw_material = stone natural_harbor_suitability = 0.00}
+redon = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = breton raw_material = stone natural_harbor_suitability = 0.00}
 auxerre = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = burgundian raw_material = wheat}
 aignay = { topography = hills vegetation = woods climate = oceanic religion = circle_gaulish culture = burgundian raw_material = lumber}
 arnay = { topography = hills vegetation = woods climate = oceanic religion = circle_gaulish culture = burgundian raw_material = lumber}
@@ -2092,7 +2092,7 @@ vertus = { topography = flatland vegetation = grasslands climate = oceanic relig
 rethel = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = champenais raw_material = beeswax}
 chateau_porcien = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = champenais raw_material = livestock}
 grandpre = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = champenais raw_material = horses}
-mouzon = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = walloon raw_material = fur}
+mouzon = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = champenais raw_material = fur}
 sens = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = champenais raw_material = fruit}
 bar_sur_seine = { topography = flatland vegetation = grasslands climate = oceanic religion = wotanism culture = champenais raw_material = legumes}
 joigny = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = burgundian raw_material = livestock}
@@ -2138,26 +2138,26 @@ lagoon_of_sanguinet = { topography = lakes climate = mediterranean}
 bayonne = { topography = flatland vegetation = woods climate = oceanic religion = amalurtz_religion culture = basque raw_material = fish natural_harbor_suitability = 0.50}
 mauleon = { topography = hills vegetation = forest climate = oceanic religion = amalurtz_religion culture = basque raw_material = livestock}
 saint_jean_pied_de_port = { topography = hills vegetation = woods climate = oceanic religion = amalurtz_religion culture = basque raw_material = livestock}
-agen = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = languedocien raw_material = horses}
-marmande = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = languedocien raw_material = wheat}
-montflanquin = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = languedocien raw_material = wool}
+agen = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = limousin raw_material = horses}
+marmande = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = limousin raw_material = wheat}
+montflanquin = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = limousin raw_material = wool}
 bazas = { topography = flatland vegetation = grasslands climate = oceanic religion = amalurtz_religion culture = gascon raw_material = wine}
 belin = { topography = flatland vegetation = grasslands climate = oceanic religion = amalurtz_religion culture = gascon raw_material = livestock}
 condom = { topography = flatland vegetation = grasslands climate = oceanic religion = amalurtz_religion culture = gascon raw_material = livestock}
 nerac = { topography = flatland vegetation = woods climate = oceanic religion = amalurtz_religion culture = gascon raw_material = wheat}
 sauveterre_de_guyenne = { topography = flatland vegetation = grasslands climate = oceanic religion = amalurtz_religion culture = gascon raw_material = livestock}
-bordeaux = { topography = flatland vegetation = grasslands climate = oceanic religion = amalurtz_religion culture = gascon raw_material = wine natural_harbor_suitability = 0.75}
-benauges = { topography = flatland vegetation = grasslands climate = oceanic religion = amalurtz_religion culture = gascon raw_material = wine natural_harbor_suitability = 0.00}
+bordeaux = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = horkz_culture raw_material = wine natural_harbor_suitability = 0.75}
+benauges = { topography = flatland vegetation = grasslands climate = oceanic religion = merzud culture = horkz_culture raw_material = wine natural_harbor_suitability = 0.00}
 castelnau_de_medoc = { topography = wetlands vegetation = woods climate = oceanic religion = amalurtz_religion culture = gascon raw_material = salt natural_harbor_suitability = 0.00}
 la_teste_de_buch = { topography = wetlands vegetation = grasslands climate = oceanic religion = amalurtz_religion culture = gascon raw_material = wine natural_harbor_suitability = 0.25}
 lesparre_medoc = { topography = wetlands vegetation = grasslands climate = oceanic religion = amalurtz_religion culture = gascon raw_material = fruit natural_harbor_suitability = 0.00}
 libourne = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = saintongeais raw_material = wine natural_harbor_suitability = 0.50}
 hourtin_carcans_lake = { topography = lakes climate = oceanic}
 perigueux = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = limousin raw_material = stone}
-bergerac = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = languedocien raw_material = wine}
-limeuil = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = languedocien raw_material = wool}
-riberac = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = saintongeais raw_material = saffron}
-sarlat = { topography = hills vegetation = woods climate = oceanic religion = circle_gaulish culture = languedocien raw_material = lumber}
+bergerac = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = limousin raw_material = wine}
+limeuil = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = limousin raw_material = wool}
+riberac = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = limousin raw_material = saffron}
+sarlat = { topography = hills vegetation = woods climate = oceanic religion = circle_gaulish culture = limousin raw_material = lumber}
 cahors = { topography = hills vegetation = grasslands climate = oceanic religion = circle_gaulish culture = languedocien raw_material = stone}
 figeac = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = languedocien raw_material = horses}
 gourdon = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = languedocien raw_material = wine}
@@ -2174,13 +2174,13 @@ clermont_en_beauvaisis = { topography = flatland vegetation = grasslands climate
 crepy = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = french raw_material = fur}
 senlis = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = french raw_material = millet}
 nemours = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = french raw_material = wheat}
-brie_comte_robert = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = french raw_material = wine}
+brie_comte_robert = { topography = flatland vegetation = forest climate = oceanic religion = circle_gaulish culture = french raw_material = wine}
 melun = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = french raw_material = wild_game}
 paris = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = french raw_material = wine}
-corbeil = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = french raw_material = silk}
+corbeil = { topography = flatland vegetation = forest climate = oceanic religion = circle_gaulish culture = french raw_material = silk}
 mantes = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = french raw_material = wine}
 monfort_lamaury = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = french raw_material = wheat}
-montmorency = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = french raw_material = dyes}
+montmorency = { topography = flatland vegetation = forest climate = oceanic religion = circle_gaulish culture = french raw_material = dyes}
 soissons = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = picard raw_material = millet}
 braine = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = picard raw_material = wheat}
 coucy = { topography = flatland vegetation = woods climate = oceanic religion = circle_brythonic culture = picard raw_material = wheat}
@@ -2204,11 +2204,11 @@ beziers = { topography = hills vegetation = grasslands climate = mediterranean r
 lodeve = { topography = hills vegetation = grasslands climate = mediterranean religion = circle_gaulish culture = languedocien raw_material = legumes}
 saint_pons = { topography = hills vegetation = woods climate = mediterranean religion = circle_gaulish culture = languedocien raw_material = wool}
 lagoon_of_bages_sigean = { topography = lakes climate = mediterranean}
-nimes = { topography = flatland vegetation = grasslands climate = mediterranean religion = circle_gaulish culture = provencal raw_material = olives natural_harbor_suitability = 0.00}
+nimes = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = aragonese raw_material = olives natural_harbor_suitability = 0.00}
 french_ales = { topography = mountains vegetation = woods climate = oceanic religion = circle_gaulish culture = languedocien raw_material = silk}
-melgueil = { topography = flatland vegetation = grasslands climate = mediterranean religion = circle_gaulish culture = languedocien raw_material = medicaments natural_harbor_suitability = 0.00}
-montpellier = { topography = flatland vegetation = grasslands climate = mediterranean religion = circle_gaulish culture = languedocien raw_material = dyes natural_harbor_suitability = 0.00}
-st_ambroix = { topography = hills vegetation = woods climate = mediterranean religion = circle_gaulish culture = auvergnat raw_material = millet}
+melgueil = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = aragonese raw_material = medicaments natural_harbor_suitability = 0.00}
+montpellier = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = aragonese raw_material = dyes natural_harbor_suitability = 0.00}
+st_ambroix = { topography = hills vegetation = woods climate = mediterranean religion = circle_gaulish culture = languedocien raw_material = millet}
 uzes = { topography = flatland vegetation = grasslands climate = mediterranean religion = circle_gaulish culture = provencal raw_material = copper}
 carcassonne = { topography = flatland vegetation = grasslands climate = mediterranean religion = circle_gaulish culture = languedocien raw_material = marble}
 fenouillet = { topography = hills vegetation = grasslands climate = oceanic religion = circle_gaulish culture = languedocien raw_material = silk}
@@ -2241,8 +2241,8 @@ charroux = { topography = flatland vegetation = grasslands climate = oceanic rel
 rochechouart = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = limousin raw_material = clay}
 turenne = { topography = hills vegetation = woods climate = oceanic religion = circle_gaulish culture = limousin raw_material = lumber}
 tulle = { topography = hills vegetation = woods climate = oceanic religion = circle_gaulish culture = limousin raw_material = sand}
-ussel = { topography = plateau vegetation = forest climate = oceanic religion = circle_gaulish culture = limousin raw_material = fur}
-ventadour = { topography = plateau vegetation = forest climate = oceanic religion = circle_gaulish culture = limousin raw_material = livestock}
+ussel = { topography = plateau vegetation = forest climate = oceanic religion = artaic culture = vreadhis_domain raw_material = fur}
+ventadour = { topography = plateau vegetation = forest climate = oceanic religion = artaic culture = vreadhis_domain raw_material = livestock}
 bar_le_duc = { topography = flatland vegetation = grasslands climate = oceanic religion = wotanism culture = lorrain raw_material = millet}
 clermont_en_argonne = { topography = flatland vegetation = grasslands climate = oceanic religion = wotanism culture = lorrain raw_material = wild_game}
 ligny = { topography = flatland vegetation = woods climate = oceanic religion = wotanism culture = lorrain raw_material = lumber}
@@ -2291,15 +2291,15 @@ domfront = { topography = flatland vegetation = woods climate = oceanic religion
 falaise = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = norman raw_material = wheat}
 pont_douilly = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = norman raw_material = livestock}
 vire = { topography = hills vegetation = grasslands climate = oceanic religion = circle_gaulish culture = norman raw_material = fiber_crops}
-fecamp = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = norman raw_material = fish natural_harbor_suitability = 0.00}
-arques = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = norman raw_material = iron natural_harbor_suitability = 0.00}
-aumale = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = norman raw_material = salt natural_harbor_suitability = 0.00}
-longueville = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = norman raw_material = wheat natural_harbor_suitability = 0.00}
-tancarville = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = norman raw_material = fish natural_harbor_suitability = 0.50}
+fecamp = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = picard raw_material = fish natural_harbor_suitability = 0.00}
+arques = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = picard raw_material = iron natural_harbor_suitability = 0.00}
+aumale = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = picard raw_material = salt natural_harbor_suitability = 0.00}
+longueville = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = picard raw_material = wheat natural_harbor_suitability = 0.00}
+tancarville = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = picard raw_material = fish natural_harbor_suitability = 0.50}
 coutances = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = norman raw_material = fruit natural_harbor_suitability = 0.00}
 cherbourg = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = norman raw_material = sand natural_harbor_suitability = 0.75}
-avranches = { topography = wetlands vegetation = grasslands climate = oceanic religion = circle_gaulish culture = norman raw_material = salt natural_harbor_suitability = 0.00}
-jersey = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = norman raw_material = fruit natural_harbor_suitability = 0.00}
+avranches = { topography = wetlands vegetation = grasslands climate = oceanic religion = circle_gaulish culture = breton raw_material = salt natural_harbor_suitability = 0.00}
+jersey = { topography = flatland vegetation = grasslands climate = oceanic religion = artaic culture = feytouched raw_material = fruit natural_harbor_suitability = 0.00}
 mortain = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = norman raw_material = clay}
 st_sauveur = { topography = wetlands vegetation = grasslands climate = oceanic religion = circle_gaulish culture = norman raw_material = fish natural_harbor_suitability = 0.00}
 evreux = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = norman raw_material = wheat}
@@ -2308,8 +2308,8 @@ argentan = { topography = flatland vegetation = grasslands climate = oceanic rel
 bernay = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = norman raw_material = wheat}
 harcourt = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = norman raw_material = sand}
 laigle = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = norman raw_material = wool}
-rouen = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = norman raw_material = legumes}
-gisors = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = norman raw_material = wheat}
+rouen = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = picard raw_material = legumes}
+gisors = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = picard raw_material = wheat}
 lisieux = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = norman raw_material = fiber_crops natural_harbor_suitability = 0.00}
 louviers = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = norman raw_material = wool}
 pont_audemer = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = norman raw_material = stone natural_harbor_suitability = 0.00}
@@ -2367,11 +2367,11 @@ angouleme = { topography = flatland vegetation = grasslands climate = oceanic re
 cognac = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = saintongeais raw_material = wine}
 chabanais = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = saintongeais raw_material = lumber}
 thouars = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = poitevin raw_material = wool}
-beauvoir = { topography = wetlands vegetation = grasslands climate = oceanic religion = circle_gaulish culture = poitevin raw_material = sand natural_harbor_suitability = 0.00}
+beauvoir = { topography = wetlands vegetation = grasslands climate = oceanic religion = circle_gaulish culture = breton raw_material = sand natural_harbor_suitability = 0.00}
 fontenay = { topography = wetlands vegetation = grasslands climate = oceanic religion = circle_gaulish culture = poitevin raw_material = sand natural_harbor_suitability = 0.00}
 la_roche_sur_yon = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = poitevin raw_material = livestock}
 mauleon_poitou = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = poitevin raw_material = legumes}
-montaigu = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = poitevin raw_material = livestock}
+montaigu = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = breton raw_material = livestock}
 parthenay = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = poitevin raw_material = millet}
 talmont = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = poitevin raw_material = salt natural_harbor_suitability = 0.00}
 poitiers = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = poitevin raw_material = millet}
@@ -2389,7 +2389,7 @@ st_jean_dangely = { topography = flatland vegetation = grasslands climate = ocea
 rochefort = { topography = wetlands vegetation = grasslands climate = oceanic religion = circle_gaulish culture = saintongeais raw_material = salt natural_harbor_suitability = 0.50}
 jonzac = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = saintongeais raw_material = clay natural_harbor_suitability = 0.00}
 aix_en_provence = { topography = flatland vegetation = grasslands climate = mediterranean religion = circle_gaulish culture = provencal raw_material = salt natural_harbor_suitability = 0.20}
-arles = { topography = wetlands vegetation = grasslands climate = mediterranean religion = circle_gaulish culture = provencal raw_material = salt natural_harbor_suitability = 0.50}
+arles = { topography = wetlands vegetation = grasslands climate = mediterranean religion = magonid culture = aragonese raw_material = salt natural_harbor_suitability = 0.50}
 marseille = { topography = hills vegetation = grasslands climate = mediterranean religion = circle_gaulish culture = provencal raw_material = legumes natural_harbor_suitability = 0.75}
 tarascon = { topography = flatland vegetation = farmland climate = mediterranean religion = circle_gaulish culture = provencal raw_material = silk}
 lagoon_of_berre = { topography = lakes climate = mediterranean}
@@ -2455,29 +2455,29 @@ north_eastern_atlantic38 = { topography = ocean climate = oceanic}
 north_eastern_atlantic39 = { topography = ocean climate = oceanic}
 north_eastern_atlantic69 = { topography = ocean climate = oceanic}
 north_eastern_atlantic40 = { topography = ocean climate = oceanic}
-coruna = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = galician raw_material = fish natural_harbor_suitability = 0.75}
-betanzos = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = galician raw_material = lumber natural_harbor_suitability = 0.50}
-ferrol = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = galician raw_material = fish natural_harbor_suitability = 1.00}
-mondonedo = { topography = hills vegetation = forest climate = oceanic religion = circle_gaulish culture = galician raw_material = wheat natural_harbor_suitability = 0.00}
-vivero = { topography = hills vegetation = woods climate = oceanic religion = circle_gaulish culture = galician raw_material = iron natural_harbor_suitability = 0.50}
-lugo = { topography = plateau vegetation = grasslands climate = oceanic religion = circle_gaulish culture = galician raw_material = livestock}
-monforte_de_lemos = { topography = plateau vegetation = farmland climate = oceanic religion = circle_gaulish culture = galician raw_material = wine}
-navia_de_suarna = { topography = hills vegetation = forest climate = oceanic religion = circle_gaulish culture = galician raw_material = iron}
-sarria = { topography = hills vegetation = forest climate = oceanic religion = circle_gaulish culture = galician raw_material = marble}
-villalba = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_gaulish culture = galician raw_material = livestock}
-ourense = { topography = flatland vegetation = farmland climate = oceanic religion = circle_gaulish culture = galician raw_material = wine}
-barco_de_valdeorras = { topography = mountains vegetation = grasslands climate = oceanic religion = circle_gaulish culture = galician raw_material = iron}
-ginzo_de_limia = { topography = hills vegetation = grasslands climate = oceanic religion = circle_gaulish culture = galician raw_material = wheat}
-monterrey = { topography = hills vegetation = grasslands climate = oceanic religion = circle_gaulish culture = galician raw_material = tin}
-ribadavia = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = galician raw_material = clay}
-viana_bolo = { topography = mountains vegetation = woods climate = oceanic religion = circle_gaulish culture = galician raw_material = fur}
-santiago_compostela = { topography = hills vegetation = woods climate = oceanic religion = circle_gaulish culture = galician raw_material = lumber}
-finisterre = { topography = hills vegetation = woods climate = oceanic religion = circle_gaulish culture = galician raw_material = fish natural_harbor_suitability = 0.25}
-lalin = { topography = hills vegetation = woods climate = oceanic religion = circle_gaulish culture = galician raw_material = lumber}
-mellid = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = galician raw_material = lumber}
-noya = { topography = hills vegetation = woods climate = oceanic religion = circle_gaulish culture = galician raw_material = fish natural_harbor_suitability = 0.75}
-pontevedra = { topography = hills vegetation = woods climate = oceanic religion = circle_gaulish culture = galician raw_material = salt natural_harbor_suitability = 1.00}
-tuy = { topography = hills vegetation = farmland climate = oceanic religion = circle_gaulish culture = galician raw_material = stone natural_harbor_suitability = 0.50}
+coruna = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = galician raw_material = fish natural_harbor_suitability = 0.75}
+betanzos = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = galician raw_material = lumber natural_harbor_suitability = 0.50}
+ferrol = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = galician raw_material = fish natural_harbor_suitability = 1.00}
+mondonedo = { topography = hills vegetation = forest climate = oceanic religion = circle_irish culture = galician raw_material = wheat natural_harbor_suitability = 0.00}
+vivero = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = galician raw_material = iron natural_harbor_suitability = 0.50}
+lugo = { topography = plateau vegetation = grasslands climate = oceanic religion = circle_irish culture = galician raw_material = livestock}
+monforte_de_lemos = { topography = plateau vegetation = farmland climate = oceanic religion = circle_irish culture = galician raw_material = wine}
+navia_de_suarna = { topography = hills vegetation = forest climate = oceanic religion = circle_irish culture = galician raw_material = iron}
+sarria = { topography = hills vegetation = forest climate = oceanic religion = circle_irish culture = galician raw_material = marble}
+villalba = { topography = flatland vegetation = grasslands climate = oceanic religion = circle_irish culture = galician raw_material = livestock}
+ourense = { topography = flatland vegetation = farmland climate = oceanic religion = circle_irish culture = galician raw_material = wine}
+barco_de_valdeorras = { topography = mountains vegetation = grasslands climate = oceanic religion = circle_irish culture = galician raw_material = iron}
+ginzo_de_limia = { topography = hills vegetation = grasslands climate = oceanic religion = circle_irish culture = galician raw_material = wheat}
+monterrey = { topography = hills vegetation = grasslands climate = oceanic religion = circle_irish culture = galician raw_material = tin}
+ribadavia = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = galician raw_material = clay}
+viana_bolo = { topography = mountains vegetation = woods climate = oceanic religion = circle_irish culture = galician raw_material = fur}
+santiago_compostela = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = galician raw_material = lumber}
+finisterre = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = galician raw_material = fish natural_harbor_suitability = 0.25}
+lalin = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = galician raw_material = lumber}
+mellid = { topography = flatland vegetation = woods climate = oceanic religion = circle_irish culture = galician raw_material = lumber}
+noya = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = galician raw_material = fish natural_harbor_suitability = 0.75}
+pontevedra = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = galician raw_material = salt natural_harbor_suitability = 1.00}
+tuy = { topography = hills vegetation = farmland climate = oceanic religion = circle_irish culture = galician raw_material = stone natural_harbor_suitability = 0.50}
 astorga = { topography = plateau vegetation = sparse climate = oceanic religion = circle_gaulish culture = leonese raw_material = wheat}
 castrocalbon = { topography = hills vegetation = sparse climate = oceanic religion = circle_gaulish culture = leonese raw_material = wheat}
 ponferrada = { topography = hills vegetation = forest climate = oceanic religion = circle_gaulish culture = leonese raw_material = stone}
@@ -2496,10 +2496,10 @@ ledesma = { topography = plateau vegetation = grasslands climate = oceanic relig
 san_felices = { topography = plateau vegetation = grasslands climate = oceanic religion = circle_gaulish culture = leonese raw_material = livestock}
 yecla_de_yeltes = { topography = plateau vegetation = grasslands climate = oceanic religion = circle_gaulish culture = leonese raw_material = livestock}
 francia_mountains = { topography = mountain_wasteland vegetation = woods climate = continental}
-villaviciosa = { topography = hills vegetation = woods climate = oceanic religion = circle_gaulish culture = galician raw_material = wool natural_harbor_suitability = 0.25}
-cangas = { topography = hills vegetation = woods climate = oceanic religion = circle_gaulish culture = galician raw_material = livestock natural_harbor_suitability = 0.00}
-llanes = { topography = hills vegetation = woods climate = oceanic religion = circle_gaulish culture = galician raw_material = fish natural_harbor_suitability = 0.25}
-mieres = { topography = mountains vegetation = forest climate = oceanic religion = circle_gaulish culture = galician raw_material = iron}
+villaviciosa = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = galician raw_material = wool natural_harbor_suitability = 0.25}
+cangas = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = galician raw_material = livestock natural_harbor_suitability = 0.00}
+llanes = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = galician raw_material = fish natural_harbor_suitability = 0.25}
+mieres = { topography = mountains vegetation = forest climate = oceanic religion = circle_irish culture = galician raw_material = iron}
 leon = { topography = plateau vegetation = sparse climate = oceanic religion = circle_gaulish culture = leonese raw_material = wheat}
 mansilla = { topography = plateau vegetation = sparse climate = oceanic religion = circle_gaulish culture = leonese raw_material = fur}
 riano = { topography = mountains vegetation = forest climate = oceanic religion = circle_gaulish culture = leonese raw_material = beeswax}
@@ -2511,10 +2511,10 @@ bejar = { topography = mountains vegetation = woods climate = oceanic religion =
 matilla_de_canos = { topography = plateau vegetation = sparse climate = oceanic religion = circle_gaulish culture = leonese raw_material = livestock}
 piedrahita = { topography = hills vegetation = woods climate = oceanic religion = magonid culture = castilian raw_material = stone}
 bejar_mountains = { topography = mountain_wasteland vegetation = woods climate = oceanic}
-oviedo = { topography = hills vegetation = woods climate = oceanic religion = circle_gaulish culture = galician raw_material = stone}
-aviles = { topography = hills vegetation = woods climate = oceanic religion = circle_gaulish culture = galician raw_material = fish natural_harbor_suitability = 0.25}
-castropol = { topography = hills vegetation = woods climate = oceanic religion = circle_gaulish culture = galician raw_material = copper natural_harbor_suitability = 0.50}
-tineo = { topography = mountains vegetation = woods climate = oceanic religion = circle_gaulish culture = galician raw_material = lumber}
+oviedo = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = galician raw_material = stone}
+aviles = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = galician raw_material = fish natural_harbor_suitability = 0.25}
+castropol = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = galician raw_material = copper natural_harbor_suitability = 0.50}
+tineo = { topography = mountains vegetation = woods climate = oceanic religion = circle_irish culture = galician raw_material = lumber}
 west_cantabrian_mountains = { topography = mountain_wasteland vegetation = woods climate = continental}
 zamora = { topography = plateau vegetation = grasslands climate = cold_arid religion = circle_gaulish culture = leonese raw_material = horses}
 alba_de_aliste = { topography = plateau vegetation = grasslands climate = cold_arid religion = circle_gaulish culture = leonese raw_material = beeswax}
@@ -2539,13 +2539,13 @@ aranda_de_duero = { topography = plateau vegetation = farmland climate = cold_ar
 castrojeriz = { topography = plateau vegetation = grasslands climate = oceanic religion = circle_gaulish culture = basque raw_material = wheat}
 sto_domingo_silos = { topography = plateau vegetation = forest climate = oceanic religion = magonid culture = castilian raw_material = livestock}
 villadiego = { topography = plateau vegetation = grasslands climate = oceanic religion = circle_gaulish culture = basque raw_material = livestock}
-palencia = { topography = plateau vegetation = woods climate = cold_arid religion = circle_gaulish culture = galician raw_material = wheat}
-aguilar_de_campoo = { topography = hills vegetation = grasslands climate = oceanic religion = circle_gaulish culture = galician raw_material = stone}
-carrion_de_los_condes = { topography = plateau vegetation = grasslands climate = oceanic religion = circle_gaulish culture = galician raw_material = wool}
-monzon_campos = { topography = plateau vegetation = grasslands climate = oceanic religion = circle_gaulish culture = galician raw_material = wool}
-palenzuela = { topography = plateau vegetation = grasslands climate = cold_arid religion = circle_gaulish culture = galician raw_material = legumes}
-saldana = { topography = plateau vegetation = grasslands climate = oceanic religion = circle_gaulish culture = galician raw_material = legumes}
-reinosa = { topography = hills vegetation = woods climate = oceanic religion = circle_gaulish culture = galician raw_material = fur}
+palencia = { topography = plateau vegetation = woods climate = cold_arid religion = circle_irish culture = galician raw_material = wheat}
+aguilar_de_campoo = { topography = hills vegetation = grasslands climate = oceanic religion = circle_irish culture = galician raw_material = stone}
+carrion_de_los_condes = { topography = plateau vegetation = grasslands climate = oceanic religion = circle_irish culture = galician raw_material = wool}
+monzon_campos = { topography = plateau vegetation = grasslands climate = oceanic religion = circle_irish culture = galician raw_material = wool}
+palenzuela = { topography = plateau vegetation = grasslands climate = cold_arid religion = circle_irish culture = galician raw_material = legumes}
+saldana = { topography = plateau vegetation = grasslands climate = oceanic religion = circle_irish culture = galician raw_material = legumes}
+reinosa = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = galician raw_material = fur}
 segovia = { topography = hills vegetation = woods climate = oceanic religion = magonid culture = castilian raw_material = lumber}
 cuellar = { topography = plateau vegetation = grasslands climate = cold_arid religion = magonid culture = castilian raw_material = wool}
 fuentiduena = { topography = plateau vegetation = sparse climate = oceanic religion = magonid culture = castilian raw_material = wool}
@@ -2564,10 +2564,10 @@ calahorra = { topography = flatland vegetation = grasslands climate = cold_arid 
 calatanazor = { topography = plateau vegetation = forest climate = oceanic religion = magonid culture = castilian raw_material = livestock}
 medinaceli = { topography = hills vegetation = sparse climate = oceanic religion = magonid culture = castilian raw_material = wild_game}
 urbion_peaks = { topography = mountain_wasteland vegetation = sparse climate = continental}
-santander = { topography = hills vegetation = grasslands climate = oceanic religion = circle_gaulish culture = galician raw_material = fish natural_harbor_suitability = 0.75}
-laredo = { topography = hills vegetation = woods climate = oceanic religion = circle_gaulish culture = galician raw_material = lumber natural_harbor_suitability = 0.25}
-potes = { topography = mountains vegetation = woods climate = oceanic religion = circle_gaulish culture = galician raw_material = livestock}
-san_vicente_barquera = { topography = hills vegetation = grasslands climate = oceanic religion = circle_gaulish culture = galician raw_material = millet natural_harbor_suitability = 0.25}
+santander = { topography = hills vegetation = grasslands climate = oceanic religion = circle_irish culture = galician raw_material = fish natural_harbor_suitability = 0.75}
+laredo = { topography = hills vegetation = woods climate = oceanic religion = circle_irish culture = galician raw_material = lumber natural_harbor_suitability = 0.25}
+potes = { topography = mountains vegetation = woods climate = oceanic religion = circle_irish culture = galician raw_material = livestock}
+san_vicente_barquera = { topography = hills vegetation = grasslands climate = oceanic religion = circle_irish culture = galician raw_material = millet natural_harbor_suitability = 0.25}
 picos_de_europa = { topography = mountain_wasteland vegetation = sparse climate = continental}
 valladolid = { topography = plateau vegetation = farmland climate = cold_arid religion = magonid culture = castilian raw_material = wine}
 medina_de_rioseco = { topography = plateau vegetation = farmland climate = cold_arid religion = magonid culture = castilian raw_material = wheat}
@@ -2623,14 +2623,14 @@ tudela = { topography = flatland vegetation = farmland climate = cold_arid relig
 viana = { topography = flatland vegetation = grasslands climate = oceanic religion = amalurtz_religion culture = basque raw_material = wine}
 alcaniz = { topography = hills vegetation = woods climate = cold_arid religion = magonid culture = aragonese raw_material = alum}
 cantavieja = { topography = mountains vegetation = woods climate = oceanic religion = magonid culture = aragonese raw_material = fiber_crops}
-caspe = { topography = flatland vegetation = woods climate = cold_arid religion = magonid culture = catalan raw_material = olives}
+caspe = { topography = flatland vegetation = woods climate = cold_arid religion = magonid culture = aragonese raw_material = olives}
 montalban = { topography = mountains vegetation = sparse climate = oceanic religion = magonid culture = aragonese raw_material = coal}
 valderrobres = { topography = hills vegetation = woods climate = cold_arid religion = magonid culture = aragonese raw_material = horses}
 barbastro = { topography = hills vegetation = grasslands climate = oceanic religion = magonid culture = aragonese raw_material = wine}
 ainsa = { topography = mountains vegetation = forest climate = oceanic religion = magonid culture = aragonese raw_material = lumber}
-benabarre = { topography = mountains vegetation = woods climate = oceanic religion = magonid culture = catalan raw_material = iron}
-fraga = { topography = flatland vegetation = grasslands climate = cold_arid religion = magonid culture = catalan raw_material = wheat}
-monzon = { topography = flatland vegetation = grasslands climate = cold_arid religion = magonid culture = catalan raw_material = wool}
+benabarre = { topography = mountains vegetation = woods climate = oceanic religion = magonid culture = aragonese raw_material = iron}
+fraga = { topography = flatland vegetation = grasslands climate = cold_arid religion = magonid culture = aragonese raw_material = wheat}
+monzon = { topography = flatland vegetation = grasslands climate = cold_arid religion = magonid culture = aragonese raw_material = wool}
 sarinena = { topography = flatland vegetation = sparse climate = cold_arid religion = magonid culture = aragonese raw_material = saffron}
 south_western_pyrenees2 = { topography = mountain_wasteland vegetation = sparse climate = arctic}
 calatayud = { topography = hills vegetation = grasslands climate = cold_arid religion = magonid culture = aragonese raw_material = lead}
@@ -2654,61 +2654,61 @@ pina_de_ebro = { topography = flatland vegetation = sparse climate = cold_arid r
 tarazona = { topography = flatland vegetation = grasslands climate = cold_arid religion = magonid culture = aragonese raw_material = olives}
 zuera = { topography = flatland vegetation = sparse climate = cold_arid religion = magonid culture = aragonese raw_material = salt}
 moncayo_range = { topography = mountain_wasteland vegetation = sparse climate = continental}
-barcelona = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = catalan raw_material = fish natural_harbor_suitability = 0.25}
-sitges = { topography = hills vegetation = grasslands climate = mediterranean religion = magonid culture = catalan raw_material = wheat natural_harbor_suitability = 0.00}
-terrassa = { topography = flatland vegetation = grasslands climate = oceanic religion = magonid culture = catalan raw_material = clay}
-villafranca_del_penedes = { topography = hills vegetation = grasslands climate = oceanic religion = magonid culture = catalan raw_material = wine}
-girona = { topography = flatland vegetation = woods climate = mediterranean religion = magonid culture = catalan raw_material = wheat natural_harbor_suitability = 0.00}
-besalu = { topography = hills vegetation = woods climate = oceanic religion = magonid culture = catalan raw_material = lumber}
-castellon_ampurias = { topography = flatland vegetation = sparse climate = mediterranean religion = magonid culture = catalan raw_material = fish natural_harbor_suitability = 0.25}
-ripoll = { topography = mountains vegetation = forest climate = oceanic religion = magonid culture = catalan raw_material = iron}
-sant_feliu = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = catalan raw_material = wheat natural_harbor_suitability = 0.25}
-tarragona = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = catalan raw_material = wine natural_harbor_suitability = 0.25}
-flix = { topography = hills vegetation = woods climate = cold_arid religion = magonid culture = catalan raw_material = olives}
-lleida = { topography = flatland vegetation = farmland climate = cold_arid religion = magonid culture = catalan raw_material = fruit}
-montblanc = { topography = hills vegetation = woods climate = oceanic religion = magonid culture = catalan raw_material = alum}
-tarrega = { topography = flatland vegetation = grasslands climate = cold_arid religion = magonid culture = catalan raw_material = wheat}
-tortosa = { topography = flatland vegetation = farmland climate = mediterranean religion = magonid culture = catalan raw_material = rice natural_harbor_suitability = 0.50}
-vic = { topography = hills vegetation = woods climate = oceanic religion = magonid culture = catalan raw_material = lumber}
-berga = { topography = hills vegetation = woods climate = oceanic religion = magonid culture = catalan raw_material = livestock}
-cardona = { topography = hills vegetation = woods climate = oceanic religion = magonid culture = catalan raw_material = salt}
-cervera = { topography = plateau vegetation = grasslands climate = oceanic religion = magonid culture = catalan raw_material = beeswax}
-manresa = { topography = hills vegetation = woods climate = oceanic religion = magonid culture = catalan raw_material = saltpeter}
-perpignan = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = catalan raw_material = wine natural_harbor_suitability = 0.50}
-prades = { topography = hills vegetation = woods climate = oceanic religion = magonid culture = catalan raw_material = fruit}
-puigcerda = { topography = mountains vegetation = forest climate = continental religion = magonid culture = catalan raw_material = stone}
+barcelona = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = aragonese raw_material = fish natural_harbor_suitability = 0.25}
+sitges = { topography = hills vegetation = grasslands climate = mediterranean religion = magonid culture = aragonese raw_material = wheat natural_harbor_suitability = 0.00}
+terrassa = { topography = flatland vegetation = grasslands climate = oceanic religion = magonid culture = aragonese raw_material = clay}
+villafranca_del_penedes = { topography = hills vegetation = grasslands climate = oceanic religion = magonid culture = aragonese raw_material = wine}
+girona = { topography = flatland vegetation = woods climate = mediterranean religion = magonid culture = aragonese raw_material = wheat natural_harbor_suitability = 0.00}
+besalu = { topography = hills vegetation = woods climate = oceanic religion = magonid culture = aragonese raw_material = lumber}
+castellon_ampurias = { topography = flatland vegetation = sparse climate = mediterranean religion = magonid culture = aragonese raw_material = fish natural_harbor_suitability = 0.25}
+ripoll = { topography = mountains vegetation = forest climate = oceanic religion = magonid culture = aragonese raw_material = iron}
+sant_feliu = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = aragonese raw_material = wheat natural_harbor_suitability = 0.25}
+tarragona = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = aragonese raw_material = wine natural_harbor_suitability = 0.25}
+flix = { topography = hills vegetation = woods climate = cold_arid religion = magonid culture = aragonese raw_material = olives}
+lleida = { topography = flatland vegetation = farmland climate = cold_arid religion = magonid culture = aragonese raw_material = fruit}
+montblanc = { topography = hills vegetation = woods climate = oceanic religion = magonid culture = aragonese raw_material = alum}
+tarrega = { topography = flatland vegetation = grasslands climate = cold_arid religion = magonid culture = aragonese raw_material = wheat}
+tortosa = { topography = flatland vegetation = farmland climate = mediterranean religion = magonid culture = aragonese raw_material = rice natural_harbor_suitability = 0.50}
+vic = { topography = hills vegetation = woods climate = oceanic religion = magonid culture = aragonese raw_material = lumber}
+berga = { topography = hills vegetation = woods climate = oceanic religion = magonid culture = aragonese raw_material = livestock}
+cardona = { topography = hills vegetation = woods climate = oceanic religion = magonid culture = aragonese raw_material = salt}
+cervera = { topography = plateau vegetation = grasslands climate = oceanic religion = magonid culture = aragonese raw_material = beeswax}
+manresa = { topography = hills vegetation = woods climate = oceanic religion = magonid culture = aragonese raw_material = saltpeter}
+perpignan = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = aragonese raw_material = wine natural_harbor_suitability = 0.50}
+prades = { topography = hills vegetation = woods climate = oceanic religion = magonid culture = aragonese raw_material = fruit}
+puigcerda = { topography = mountains vegetation = forest climate = continental religion = magonid culture = aragonese raw_material = stone}
 lagoon_of_salses = { topography = lakes climate = mediterranean}
 south_eastern_pyrenees = { topography = mountain_wasteland vegetation = sparse climate = continental}
-seu_durgell = { topography = mountains vegetation = forest climate = oceanic religion = magonid culture = catalan raw_material = wool}
-agramunt = { topography = hills vegetation = grasslands climate = oceanic religion = magonid culture = catalan raw_material = wheat}
-andorra_la_vella = { topography = mountains vegetation = forest climate = continental religion = magonid culture = catalan raw_material = livestock}
-balaguer = { topography = hills vegetation = grasslands climate = oceanic religion = magonid culture = catalan raw_material = wheat}
-talarn = { topography = mountains vegetation = forest climate = oceanic religion = magonid culture = catalan raw_material = fur}
+seu_durgell = { topography = mountains vegetation = forest climate = oceanic religion = magonid culture = aragonese raw_material = wool}
+agramunt = { topography = hills vegetation = grasslands climate = oceanic religion = magonid culture = aragonese raw_material = wheat}
+andorra_la_vella = { topography = mountains vegetation = forest climate = continental religion = magonid culture = aragonese raw_material = livestock}
+balaguer = { topography = hills vegetation = grasslands climate = oceanic religion = magonid culture = aragonese raw_material = wheat}
+talarn = { topography = mountains vegetation = forest climate = oceanic religion = magonid culture = aragonese raw_material = fur}
 vielha = { topography = mountains vegetation = forest climate = continental religion = amalurtz_religion culture = gascon raw_material = wool}
 central_pyrenees = { topography = mountain_wasteland vegetation = sparse climate = arctic}
 south_western_pyrenees3 = { topography = mountain_wasteland vegetation = sparse climate = arctic}
-castellon_de_la_plana = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = catalan raw_material = salt natural_harbor_suitability = 0.00}
-ares_del_maestre = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = catalan raw_material = olives natural_harbor_suitability = 0.00}
+castellon_de_la_plana = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = aragonese raw_material = salt natural_harbor_suitability = 0.00}
+ares_del_maestre = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = aragonese raw_material = olives natural_harbor_suitability = 0.00}
 llucena = { topography = mountains vegetation = woods climate = mediterranean religion = magonid culture = aragonese raw_material = fruit}
 morella = { topography = mountains vegetation = woods climate = oceanic religion = magonid culture = aragonese raw_material = wine}
-peniscola = { topography = flatland vegetation = woods climate = mediterranean religion = magonid culture = catalan raw_material = iron natural_harbor_suitability = 0.25}
-jativa = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = catalan raw_material = marble}
-alcoy = { topography = hills vegetation = woods climate = mediterranean religion = magonid culture = catalan raw_material = lumber}
-ayora = { topography = hills vegetation = woods climate = cold_arid religion = magonid culture = catalan raw_material = wheat}
-denia = { topography = hills vegetation = sparse climate = mediterranean religion = magonid culture = catalan raw_material = fiber_crops natural_harbor_suitability = 0.00}
-gandia = { topography = flatland vegetation = farmland climate = mediterranean religion = magonid culture = catalan raw_material = sugar natural_harbor_suitability = 0.00}
+peniscola = { topography = flatland vegetation = woods climate = mediterranean religion = magonid culture = aragonese raw_material = iron natural_harbor_suitability = 0.25}
+jativa = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = aragonese raw_material = marble}
+alcoy = { topography = hills vegetation = woods climate = mediterranean religion = magonid culture = aragonese raw_material = lumber}
+ayora = { topography = hills vegetation = woods climate = cold_arid religion = magonid culture = aragonese raw_material = wheat}
+denia = { topography = hills vegetation = sparse climate = mediterranean religion = magonid culture = aragonese raw_material = fiber_crops natural_harbor_suitability = 0.00}
+gandia = { topography = flatland vegetation = farmland climate = mediterranean religion = magonid culture = aragonese raw_material = sugar natural_harbor_suitability = 0.00}
 orihuela = { topography = flatland vegetation = farmland climate = cold_arid religion = magonid culture = castilian raw_material = salt natural_harbor_suitability = 0.00}
-alicante = { topography = flatland vegetation = sparse climate = cold_arid religion = magonid culture = catalan raw_material = fruit natural_harbor_suitability = 0.25}
-elche = { topography = flatland vegetation = grasslands climate = cold_arid religion = magonid culture = catalan raw_material = sand natural_harbor_suitability = 0.00}
-valencia = { topography = flatland vegetation = farmland climate = mediterranean religion = magonid culture = catalan raw_material = silk natural_harbor_suitability = 0.50}
-bunol = { topography = hills vegetation = grasslands climate = cold_arid religion = magonid culture = catalan raw_material = alum}
+alicante = { topography = flatland vegetation = sparse climate = cold_arid religion = magonid culture = aragonese raw_material = fruit natural_harbor_suitability = 0.25}
+elche = { topography = flatland vegetation = grasslands climate = cold_arid religion = magonid culture = aragonese raw_material = sand natural_harbor_suitability = 0.00}
+valencia = { topography = flatland vegetation = farmland climate = mediterranean religion = magonid culture = aragonese raw_material = silk natural_harbor_suitability = 0.50}
+bunol = { topography = hills vegetation = grasslands climate = cold_arid religion = magonid culture = aragonese raw_material = alum}
 chelva = { topography = hills vegetation = woods climate = cold_arid religion = magonid culture = aragonese raw_material = beeswax}
 lliria = { topography = hills vegetation = grasslands climate = mediterranean religion = magonid culture = aragonese raw_material = clay}
-palma = { topography = flatland vegetation = grasslands climate = cold_arid religion = magonid culture = catalan raw_material = wheat natural_harbor_suitability = 0.25}
-ciudadela_de_menorca = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = catalan raw_material = fish natural_harbor_suitability = 1.00}
-ibiza = { topography = flatland vegetation = woods climate = cold_arid religion = magonid culture = catalan raw_material = salt natural_harbor_suitability = 0.25}
-manacor = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = catalan raw_material = wine natural_harbor_suitability = 0.25}
-pollensa = { topography = hills vegetation = grasslands climate = oceanic religion = magonid culture = catalan raw_material = fiber_crops natural_harbor_suitability = 0.00}
+palma = { topography = flatland vegetation = grasslands climate = cold_arid religion = magonid culture = aragonese raw_material = wheat natural_harbor_suitability = 0.25}
+ciudadela_de_menorca = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = aragonese raw_material = fish natural_harbor_suitability = 1.00}
+ibiza = { topography = flatland vegetation = woods climate = cold_arid religion = magonid culture = aragonese raw_material = salt natural_harbor_suitability = 0.25}
+manacor = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = aragonese raw_material = wine natural_harbor_suitability = 0.25}
+pollensa = { topography = hills vegetation = grasslands climate = oceanic religion = magonid culture = aragonese raw_material = fiber_crops natural_harbor_suitability = 0.00}
 viseu = { topography = plateau vegetation = forest climate = oceanic religion = circle_gaulish culture = portuguese raw_material = lumber}
 besteiros = { topography = flatland vegetation = woods climate = oceanic religion = circle_gaulish culture = portuguese raw_material = lumber}
 guarda = { topography = hills vegetation = forest climate = oceanic religion = circle_gaulish culture = portuguese raw_material = wool}
@@ -2832,9 +2832,9 @@ manzanares = { topography = plateau vegetation = grasslands climate = cold_arid 
 puertollano = { topography = plateau vegetation = woods climate = cold_arid religion = magonid culture = castilian raw_material = stone}
 madrona_range = { topography = hills_wasteland vegetation = woods climate = mediterranean}
 cadiz = { topography = wetlands vegetation = sparse climate = mediterranean religion = magonid culture = castilian raw_material = salt natural_harbor_suitability = 1.00}
-algeciras = { topography = hills vegetation = woods climate = mediterranean religion = magonid culture = andalusi raw_material = fish natural_harbor_suitability = 0.75}
+algeciras = { topography = hills vegetation = woods climate = mediterranean religion = magonid culture = catalan raw_material = fish natural_harbor_suitability = 0.75}
 arcos_de_la_frontera = { topography = hills vegetation = woods climate = mediterranean religion = magonid culture = castilian raw_material = wine}
-gibraltar = { topography = hills vegetation = woods climate = mediterranean religion = magonid culture = andalusi raw_material = fish natural_harbor_suitability = 0.75}
+gibraltar = { topography = hills vegetation = woods climate = mediterranean religion = magonid culture = catalan raw_material = fish natural_harbor_suitability = 0.75}
 jerez_de_la_frontera = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = castilian raw_material = horses}
 medina_sidonia = { topography = flatland vegetation = forest climate = mediterranean religion = magonid culture = castilian raw_material = livestock}
 sanlucar = { topography = flatland vegetation = woods climate = mediterranean religion = magonid culture = castilian raw_material = fish natural_harbor_suitability = 0.25}
@@ -2871,29 +2871,29 @@ moron = { topography = flatland vegetation = sparse climate = mediterranean reli
 olvera = { topography = hills vegetation = woods climate = mediterranean religion = magonid culture = castilian raw_material = medicaments}
 osuna = { topography = flatland vegetation = grasslands climate = mediterranean religion = magonid culture = castilian raw_material = olives}
 sanlucar_la_mayor = { topography = flatland vegetation = farmland climate = mediterranean religion = magonid culture = castilian raw_material = horses}
-almeria = { topography = flatland vegetation = grasslands climate = cold_arid religion = magonid culture = andalusi raw_material = fiber_crops natural_harbor_suitability = 0.25}
-almanzora = { topography = hills vegetation = grasslands climate = cold_arid religion = magonid culture = andalusi raw_material = marble}
-baza = { topography = plateau vegetation = grasslands climate = cold_arid religion = magonid culture = andalusi raw_material = saffron}
-gergal = { topography = hills vegetation = sparse climate = cold_arid religion = magonid culture = andalusi raw_material = dyes}
-huescar = { topography = plateau vegetation = sparse climate = cold_arid religion = magonid culture = andalusi raw_material = wool}
-mojacar = { topography = hills vegetation = grasslands climate = cold_arid religion = magonid culture = andalusi raw_material = alum natural_harbor_suitability = 0.00}
-velez_rubio = { topography = hills vegetation = sparse climate = cold_arid religion = magonid culture = andalusi raw_material = fruit}
+almeria = { topography = flatland vegetation = grasslands climate = cold_arid religion = magonid culture = catalan raw_material = fiber_crops natural_harbor_suitability = 0.25}
+almanzora = { topography = hills vegetation = grasslands climate = cold_arid religion = magonid culture = catalan raw_material = marble}
+baza = { topography = plateau vegetation = grasslands climate = cold_arid religion = magonid culture = catalan raw_material = saffron}
+gergal = { topography = hills vegetation = sparse climate = cold_arid religion = magonid culture = catalan raw_material = dyes}
+huescar = { topography = plateau vegetation = sparse climate = cold_arid religion = magonid culture = catalan raw_material = wool}
+mojacar = { topography = hills vegetation = grasslands climate = cold_arid religion = magonid culture = catalan raw_material = alum natural_harbor_suitability = 0.00}
+velez_rubio = { topography = hills vegetation = sparse climate = cold_arid religion = magonid culture = catalan raw_material = fruit}
 filambres_range = { topography = mountain_wasteland vegetation = sparse climate = continental}
-granada = { topography = plateau vegetation = farmland climate = cold_arid religion = magonid culture = andalusi raw_material = clay}
-adra = { topography = hills vegetation = grasslands climate = cold_arid religion = magonid culture = andalusi raw_material = sugar natural_harbor_suitability = 0.00}
-almunecar = { topography = hills vegetation = grasslands climate = cold_arid religion = magonid culture = andalusi raw_material = fish natural_harbor_suitability = 0.00}
-guadix = { topography = plateau vegetation = grasslands climate = cold_arid religion = magonid culture = andalusi raw_material = saffron}
-illora = { topography = plateau vegetation = woods climate = cold_arid religion = magonid culture = andalusi raw_material = stone}
-loja = { topography = mountains vegetation = woods climate = oceanic religion = magonid culture = andalusi raw_material = legumes}
-pinar = { topography = plateau vegetation = woods climate = cold_arid religion = magonid culture = andalusi raw_material = wheat}
-orgiva = { topography = mountains vegetation = woods climate = cold_arid religion = magonid culture = andalusi raw_material = silk}
+granada = { topography = plateau vegetation = farmland climate = cold_arid religion = magonid culture = catalan raw_material = clay}
+adra = { topography = hills vegetation = grasslands climate = cold_arid religion = magonid culture = catalan raw_material = sugar natural_harbor_suitability = 0.00}
+almunecar = { topography = hills vegetation = grasslands climate = cold_arid religion = magonid culture = catalan raw_material = fish natural_harbor_suitability = 0.00}
+guadix = { topography = plateau vegetation = grasslands climate = cold_arid religion = magonid culture = catalan raw_material = saffron}
+illora = { topography = plateau vegetation = woods climate = cold_arid religion = magonid culture = catalan raw_material = stone}
+loja = { topography = mountains vegetation = woods climate = oceanic religion = magonid culture = catalan raw_material = legumes}
+pinar = { topography = plateau vegetation = woods climate = cold_arid religion = magonid culture = catalan raw_material = wheat}
+orgiva = { topography = mountains vegetation = woods climate = cold_arid religion = magonid culture = catalan raw_material = silk}
 nevada_range = { topography = mountain_wasteland vegetation = sparse climate = continental}
 subbetic_range = { topography = mountain_wasteland vegetation = sparse climate = oceanic}
-malaga = { topography = flatland vegetation = farmland climate = mediterranean religion = magonid culture = andalusi raw_material = sugar natural_harbor_suitability = 0.25}
-antequera = { topography = hills vegetation = woods climate = mediterranean religion = magonid culture = andalusi raw_material = horses}
-marbella = { topography = hills vegetation = grasslands climate = mediterranean religion = magonid culture = andalusi raw_material = fish natural_harbor_suitability = 0.00}
-ronda = { topography = mountains vegetation = forest climate = oceanic religion = magonid culture = andalusi raw_material = livestock}
-velez_malaga = { topography = hills vegetation = farmland climate = mediterranean religion = magonid culture = andalusi raw_material = sugar natural_harbor_suitability = 0.00}
+malaga = { topography = flatland vegetation = farmland climate = mediterranean religion = magonid culture = catalan raw_material = sugar natural_harbor_suitability = 0.25}
+antequera = { topography = hills vegetation = woods climate = mediterranean religion = magonid culture = catalan raw_material = horses}
+marbella = { topography = hills vegetation = grasslands climate = mediterranean religion = magonid culture = catalan raw_material = fish natural_harbor_suitability = 0.00}
+ronda = { topography = mountains vegetation = forest climate = oceanic religion = magonid culture = catalan raw_material = livestock}
+velez_malaga = { topography = hills vegetation = farmland climate = mediterranean religion = magonid culture = catalan raw_material = sugar natural_harbor_suitability = 0.00}
 albacete = { topography = plateau vegetation = sparse climate = cold_arid religion = magonid culture = castilian raw_material = fruit}
 chinchilla = { topography = plateau vegetation = sparse climate = cold_arid religion = magonid culture = castilian raw_material = wine}
 jumilla = { topography = hills vegetation = grasslands climate = cold_arid religion = magonid culture = castilian raw_material = wine}
@@ -3880,7 +3880,7 @@ lidzbark = { topography = flatland vegetation = woods climate = continental reli
 frombork = { topography = flatland vegetation = woods climate = continental religion = romuva culture = pruthenian raw_material = fish natural_harbor_suitability = 0.00}
 olsztyn = { topography = flatland vegetation = woods climate = continental religion = romuva culture = pruthenian raw_material = horses}
 medininkai = { topography = flatland vegetation = woods climate = continental religion = norse culture = northern_ogres raw_material = millet}
-palanga = { topography = flatland vegetation = woods climate = continental religion = artaic culture = merfolk_culture raw_material = salt natural_harbor_suitability = 0.00}
+palanga = { topography = flatland vegetation = woods climate = continental religion = airtua culture = merfolk_culture raw_material = salt natural_harbor_suitability = 0.00}
 rietavas = { topography = flatland vegetation = forest climate = continental religion = artaic culture = feytouched raw_material = lumber}
 silale = { topography = flatland vegetation = forest climate = continental religion = artaic culture = feytouched raw_material = fur}
 skuodas = { topography = flatland vegetation = woods climate = continental religion = romuva culture = curonian raw_material = horses}

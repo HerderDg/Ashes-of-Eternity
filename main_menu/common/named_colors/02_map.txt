@@ -4278,7 +4278,7 @@ colors = {
 	war_of_religions_catholic_league_ally_color = rgb { 189 183 107 }    	# Dark Khaki
 	#Venice - The Golden Republic
 	map_venice_orange = rgb { 253 140 28 } #Venetian Flag Color
-	map_venice_purple = rgb { 128 0 32 } #EU4 La Serenissima Color
+	map_venice_purple = rgb { 128 0 32 } #EU4 La Veneta Color
 	#Reformation
 	reformation_reformer = rgb { 27 201 104 }
 	reformation_jesuits_state = rgb { 201 6 10 }
