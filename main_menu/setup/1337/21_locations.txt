@@ -25,5 +25,8 @@ locations = {
 			}
 		}
 	}
-	
+
+	sidi_fredj = {
+		integration_progress = 78.49
+	}
 }

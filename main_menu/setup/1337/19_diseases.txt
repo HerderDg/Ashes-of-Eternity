@@ -216,7 +216,7 @@ disease_outbreak_manager = {
 
     add_disease_resistance = {
         type = smallpox
-        resistance = 0.3
+        resistance = 0.5
         regions = {
             #Europe
             scandinavian_region
@@ -408,7 +408,24 @@ disease_outbreak_manager = {
 			upper_guinea_area
 			yoruba_area
         }
-    }	
+        locations = {
+            ferrara
+            argenta
+            ficarolo
+            rovigo
+            mirandola
+            guastalla
+            lodi
+            mantova
+            ostiglia
+            voghera
+            salo_ita
+            pancevo
+            petrovaradin
+            sremska_mitrovica
+            sabac
+        }
+    }
 
     add_disease_resistance = {
         type = malaria
@@ -437,7 +454,24 @@ disease_outbreak_manager = {
             south_yemen_area
             north_yemen_area
         }
-    }	
+        locations = {
+            ferrara
+            argenta
+            ficarolo
+            rovigo
+            mirandola
+            guastalla
+            lodi
+            mantova
+            ostiglia
+            voghera
+            salo_ita
+            pancevo
+            petrovaradin
+            sremska_mitrovica
+            sabac
+        }
+    }
 
     add_disease_resistance = {
         type = malaria
@@ -459,5 +493,5 @@ disease_outbreak_manager = {
             morea_area
             aegean_sea_area
         }
-    }	
+    }
 }
