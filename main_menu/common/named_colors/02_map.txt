@@ -1,5 +1,8 @@
 ﻿
 colors = {
+	#aoe colors
+	map_rat = rgb { 117 140 36 }	
+	map_etruscan = rgb { 107 59 74 }
 	color_allhammer = rgb { 132 165 145 }
 	color_gautish = rgb { 191 191 191 }
 	color_vanatru = rgb { 163 146 162 }
@@ -7,9 +10,9 @@ colors = {
 	color_megharic = rgb { 60 120 120 }
 	color_artaic = rgb { 70 30 120 }
 	color_mertic = rgb { 0 120 60 }
+
 	#eu4 map colors
 	map_debug = rgb { 255 0 255 }
-	map_etruscan = rgb { 107 59 74 }
 	map_arpitan = rgb { 235 196 231 }
 	map_austrian = rgb { 220 220 220 }
 	map_german = hsv360 { 180 10 50 }
@@ -37,6 +40,8 @@ colors = {
 	map_friulian = rgb { 34 30 174 }
 	map_highland = hsv360 { 222 70 60 }
 	map_IRE = hsv360 { 114 74 55 }
+	map_MTH = hsv360 { 193 78 92 }
+	map_MCM = hsv360 { 158 30 85 }
 	map_EUR = hsv360 { 220 100 60 }
 	map_ROM = hsv360 { 350 60 50 }
 	map_ITA = hsv360 { 92 51 67 }
@@ -62,6 +67,7 @@ colors = {
 	map_southern_gallo_italic = rgb { 174 74 194 }
 	map_swedish = hsv360 { 202 100 65 }
 	map_tuscan = rgb { 74 126 117 }
+	map_romagnol = rgb { 102 226 74 }
 	map_umbrian = rgb { 193 26 14 }
 	map_venetian = rgb { 54 167 156 }
 	map_vivaro_alpine = rgb { 23 19 23 }
@@ -139,6 +145,7 @@ colors = {
 	map_SKO = rgb { 201 19 700 }
 	map_HAU = rgb { 48 169 96 }
 	map_KON = rgb { 199 160 139 }
+	map_SMC = rgb { 96 183 6 }
 
 	map_DNS = rgb { 255 212 42 }
 
@@ -160,6 +167,11 @@ colors = {
 	map_GLC = rgb { 41 110 60 }
 	map_NAV = rgb { 144 223 189 }
 	map_TOL = hsv360 { 208 25 73 }
+	map_ALV = rgb { 220 130 50 }
+	map_ATU = rgb { 120 140 200 }
+	map_CRD = rgb { 145 50 80 }
+	map_JAE = rgb { 170 60 70 }
+	map_MUC = rgb { 200 100 50 }
 	map_ADU = rgb { 240 230 155 }
 
 	map_BRB = rgb { 155 109 255 }
@@ -230,6 +242,7 @@ colors = {
 	map_BOU = rgb { 0 140 165 } #same as in EU4
 	map_AUV = rgb { 127 59 136 } #same as in EU4
 	map_TOU = rgb { 120 12 30 }  
+	map_OCC = rgb { 200 20 30 }
 	map_BER = rgb { 85 156 94 } #same as in EU4
 	map_MIE = rgb { 87 189 57 }
 	map_MLH = rgb { 155 170 136 } #same as in EU4
@@ -279,7 +292,6 @@ colors = {
 	map_german_silesian = rgb { 190 171 171 }
 	map_ruthenian = rgb { 81 123 210 } #same as in EU4
 	map_cossack = rgb { 195 200 60 }
-	map_kashubian = rgb { 255 242 0 }
 	map_sorbian = rgb { 16 172 239 }
 	map_polabian = rgb { 235 175 20 }
 	map_moravian = rgb { 232 149 18 }
@@ -302,6 +314,8 @@ colors = {
 	map_STS = rgb { 123 214 190 }
 	map_NVS = rgb { 214 214 145 }
 	map_RYL = rgb { 255 255 58 }
+
+	map_rustamids = rgb { 6 42 120 }
 
 	map_galicia_lodomeria = rgb { 1 78 254 }
 
@@ -363,7 +377,9 @@ colors = {
 
 	#Lowlands
 	map_FLA = rgb { 83 163 141 } #same as in EU4
-	
+
+	map_MFA_purple = rgb { 90 15 180 }
+
 	#Balkans
 	map_croatian = rgb { 174 227 95 } #same as in EU4
 	map_morean = rgb { 113 150 11 } #same as in EU4
@@ -386,12 +402,24 @@ colors = {
 	map_aromanian = rgb { 0 84 148 } #new color
 	map_istroromanian = rgb { 35 201 240 } #new color
 	map_sclavene = rgb { 48 113 181 } #new color
-	map_LAT = rgb { 188 188 188 }
+	map_LAT = rgb { 188 188 188 } # Default color for LAT
+	map_LAT_titular_restoration = rgb { 150 105 56 } # CK Inspired
+	map_LAT_catalan_restoration = rgb { 255 212 41 } # Same as Eu4
 	map_GOR = rgb { 130 114 191 }
 	map_church_slavonic = rgb { 57 201 35 }
 	map_THE = rgb { 0 240 60 }
 	map_THS = rgb { 40 240 60 }
 	map_VID = rgb { 183 149 205 }
+	map_SVN = rgb { 0 53 148 }
+	map_PAT = rgb { 110 150 96 }
+	map_romani = hsv360 { 330 65 75 }
+	map_domari = hsv360 { 335 60 70 }
+	map_lomari = hsv360 { 340 70 65 }
+	map_MOE = rgb { 168 121 129 } #same as in EU4
+	map_KVN = rgb { 48 65 196 } 
+	map_HUM = rgb { 72 113 160 } #same as in EU4
+	map_ZTA = rgb { 39 108 140 } #same as in EU4
+	map_GRE = rgb { 9 9 103 } #same as in EU4
 	
 	#Carpathia
 	map_hungarian = rgb { 152 85 92 } #same as in EU4
@@ -790,6 +818,7 @@ colors = {
 
 	#Maghreb
 	map_morocco = rgb { 191 110 62 }
+	map_marinid_caliphate = rgb { 184 134 11 }
 	map_sanhaja = rgb { 14 101 15 }
 	map_masmuda = rgb { 84 242 223 }
 	map_sus = rgb { 255 255 240 }
@@ -2443,7 +2472,7 @@ colors = {
 	map_derung = rgb { 210 100 205 }
 	map_YUA = hsv360 { 64 62 61 }
 	#Chinese Revolters
-	map_MNG = rgb { 179 128 104 }
+	map_MNG = rgb { 227 66 52 }
 	map_QNG = rgb { 237 152 18 }
 	map_CSO = rgb { 153 51 51 }
 	map_WUU = rgb { 126 87 198 }
@@ -2453,7 +2482,7 @@ colors = {
 	map_CXI = rgb { 140 183 154 }
 	map_CTG = rgb { 218 234 15 }
 	map_CFN = rgb { 239 228 176 }
-	map_CMO = rgb { 239 67 70 }
+	map_CMO = rgb { 204 160 71 }
 	map_CGU = rgb { 70 239 160 }
 	map_CNP = rgb { 254 173 200 }
 	map_CDN = rgb { 163 177 255 }
@@ -2921,6 +2950,7 @@ colors = {
 	map_teke = hsv { 0.49 0.41 0.38 }
 	map_trebizond = rgb { 40 164 157 }
 	map_RUM = rgb { 30 160 203 }
+	map_pontus = rgb { 248 197 0 }
 	
 	map_kilis = rgb { 132 133 49 }
 	map_tavas = rgb { 87 147 87 }
@@ -2969,7 +2999,7 @@ colors = {
 	color_culture_kurdish = rgb { 214 200 128 }
 	color_culture_laz = rgb { 166 178 241 }
 	color_culture_mingrelian = rgb { 142 220 132 }
-	color_culture_pontic_greek = rgb { 142 193 210 }
+	color_culture_gothic = rgb { 142 193 210 }
 	color_culture_syriac = rgb { 183 162 255 }
 	color_culture_svan = rgb { 158 255 255 }
 	color_culture_turkish = hsv360 { 116 22 84 }
@@ -3074,7 +3104,6 @@ colors = {
 	map_GRG = rgb { 230 120 30 }
 	map_MIH = rgb { 224 74 54 }
 	map_GEO = rgb { 190 35 37 }
-	map_rat = rgb { 117 140 36 }
 	map_AAI = rgb { 190 235 137 }
 	map_SME = rgb { 22 157 57 }
 	map_IME = rgb { 36 132 247 }
@@ -4100,6 +4129,9 @@ colors = {
 	climate_arid = rgb { 167 117 58 }
 	climate_cold_arid = hsv360 { 49 35 71 }
 	climate_oceanic = rgb { 102 255 51 }
+	climate_hot_semi_arid = rgb { 245 165 0 }
+	climate_cold_semi_arid = rgb { 255 220 100 }
+	climate_subpolar = rgb { 122 176 178 }
 
 	# ranks
 
@@ -4110,32 +4142,35 @@ colors = {
 
 	
 	#eu4 colors for goods
-	goods_wine = hsv { 0.36 0.13 0.28 }
+	goods_wine = rgb { 0.36 0.13 0.28 }
 	goods_wool = hsv360 { 180 10 60 }
-	goods_cloth = hsv { 0.86 0.19 0.19 }
-	goods_fur = hsv { 0.54 0.40 0.31 }
-	goods_salt = hsv { 0.999 0.999 0.999 }
-	goods_naval_supplies = hsv { 0.11 0.17 0.4 }
+	goods_cloth = rgb { 0.86 0.19 0.19 }
+	goods_fur = rgb { 0.54 0.40 0.31 }
+	goods_salt = rgb { 0.999 0.999 0.999 }
+	goods_naval_supplies = rgb { 0.11 0.17 0.4 }
+	goods_naval_supplies_charter = rgb { 0.35 0.45 0.7 }
 	goods_copper = hsv360 { 20 60 85 }
-	goods_gold = hsv { 1.0 0.84 0.19 }
-	goods_iron = hsv { 0.2 0.2 0.2 }
-	goods_ivory = hsv { 0.75 0.7 0.63 }
-	goods_tea = hsv { 0.07 0.33 0.09 }
-	goods_porcelain = hsv { 0.18 0.57 0.8 }
-	goods_coffee = hsv { 0.22 0.15 0.09 }
-	goods_cotton = hsv { 0.52 0.68 0.6 }
-	goods_sugar = hsv { 0.74 0.95 0.68 }
-	goods_tobacco = hsv { 0.33 0.56 0.38 }
-	goods_cocoa = hsv { 0.45 0.21 0.09 }
-	goods_silk = hsv { 0.72 0.10 0.10 }
-	goods_dyes = hsv { 0.63 0.17 0.50 }
-	goods_lumber = hsv { 0.45 0.47 0.09 }
-	goods_incense = hsv { 0.89 0.79 0.47 }
-	goods_glass = hsv { 0.0 0.60 0.45 }
-	goods_paper = hsv { 0.9 0.86 0.71 }
+	goods_gold = rgb { 1.0 0.84 0.19 }
+	goods_iron = rgb { 0.2 0.2 0.2 }
+	goods_ivory = rgb { 0.75 0.7 0.63 }
+	goods_tea = rgb { 0.07 0.33 0.09 }
+	goods_porcelain = rgb { 0.18 0.57 0.8 }
+	goods_coffee = rgb { 0.22 0.15 0.09 }
+	goods_cotton = rgb { 0.52 0.68 0.6 }
+	goods_sugar = rgb { 0.74 0.95 0.68 }
+	goods_tobacco = rgb { 0.33 0.56 0.38 }
+	goods_cocoa = rgb { 0.45 0.21 0.09 }
+	goods_silk = rgb { 0.72 0.10 0.10 }
+	goods_dyes = rgb { 0.63 0.17 0.50 }
+	goods_lumber = rgb { 0.45 0.47 0.09 }
+	goods_incense = rgb { 0.89 0.79 0.47 }
+	goods_glass = rgb { 0.0 0.60 0.45 }
+	goods_paper = rgb { 0.9 0.86 0.71 }
+	goods_paper_charter = rgb { 0.75 0.70 0.55 }
 	goods_gems = hsv360 { 158 100 73 }
 	goods_coal = hsv { 0 0 0.12 }
-	goods_slaves = hsv { 0.0 0.0 0.0 }
+	goods_slaves = rgb { 0.0 0.0 0.0 }
+	goods_camels = rgb { 0.3 0.1 0.5 }
 
 	# just made up colors
 	goods_silver = rgb { 192 192 192 }	
@@ -4147,10 +4182,13 @@ colors = {
 	goods_cannons = hsv { 0.78 0.4 1 }	
 	goods_steel = hsv { 0.6 0.3 0.2 }	
 	goods_liquor = hsv { 0.9 0.8 0.2 }
+	goods_liquor_charter = hsv { 0.9 0.4 0.5 }
 	goods_beer = hsv { 0.7 0.82 0.25 }
 	goods_jewelry = hsv { 0.085 0.95 1 }
+	goods_jewelry_charter = hsv { 0.085 0.5 1 }
 	goods_leather = hsv { 0.05 0.35 0.15 }
 	goods_tools = hsv { 0.62 0.3 0.08 }
+	goods_tools_charter = hsv { 0.62 0.15 0.35 }
 	goods_clay = rgb { 190 70 70 }
 	goods_sand = rgb { 242 242 111 }
 	goods_tar = hsv { 0 0 0.16 }	
@@ -4173,21 +4211,25 @@ colors = {
 	goods_saltpeter = rgb { 150 75 0 }
 	goods_horses = rgb { 159 129 112 }
 	goods_weaponry = rgb { 202 204 206 }
+	goods_weaponry_charter = rgb { 150 152 154 }
 	goods_fine_cloth = rgb { 183 169 155 }
+	goods_fine_cloth_charter = rgb { 219 210 201 }
 	goods_books = hsv { 0.91 0.81 0.63 }
 	goods_lacquerware = rgb { 152 0 24 }
 	goods_alum = rgb { 123 50 45 }
 	goods_elephants = rgb { 210 106 47 }
-	goods_marble = hsv { 0.97 0.90 0.97 }
+	goods_marble = rgb { 0.97 0.90 0.97 }
 	goods_mercury = rgb { 224 59 80 }
-	goods_masonry = hsv360 {	26	70	25	} 	
+	goods_masonry = hsv360 {	26	70	25	}
+	goods_masonry_charter = hsv360 { 26 35 55 }
 
 	goods_beeswax = hsv360 { 37 82 80 }	
 	goods_saffron = hsv360 { 22 86 75 }	
 	goods_pepper = rgb { 173 192 192 }	
 	goods_chili = hsv360 { 10 87 75 }	
 	goods_cloves = hsv360 { 110 87 75 }	
-	goods_pottery = rgb { 160 192 192 }	
+	goods_pottery = rgb { 160 192 192 }
+	goods_pottery_charter = rgb { 200 220 220 }
 	goods_furniture = rgb { 130 192 192 }	
 
 	#SUBJECT TYPES
@@ -4208,7 +4250,10 @@ colors = {
 	subject_trade_company = rgb { 148 90 206 }
 	subject_tributary = rgb { 255 204 0 }
 	subject_tusi = rgb { 255 160 0 }
-	
+	subject_pronoia = rgb { 135 50 160 } #purple
+	subject_familial_governor = map_tunis
+	subject_taifa = rgb { 0 153 102 } #emerald green (al-'Andalus)
+
 	# pop colors
 	pop_nobles = hsv360 { 224 59 80 }
 	pop_clergy = hsv360 { 217 13 90 }
@@ -4257,18 +4302,11 @@ colors = {
 	rtr_rebel_color = rgb { 237 122 46 }
 	rtr_neutral_color = rgb { 100 100 100 }
 
-	#Italian Wars
-	map_french_league_leader = rgb { 37 75 229 }
-	map_iberian_league_leader = rgb { 243 177 9 }
-	map_hre_league_leader = rgb { 243 142 85 }
-	map_italian_league_1_leader = rgb { 119 32 16 }
-	map_italian_league_2_leader = rgb { 27 92 18 }
-	map_italian_league_3_leader = rgb { 214 120 211 }
 	#Guelphs and Ghibellines
-	gag_guelphs_color = rgb { 140 143 113 }
-	gag_guelphs_leader_color = rgb { 190 190 150 }
-	gag_ghibellines_color = rgb { 166 130 45 }
-	gag_ghibellines_leader_color = rgb { 214 193 57 }
+	gag_guelphs_color = rgb { 232 149 18 }
+	gag_guelphs_leader_color = hsv360 { 60 100 100 }
+	gag_ghibellines_color = rgb { 220 100 128 }
+	gag_ghibellines_leader_color = rgb { 190 35 37 }
 	#War of Religions
 	war_of_religions_protestant_union_color = rgb { 0 76 153 }    			# Deep Blue
 	war_of_religions_protestant_union_leader_color = rgb { 30 144 255 }    	# Dodger Blue
@@ -4278,7 +4316,7 @@ colors = {
 	war_of_religions_catholic_league_ally_color = rgb { 189 183 107 }    	# Dark Khaki
 	#Venice - The Golden Republic
 	map_venice_orange = rgb { 253 140 28 } #Venetian Flag Color
-	map_venice_purple = rgb { 128 0 32 } #EU4 La Veneta Color
+	map_venice_purple = rgb { 128 0 32 } #EU4 La Serenissima Color
 	#Reformation
 	reformation_reformer = rgb { 27 201 104 }
 	reformation_jesuits_state = rgb { 201 6 10 }
@@ -4295,5 +4333,33 @@ colors = {
 	map_SOI = rgb { 52 186 235 }
 	map_NUB = rgb { 156 82 14 }
 	map_NUS = rgb { 91 24 128 }
+
+	# AI disposition mapmode colors
+	map_ai_disp_alarmed      = rgb { 140 83  42  }
+	map_ai_disp_wary         = rgb { 184 142 101 }
+	map_ai_disp_planning_war = rgb { 242 67  12  }
+	map_ai_disp_covets       = rgb { 242 133 24  }
+	map_ai_disp_domineering  = rgb { 242 208 36  }
+	map_ai_disp_rivals       = rgb { 209 21  21  }
+	map_ai_disp_neutral      = rgb { 207 207 207 }
+	map_ai_disp_self         = rgb { 30  225 75  }
+	map_ai_disp_friendly     = rgb { 9   109 232 }
+	map_ai_disp_none         = rgb { 40  40  40  }
+
+	map_iw_balkan              = rgb { 110 30  120 }
+	map_iw_balkan_member       = rgb { 175 105 180 }
+	map_iw_france              = rgb { 35  35  173 }
+	map_iw_france_member       = rgb { 100 108 210 }
+	map_iw_hre                 = rgb { 150 177 161 }
+	map_iw_hre_member          = rgb { 190 208 196 }
+	map_iw_iberia              = rgb { 225 200 30  }
+	map_iw_iberia_member       = rgb { 232 218 120 }
+	map_iw_italian_1           = rgb { 185 35  35  }
+	map_iw_italian_1_member    = rgb { 220 115 105 }
+	map_iw_italian_2           = rgb { 30  145 55  }
+	map_iw_italian_2_member    = rgb { 110 190 125 }
+	map_iw_italian_3           = rgb { 215 100 25  }
+	map_iw_italian_3_member    = rgb { 235 168 108 }
+	iw_center_color            = rgb { 255 220 50  }
 }
 

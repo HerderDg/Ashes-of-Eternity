@@ -21,6 +21,11 @@ DUMMY = {
 	color1 = "red"
 	color2 = "black"
 }
+default_white_flag = {
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "white"
+}
 MER = {
 	pattern = "pattern_solid.dds"
 	color1 = "black"
@@ -613,7 +618,35 @@ AIR = { # Aïr/Agadez
 		color2 = color1		
 		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }			
 	}		
-} 
+}
+
+AHG = { # Kel Ahaggar
+	pattern = "pattern_solid.dds"
+	color1 = "yellow"
+	color2 = "black"
+
+	colored_emblem = {
+		texture = "ce_tuareg_cross_agadez.dds"
+		color1 = color2
+		color2 = color2
+		color3 = color1
+		instance = { position = { 0.5 0.5 } scale = { 0.8 0.8 } }
+	}
+}
+
+AJJ = { # Kel Ajjer — indigo tagelmust + yellow Berber tower (northern Amazigh identity)
+	pattern = "pattern_solid.dds"
+	color1 = hsv360 { 245 65 42 }
+	color2 = "yellow"
+
+	colored_emblem = {
+		texture = "ce_tower_berber.dds"
+		color1 = color2
+		color2 = color2
+		color3 = "black"
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+}
 
 AIT = { # Aït Abbas/Beni Abbas
 	pattern = "pattern_solid.dds"
@@ -863,6 +896,69 @@ ALL = { # Allstedt
 		color3 = color2
 		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }				
 	}			
+}
+
+@almohad_checkerboard_size_w = @[half]
+@almohad_checkerboard_size_h = @[half * ratio]
+@almohad_checker_size_h = @[almohad_checkerboard_size_h / 8]
+@almohad_checker_size_w = @[almohad_checkerboard_size_w / 8]
+ALM = { #Almohad
+	pattern = "pattern_solid.dds"
+	color1 = "red_mid"
+	color2 = "white"
+	color3 = "black"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color3
+		instance = { position = { 0.5 0.5 } scale = { @almohad_checkerboard_size_w @almohad_checkerboard_size_h } }				
+	}
+	
+	#Checkerboard
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		# first row
+		instance = { position = { @[0.5 - 3.5 * almohad_checker_size_w] @[0.5 - 3.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 - 1.5 * almohad_checker_size_w] @[0.5 - 3.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 + 0.5 * almohad_checker_size_w] @[0.5 - 3.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 + 2.5 * almohad_checker_size_w] @[0.5 - 3.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		# second
+		instance = { position = { @[0.5 - 2.5 * almohad_checker_size_w] @[0.5 - 2.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 - 0.5 * almohad_checker_size_w] @[0.5 - 2.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 + 1.5 * almohad_checker_size_w] @[0.5 - 2.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 + 3.5 * almohad_checker_size_w] @[0.5 - 2.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		# third
+		instance = { position = { @[0.5 - 1.5 * almohad_checker_size_w] @[0.5 - 1.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 - 3.5 * almohad_checker_size_w] @[0.5 - 1.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 + 0.5 * almohad_checker_size_w] @[0.5 - 1.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 + 2.5 * almohad_checker_size_w] @[0.5 - 1.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		# fourth
+		instance = { position = { @[0.5 - 0.5 * almohad_checker_size_w] @[0.5 - 0.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 - 2.5 * almohad_checker_size_w] @[0.5 - 0.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 + 1.5 * almohad_checker_size_w] @[0.5 - 0.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 + 3.5 * almohad_checker_size_w] @[0.5 - 0.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		# fifth
+		instance = { position = { @[0.5 + 0.5 * almohad_checker_size_w] @[0.5 + 0.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 + 2.5 * almohad_checker_size_w] @[0.5 + 0.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 - 1.5 * almohad_checker_size_w] @[0.5 + 0.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 - 3.5 * almohad_checker_size_w] @[0.5 + 0.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		# sixth
+		instance = { position = { @[0.5 + 1.5 * almohad_checker_size_w] @[0.5 + 1.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 + 3.5 * almohad_checker_size_w] @[0.5 + 1.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 - 0.5 * almohad_checker_size_w] @[0.5 + 1.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 - 2.5 * almohad_checker_size_w] @[0.5 + 1.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		# seventh
+		instance = { position = { @[0.5 + 2.5 * almohad_checker_size_w] @[0.5 + 2.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 + 0.5 * almohad_checker_size_w] @[0.5 + 2.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 - 1.5 * almohad_checker_size_w] @[0.5 + 2.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 - 3.5 * almohad_checker_size_w] @[0.5 + 2.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		# eighth
+		instance = { position = { @[0.5 + 3.5 * almohad_checker_size_w] @[0.5 + 3.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 + 1.5 * almohad_checker_size_w] @[0.5 + 3.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 - 0.5 * almohad_checker_size_w] @[0.5 + 3.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+		instance = { position = { @[0.5 - 2.5 * almohad_checker_size_w] @[0.5 + 3.5 * almohad_checker_size_h] } scale = { @almohad_checker_size_w @almohad_checker_size_h } }
+	}
 }
 
 ALN = { # Alania
@@ -1469,9 +1565,58 @@ ANR = { # Andorra
 	color1 = "yellow"
 	color2 = "red"
 	color3 = "blue_mid"
-	color4 = "black"
-	color5 = "white"
-	
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.25 } scale = { 1.0 0.5 } }
+	}
+	colored_emblem = {
+		texture = "ce_crozier_in_bend.dds"
+		color1 = color1
+		color2 = color1
+		instance = { position = { 0.51 0.25 } rotation = 5 scale = { -0.525 0.525 } }
+	}
+	colored_emblem = {
+		texture = "ce_mitre.dds"
+		color1 = color1
+		color2 = color1
+		color3 = "yellow_dark"
+		instance = { position = { 0.5 0.26 } scale = { 0.5 0.5 } }
+	}
+	colored_emblem = {
+		texture = "ce_cow_long.dds"
+		color1 = color2
+		color2 = color3
+		color3 = color1
+		instance = { position = { 0.245 0.64 } scale = { 0.35 0.35 } }
+		instance = { position = { 0.245 0.86 } scale = { 0.35 0.35 } }
+	}
+	colored_emblem = {
+		texture = "ce_pales_03.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.75 0.75 } scale = { 0.5 0.5 } }
+	}
+	colored_emblem = {
+		texture = "ce_divider_per_pale.dds"
+		color1 = "red_light"
+		instance = { position = { 0.5 0.75 } scale = { 1.0 0.5 } }
+	}
+	colored_emblem = {
+		texture = "ce_divider_per_pale.dds"
+		color1 = "red_light"
+		instance = { position = { 0.5 0.5 } rotation = 90 scale = { 0.6667 1.5 } }
+	}
+}
+
+ANR_quarterly = {
+	pattern = "pattern_solid.dds"
+	color1 = "yellow"
+	color2 = "red"
+	color3 = "blue_mid"
+
 	colored_emblem = {
 		texture = "ce_solid.dds"
 		color1 = color2
@@ -1504,12 +1649,17 @@ ANR = { # Andorra
 		color1 = color2
 		color2 = color2
 		instance = { position = { 0.75 0.25 } scale = { 0.5 0.5 } }
+	}
+	colored_emblem = {
+		texture = "ce_pales_04.dds"
+		color1 = color2
+		color2 = color2
 		instance = { position = { 0.25 0.75 } scale = { 0.5 0.5 } }
 	}
 	colored_emblem = {
 		texture = "ce_divider_quarterly.dds"
 		color1 = "red_light"
-	}		
+	}
 }
 
 ANS = { # Ansbach
@@ -1997,14 +2147,39 @@ ARM_kingdom = { # Armenia changing to a late composition adding crown & holding 
 
 ARR = { # Riga 14th c. bishopric
 	pattern = "pattern_solid.dds"
-	color1 = "white"
-	color2 = "black"
-
+	color1 = "red"
+	color2 = "yellow"
+	
 	colored_emblem = {
-		texture = "ce_baltic_star_auseklis.dds"
+		texture = "ce_crozier_in_bend.dds"
 		color1 = color2
 		color2 = color2
+		instance = { position = { 0.525 0.50 } scale = { -1.0 1.0 } }
 	}
+	colored_emblem = {
+		texture = "ce_cross_in_bend.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.475 0.50 } scale = { 1.0 1.0 } }
+	}	
+}
+ARR_TEU = { # Riga 14th c. bishopric - Teutonic Order tinctures
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "black"
+	
+	colored_emblem = {
+		texture = "ce_crozier_in_bend.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.525 0.50 } scale = { -1.0 1.0 } }
+	}
+	colored_emblem = {
+		texture = "ce_cross_in_bend.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.475 0.50 } scale = { 1.0 1.0 } }
+	}	
 }
 
 ARS_ancient = { # Artois - Ancient (attribution in medieval armorials)
@@ -2588,6 +2763,18 @@ AUX = { # Auxerre
 	}
 }
 
+AVI = { # Order of Avis / Aviz
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "green"
+
+	colored_emblem = {
+		texture = "ce_cross_fleury_shield.dds"
+		color1 = color2
+		color2 = color2
+	}
+}
+
 AVR = { # Avaria
 	pattern = "pattern_solid.dds"
 	color1 = "black"
@@ -2945,6 +3132,21 @@ BAN = { # Banten
 	}	
 }
 
+BANCO_DEL_GIRO = { # Venice - 15th/16th c. - In blue, the original venetian colour (no border or terrace)
+	pattern = "pattern_solid.dds"
+	color1 = "blue"
+	color2 = "yellow"
+	color3 = "white"
+	
+	colored_emblem = {
+		texture = "ce_venice_lion_st_mark.dds"
+		color1 = color2
+		color2 = color3	
+		color3 = color1
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.875 } }				
+	}		
+}
+
 BAR = { # Bar
 	pattern = "pattern_solid.dds"
 	color1 = "blue"
@@ -3069,18 +3271,29 @@ BBD = { # Brandenburg Bis.
 	}	
 }
 
-BBG = { # Gautarike
+BBG = { # Blankenburg
 	pattern = "pattern_solid.dds"
-
-	color1 = "blue_dark"
-	color2 = "white"
-	color3 = "white"
+	color1 = "white"
+	color2 = "black"
+	color3 = "red"
 
 	colored_emblem = {
-		texture = "ce_norse_triquetra.dds"
+		texture = "ce_divider_quarterly.dds"
+		color1 = color2
+	}
+	colored_emblem = {
+		texture = "ce_antler_in_pale.dds"
 		color1 = color2
 		color2 = color2
-		instance = { position = { 0.5 0.495 } scale = { 0.85 0.85 } }					
+		instance = { position = { 0.75 0.75 } scale = { 0.525 0.525 } }
+		instance = { position = { 0.25 0.25 } scale = { 0.525 0.525 } }
+	}
+	colored_emblem = {
+		texture = "ce_antler_in_pale.dds"
+		color1 = color3
+		color2 = color3
+		instance = { position = { 0.75 0.25 } scale = { 0.525 0.525 } }
+		instance = { position = { 0.25 0.75 } scale = { 0.525 0.525 } }	
 	}	
 }
 
@@ -3316,6 +3529,25 @@ BER_three_fleurs = { # Berry (modern)
     }
 }
 
+BERENBERG = {
+	pattern = "pattern_solid.dds"
+	color1 = "yellow"
+	color2 = "black"
+	color3 = "green"	
+
+	colored_emblem = {
+		texture = "ce_mount_03_in_base.dds"
+		color1 = color3
+		color2 = color3
+		instance = { position = { 0.5 0.65 } scale = { 0.9 0.9 } }
+	}
+
+	textured_emblem = {
+		texture = "te_coa_berenberg.dds"
+		instance = { position = { 0.51 0.475 } scale = { 0.9 0.9 } }
+	}					
+}
+
 BES = { # Beruas
 	pattern = "pattern_solid.dds"
 	color1 = "blue"
@@ -3416,6 +3648,18 @@ BGL = { # Baglana
 	pattern = "pattern_fringe.dds"
 	color1 = "purple"
 	color2 = "yellow"
+}
+
+BGM = { # Bergamo
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "yellow"
+
+	colored_emblem = {
+		texture = "ce_per_pale.dds"
+		color1 = color2
+		color2 = color1
+	}
 }
 
 BGN = { # Boulogne
@@ -5129,26 +5373,41 @@ BRG_Julich = { # Berg-Jülich (inversion of the design)
 
 BRI = { # Brittany
 	pattern = "pattern_solid.dds"
-	color1 = "black"
-	color2 = "yellow"
+	color1 = "white"
+	color2 = "black"
 
 	colored_emblem = {
-		texture = "ce_frame_circle.dds"
+		texture = "ce_ermine_spot.dds"
 		color1 = color2
 		color2 = color2
-		instance = { position = { 0.5 0.5 } scale = { 0.85 0.85 } }				
-	}		
-	colored_emblem = {
-		texture = "ce_frame_circle.dds"
-		color1 = color1
-		color2 = color1
-		instance = { position = { 0.5 0.5 } scale = { 0.80 0.80 } }				
-	}		
-	colored_emblem = {
-		texture = "ce_triskel_double_celtica.dds"
-		color1 = color2
-		color2 = color2
-		instance = { position = { 0.5 0.5 } scale = { 0.85 0.85 } } 
+		instance = { position = { 0.082 0.145 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.249 0.145 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.416 0.145 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.584 0.145 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.751 0.145 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.918 0.145 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.165 0.322 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.333 0.322 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.500 0.322 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.667 0.322 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.835 0.322 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.082 0.500 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.249 0.500 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.416 0.500 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.584 0.500 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.751 0.500 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.918 0.500 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.165 0.678 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.333 0.678 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.500 0.678 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.667 0.678 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.835 0.678 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.082 0.855 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.249 0.855 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.416 0.855 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.584 0.855 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.751 0.855 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.918 0.855 } scale = { 0.2 0.2 } }			
 	}
 }
 BRI_border_england = { # Bretagne-Richmond design
@@ -6560,6 +6819,138 @@ CAR = { # Carniola
 	}			
 }
 
+# Nominal Iberian kingdoms (titular claimants; cores held by conquerors in 1337)
+TOL = { # Toledo — royal crown Or on azure
+	pattern = "pattern_solid.dds"
+	color1 = "cyan"
+	color2 = "yellow"
+	colored_emblem = {
+		texture = "ce_crown_imperial.dds"
+		color1 = color2
+		color2 = color1
+		color3 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1 1 } }
+	}
+}
+ATU = { # Asturias — Cruz de la Victoria Or on azure
+	pattern = "pattern_solid.dds"
+	color1 = "blue"
+	color2 = "yellow"
+	color3 = "green"
+	color4 = "red"
+
+	colored_emblem = {
+		texture = "ce_cross_asturias.dds"
+		color1 = color2
+		color2 = color3
+		color3 = color4
+		instance = { position = { 0.5 0.5 } scale = { 0.8 0.8 } }
+	}
+}
+ATU_muslim = {
+	pattern = "pattern_solid.dds"
+	color1 = "blue"
+	color2 = "yellow"
+	color3 = "green"
+	color4 = "red"
+
+	colored_emblem = {
+		texture = "ce_crescent_star_05_rotated_02.dds"
+		color1 = color2
+		color2 = color3
+		color3 = color4
+		instance = { position = { 0.5 0.5 } scale = { 0.8 0.8 } }
+	}
+}
+ALV = { # Algarve — Christian and Moorish king heads quarterly
+	pattern = "pattern_quarterly_flag.dds"
+	color1 = "white"
+	color2 = "blue"
+	color3 = "yellow"
+	color4 = "black"
+	colored_emblem = {
+		texture = "ce_crown_head.dds"
+		color1 = color3
+		color2 = color3
+		instance = { position = { 0.25 0.25 } scale = { 0.4 0.4 } }
+		instance = { position = { 0.75 0.75 } scale = { 0.4 0.4 } }
+	}
+	colored_emblem = {
+		texture = "ce_moor_head_crowned.dds"
+		color1 = color4
+		color2 = color3
+		instance = { position = { 0.75 0.25 } scale = { 0.4 0.4 } }
+		instance = { position = { 0.25 0.75 } scale = { 0.4 0.4 } }
+	}
+}
+CRD = { # Cordoba — lion rampant gules crowned Or on argent, bordure of Castile-Leon
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "yellow"
+	colored_emblem = {
+		texture = "ce_lion_crowned_wide.dds"
+		color1 = color2
+		color2 = "red_secondary"
+		color3 = color3
+		instance = { position = { 0.5 0.5 } scale = { 0.6 0.6 } }
+	}
+	textured_emblem = {
+		texture = "te_border_cas.dds"
+	}
+}
+JAE = { # Jaen — quarterly Or and Gules, bordure of Castile-Leon
+	pattern = "pattern_quarterly_flag.dds"
+	color1 = "red"
+	color2 = "white"
+	textured_emblem = {
+		texture = "te_border_cas.dds"
+	}
+}
+SEV = { # Sevilla — enthroned king (approximated with te_king_on_throne)
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "yellow"
+	textured_emblem = {
+		texture = "te_king_on_throne_meath.dds"
+		instance = { position = { 0.3 0.5 } scale = { 0.7 0.7 } }
+	}
+	textured_emblem = {
+		texture = "te_border_cas.dds"
+	}
+}
+MUC = { # Murcia — barry Or and Gules (pre-1361; starting arms at 1337)
+	pattern = "pattern_solid.dds"
+	color1 = "yellow"
+	color2 = "red"
+	colored_emblem = {
+		texture = "ce_tricolor_stripes_horizontal_05.dds"
+		color1 = color2
+		color2 = color1
+		color3 = color1
+	}
+
+	
+}
+MUC_crowns = { # Murcia — six crowns Or on gules, bordure of Castile-Leon (post-1361)
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "yellow"
+	colored_emblem = {
+		texture = "ce_crown.dds"
+		color1 = color2
+		instance = { position = { 0.4 0.33 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.6 0.33 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.4 0.5 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.6 0.5 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.4 0.67 } scale = { 0.2 0.2 } }
+		instance = { position = { 0.6 0.67 } scale = { 0.2 0.2 } }
+	}
+	textured_emblem = {
+		texture = "te_border_castile_leon.dds"
+	}
+}
+
 CAS = { # Castile
 	pattern = "pattern_solid.dds"
 	color1 = "red"
@@ -6722,6 +7113,28 @@ CAS_republic_revolutionary = { # the merchant flag
 		color2 = color2
 		instance = { position = { 0.5 0.26 } scale = { 1.0 0.22 } }
 		instance = { position = { 0.5 0.74 } scale = { 1.0 0.22 } }
+	}
+}
+CAS_muslim = {
+	pattern = "pattern_solid.dds"
+	color1 = "green"
+	color2 = "yellow"
+	color3 = "red"
+	color4 = "yellow"
+
+	colored_emblem = {
+		texture = "ce_mena_polygon_polylobed_frame.dds"
+		color1 = color3
+		color2 = color4
+		color3 = color3
+	}
+
+	colored_emblem = {
+		texture = "ce_castle_short.dds"
+		color1 = color2
+		color2 = color3
+		color3 = color3
+		instance = { position = { 0.5 0.5 } scale = { 0.6 0.6 } }
 	}
 }
 
@@ -7740,40 +8153,48 @@ CHI_Ming_dragon = { # China - Dragon chasing the flaming pearl
 	}		
 }
 
-CHL = { # Kujawia
-	pattern = "pattern_vertical_split_01.dds"
-	color1 = "yellow_dark"
+CHL = { # Kulm - Medieval Bishopric
+	pattern = "pattern_solid.dds"
+	color1 = "white"
 	color2 = "red"
-	color3 = "black"
-	color4 = "yellow"
 	
 	colored_emblem = {
-		texture = "ce_solid.dds"
-		color1 = color1
-		color2 = color1	
-	}	
-	colored_emblem = {
-		texture = "ce_lion_and_eagle_per_pale.dds"
+		texture = "ce_fess.dds"
 		color1 = color2
-		color2 = "white"
-		color3 = "white"
-		instance = { position = { 0.5 0.525 } scale = { -0.95 0.95 } }		
-		mask = { 1 }		
+		color2 = color2
+	}			
+}
+CHL_TEU = { # Kulm - Order
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	
+	colored_emblem = {
+		texture = "ce_crozier_in_bend.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.525 0.50 } scale = { -1.0 1.0 } }
 	}
 	colored_emblem = {
-		texture = "ce_lion_and_eagle_per_pale.dds"
-		color1 = color3
-		color2 = color3
-		color3 = white
-		instance = { position = { 0.5 0.525 } scale = { -0.95 0.95 } }			
-		mask = { 2 }			
+		texture = "ce_sword_in_bend_long.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.465 0.49 } scale = { -0.98 -0.98 } }
 	}		
+}
+CHL_VVD = { # Chelmno - Voivodeship
+	pattern = "pattern_solid.dds"
+	color1 = hsv360 	{	358 	85	60	}
+	color2 = "black"
+	color3 = "yellow"
+	color4 = "white"
+
 	colored_emblem = {
-		texture = "ce_crown_head_bold_wide_simple.dds"
-		color1 = "white"	
-		color2 = "white"
-		color3 = "black_secondary"
-		instance = { position = { 0.505 0.105 } scale = { 0.20 0.18 } }						
+		texture = "ce_eagle_chelmno.dds"
+		color1 = color2
+		color2 = color3
+		color3 = color4
+		instance = { position = { 0.5 0.5 } scale = { 0.98 0.98 } }				
 	}		
 }
 
@@ -7878,6 +8299,29 @@ CHR = { # Chernigov
 		color1 = color2
 		color2 = hsv360 	{	42	80	80	}	
 		color3 = color1
+	}
+}
+
+CHV = { # Chiavenna
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	color4 = "yellow"
+
+	colored_emblem = {
+		texture = "ce_keys_saltire.dds"
+		color1 = color2
+		color2 = color1
+		instance = { position = { 0.5 0.6 } scale = { 0.9 0.8 } }
+	}
+	
+	colored_emblem = {
+		texture = "ce_eagle_crowned_shield.dds"
+		color1 = color3
+		color2 = color3
+		color3 = color4
+		instance = { position = { 0.5 0.3 } scale = { 0.8 0.7 } }
 	}
 }
 
@@ -9405,8 +9849,55 @@ CSA = { # Casma
 	colored_emblem = {
 		texture = "ce_border_thin_andean.dds"
 		color1 = color2
-		color2 = color1		
-	}		
+		color2 = color1
+	}
+}
+
+CSH = { # Shun
+	pattern = "pattern_solid.dds"
+	color1 = hsv360 	{	130	70	40	}
+	color2 = hsv360 	{	45	85	88	}
+	color3 = "black_secondary"
+
+	colored_emblem = {
+		texture = "ce_frame_circle.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.65 0.65 } }
+	}
+	colored_emblem = {
+		texture = "ce_frame_circle.dds"
+		color1 = color3
+		color2 = color3
+		instance = { position = { 0.5 0.5 } scale = { 0.60 0.60 } }
+	}
+	colored_emblem = {
+		texture = "ce_chinese_shun_character.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.44 0.46 } }
+	}
+	colored_emblem = {
+		texture = "ce_border_of_3_thin_line_inner.dds"
+		color1 = color2
+		color2 = color1
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+	}
+}
+CSH_dragon = { # Shun - Imperial
+	pattern = "pattern_solid.dds"
+	color1 = hsv360 	{	130	70	40	}
+	color2 = hsv360 	{	45	85	88	}
+
+	colored_emblem = {
+		texture = "ce_border_thin_line_inner.dds"
+		color1 = color1
+		color2 = color2
+	}
+	textured_emblem = {
+		texture = "te_dragon_flaming_pearl_clouds_red_gold_variant.dds"
+		instance = { position = { 0.5 0.5 } scale = { 0.85 0.8 } }
+	}
 }
 
 CSI = { # Li Siqi
@@ -9991,6 +10482,19 @@ CZK = { # Czersk
 		color2 = color3
 		color3 = color1	
 		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+	}	
+}
+CZK_teutonic = { # Czersk - Variant
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+
+	colored_emblem = {
+		texture = "ce_wyvern_wide.dds"
+		color1 = color2
+		color2 = color2
+		color3 = color1	
+		instance = { position = { 0.505 0.505 } scale = { 1.0 1.0 } }
 	}	
 }
 
@@ -10939,7 +11443,7 @@ DOM = { # Dompu
 	}				
 }
 
-DPH = { # Orkhoymz
+DPH = { # Diepholz
 	pattern = "pattern_solid.dds"
 	color1 = "blue"
 	color2 = "yellow"
@@ -11539,34 +12043,51 @@ ENG_yorkist_sun = { # Edward IV's sun banner
 }
 ENG_yorkist_boar = { # Yorkist banner with Boar badge
 	pattern = "pattern_solid.dds"
-	color1 = "green_pine"
+	color1 = "blue"
 	color2 = "red"
 	color3 = "white"
 	color4 = "yellow"
 
-
+	colored_emblem = {
+		texture = "ce_per_fess.dds"
+		color1 = color1
+		color2 = color2
+	}
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color3
+		color2 = color3
+		instance = { position = { 0.15 0.5 } scale = { 0.3 1.0 } }
+	}
 	colored_emblem = {
 		texture = "ce_sun_radiant_persia_random.dds"
 		color1 = color4
 		color2 = color4
 		color3 = "yellow_mid"
-		instance = { position = { 0.2 0.15 } scale = { 0.30 0.30 } }
-		instance = { position = { 0.2 0.85 } scale = { 0.30 0.30 } }
+		instance = { position = { 0.4 0.15 } scale = { 0.30 0.30 } }
+		instance = { position = { 0.4 0.85 } scale = { 0.30 0.30 } }
 	}
 	colored_emblem = {
 		texture = "ce_rose_simple.dds"
 		color1 = white
 		color2 = green
 		color3 = yellow
-		instance = { position = { 0.2 0.15 } scale = { 0.225 -0.225 } }
-		instance = { position = { 0.2 0.85 } scale = { 0.225 -0.225 } }
+		instance = { position = { 0.4 0.15 } scale = { 0.225 -0.225 } }
+		instance = { position = { 0.4 0.85 } scale = { 0.225 -0.225 } }
+	}
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.15 0.5 } scale = { 0.1 1.0 } }
+		instance = { position = { 0.15 0.5 } scale = { 0.3 0.15 } }
 	}
 	colored_emblem = {
 		texture = "ce_boar_passant_mane.dds"
-		color1 = color4
-		color2 = "black"
+		color1 = color3
+		color2 = color4
 		color3 = "red_light"
-		instance = { position = { 0.5 0.505 } scale = { 1.0 1.0 } }
+		instance = { position = { 0.66 0.505 } scale = { 1.0 1.0 } }
 	}
 	colored_emblem = {
 		texture = "ce_divider_per_pale.dds"
@@ -12832,14 +13353,14 @@ FOI = { # Foix
 
 FRE = { # Freising
 	pattern = "pattern_solid.dds"
-	color1 = "green"
+	color1 = "white"
 	color2 = "black"
 	color3 = "yellow"
-	color4 = "white"
+	color4 = "grey"
 
 	colored_emblem = {
 		texture = "ce_moor_head_crowned.dds"
-		color1 = color4
+		color1 = color2
 		color2 = color3
 		color3 = hsv360 	{	0		0		80	} 
 	}
@@ -14790,7 +15311,7 @@ GRE = { # Greece
 	}	
 }
 
-GRF = { # Douleby
+GRF = { # Grafenau
 	pattern = "pattern_solid.dds"
 	color1 = "blue"
 	color2 = "white"
@@ -14825,6 +15346,19 @@ GRG = { # Gurgan
 		color2 = color2
 		instance = { position = { 0.275 0.62 } scale = { 0.55 0.55 } }
 	}
+}
+
+GRIMALDI = {
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+
+	colored_emblem = {
+		texture = "ce_lozengy.dds"
+		color1 = color1
+		color2 = color2		
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }			
+	}						
 }
 
 GRK = { # Gurk
@@ -15595,6 +16129,28 @@ HAM = { # Hamburg
 	}	
 }
 
+HAMBURGER_BANK = {
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "grey"
+
+	colored_emblem = {
+		texture = "ce_castle_hamburg.dds"
+		color1 = color2
+		color2 = color1
+		color3 = color1
+		instance = { position = { 0.5 0.51 } scale = { 0.9 0.9 } }		
+	}
+	colored_emblem = {
+		texture = "ce_star_06.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.342 0.17 } scale = { 0.3 0.3 } }		
+		instance = { position = { 0.658 0.17 } scale = { 0.3 0.3 } }				
+	}	
+}
+
 HAN = { # Hannover - Niedersachsen, similar to Westphalia
 	pattern = "pattern_solid.dds"
 	color1 = "red"
@@ -16311,10 +16867,10 @@ HMD = { # Hamidids
 	}	
 }
 
-HNA = { # Aivnaheim
+HNA = { # Hanau
 	pattern = "pattern_solid.dds"
-	color1 = "white"
-	color2 = "blue"
+	color1 = "yellow"
+	color2 = "red"
 	
 	colored_emblem = {
 		texture = "ce_chevrons_03.dds"
@@ -16550,8 +17106,8 @@ HOX = { # Corvey
 
 HOY = { # Hoya
 	pattern = "pattern_solid.dds"
-	color1 = "black"
-	color2 = "red_light"
+	color1 = "yellow"
+	color2 = "black"
 	color3 = "red"
 
 	colored_emblem = {
@@ -16564,15 +17120,46 @@ HOY = { # Hoya
 
 HPL = { # Holstein-Plon
 	pattern = "pattern_solid.dds"
-	color1 = "purple_mid"
-	color2 = "white"
-	color3 = "white"
+	color1 = "white"
+	color2 = "red"
 
 	colored_emblem = {
-		texture = "ce_norse_raven_flag.dds"
+		texture = "ce_border_nettle_leaf.dds"
 		color1 = color2
 		color2 = color2
-		instance = { position = { 0.5 0.495 } scale = { 0.85 0.85 } }					
+	}
+	colored_emblem = {
+		texture = "ce_escutcheon_charge.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.515 } scale = { 0.5 0.5 } }		
+	}	
+}
+HPL_wagria = { # Wagria - Traditional tinctures
+	pattern = "pattern_solid.dds"
+	color1 = "yellow"
+	color2 = "blue"
+	color3 = "white_secondary"
+
+	colored_emblem = {
+		texture = "ce_bull_head_ringed.dds"
+		color1 = color2
+		color2 = color2
+		color3 = color3
+	}
+}
+HPL_oldenburg = { # Wagria - Oldenburg tinctures
+	pattern = "pattern_solid.dds"
+	color1 = hsv360 	{	358 	70	58	}
+	color2 = "black"
+	color3 = "white_secondary"
+	color4 = "yellow"
+
+	colored_emblem = {
+		texture = "ce_bull_head_ringed.dds"
+		color1 = color2
+		color2 = color4
+		color3 = color3
 	}
 }
 
@@ -18205,7 +18792,7 @@ INJ = { # Injuids
 	}
 }
 
-INO = { # Goplania
+INO = { # Inowroclaw
 	pattern = "pattern_vertical_split_01.dds"
 	color1 = "white"
 	color2 = "red"
@@ -18239,6 +18826,35 @@ INO = { # Goplania
 		color2 = hsv360 	{	42	70	85	}
 		color3 = "black_secondary"
 		instance = { position = { 0.505 0.105 } scale = { 0.20 0.18 } }						
+	}		
+}
+INO_TEU = { # Inowroclaw - Teutonic Order (plausible, imperial eagle, no crown)
+	pattern = "pattern_vertical_split_01.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "black"
+	color4 = "yellow"
+	
+	colored_emblem = {
+		texture = "ce_per_pale.dds"
+		color1 = color4
+		color2 = color1				
+	}	
+	colored_emblem = {
+		texture = "ce_lion_and_eagle_per_pale.dds"
+		color1 = color3
+		color2 = "red_secondary"
+		color3 = "white"
+		instance = { position = { 0.5 0.5 } scale = { -1.0 1.0 } }		
+		mask = { 1 }		
+	}
+	colored_emblem = {
+		texture = "ce_lion_and_eagle_per_pale.dds"
+		color1 = color3
+		color2 = color3
+		color3 = white
+		instance = { position = { 0.5 0.5 } scale = { -1.0 1.0 } }			
+		mask = { 2 }			
 	}		
 }
 
@@ -19374,6 +19990,20 @@ KAB = { # Kaabu
 	}
 }
 
+KAH = { # Kel Adagh — indigo tagelmust + white crescent (Islamic trade city Takedda identity)
+	pattern = "pattern_solid.dds"
+	color1 = hsv360 { 245 65 42 }
+	color2 = "white"
+
+	colored_emblem = {
+		texture = "ce_crescent.dds"
+		color1 = color2
+		color2 = color2
+		color3 = color1
+		instance = { position = { 0.5 0.5 } scale = { 0.8 0.8 } }
+	}
+}
+
 KAI = { # Kaitag
 	pattern = "pattern_solid.dds"
 	color1 = "yellow"
@@ -19739,6 +20369,34 @@ KGR = { # Kangra
 		color2 = color2
 		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }							
 	}		
+}
+
+IWL = { # Iwellemmeden — indigo tagelmust + white crescent-star (Niger River Islamic identity)
+	pattern = "pattern_solid.dds"
+	color1 = hsv360 { 245 65 42 }
+	color2 = "white"
+
+	colored_emblem = {
+		texture = "ce_crescent_star_06_mena.dds"
+		color1 = color2
+		color2 = color2
+		color3 = color1
+		instance = { position = { 0.5 0.5 } scale = { 0.8 0.8 } }
+	}
+}
+
+KGS = { # Kel Gres — indigo tagelmust + yellow Agadez cross (documented Kel Gres symbol)
+	pattern = "pattern_solid.dds"
+	color1 = hsv360 { 245 65 42 }
+	color2 = "yellow"
+
+	colored_emblem = {
+		texture = "ce_tuareg_cross_agadez.dds"
+		color1 = color2
+		color2 = color2
+		color3 = color1
+		instance = { position = { 0.5 0.5 } scale = { 0.8 0.8 } }
+	}
 }
 
 KHD = { # Khoids Oirats
@@ -20443,7 +21101,7 @@ KMG = { # Khamag
 	}
 }
 
-KMM = { # Słowińcy
+KMM = { # Cammin - Cross variant otherwise the same as both Trier & Genoa - So called Kamminer Kreuz is a misattribution (Tzamplakon szlachta)
 	pattern = "pattern_solid.dds"
 	color1 = "white"
 	color2 = "red"
@@ -21254,20 +21912,42 @@ KUK = { # Kuku
 } 
 
 KUR = { # Kurland (Duchy)
-	pattern = "pattern_solid.dds"
-	color1 = "blue"
+	pattern = "pattern_quarterly_flag.dds"
+	color1 = "white"
 	color2 = "blue"
 	color3 = "red"
 	color4 = "yellow"
 	
+	colored_emblem = {
+		texture = "ce_lion_crowned_wide.dds"
+		color1 = color3
+		color2 = color3
+		color3 = color4
+		instance = { position = { 0.25 0.25 } scale = { -0.5 0.5 } }
+		instance = { position = { 0.75 0.75 } scale = { 0.5 0.5 } }
+	}
 
 	colored_emblem = {
 		texture = "ce_stag.dds"
 		color1 = color4
 		color2 = color4
 		color3 = color2
-		instance = { position = { 0.7 0.5 } scale = { 0.78 0.75 } }
-		instance = { position = { 0.3 0.5 } scale = { -0.78 0.75 } }
+		instance = { position = { 0.75 0.255 } scale = { 0.58 0.55 } }
+		instance = { position = { 0.25 0.755 } scale = { -0.58 0.55 } }
+	}
+}
+
+KUR = { # Kurland (Bishopric)
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	
+	colored_emblem = {
+		texture = "ce_crozier_in_bend.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.475 0.50 } scale = { 1.0 1.0 } }
+		instance = { position = { 0.525 0.50 } scale = { -1.0 1.0 } }
 	}
 }
 
@@ -21513,15 +22193,24 @@ LAM = { # Lamu
 
 LAN = { # Lancaster
 	pattern = "pattern_solid.dds"
-	color1 = "green"
+	color1 = "red"
 	color2 = "yellow"
 	color3 = "blue_light"
 	color4 = "blue_secondary"
 	
+	colored_emblem = {
+		texture = "ce_lion_passant_guardant_long_thin.dds"
+		color1 = color2
+		color2 = color3
+		color3 = color1
+		instance = { position = { 0.5 0.20 } scale = { 1.0 0.95 } }
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.95 } }
+		instance = { position = { 0.5 0.80 } scale = { 1.0 0.95 } }
+	}
 	colored_emblem = { # Label fleurdelise
 		texture = "ce_solid.dds"
-		color1 = "blue_light"
-		color2 = "blue_light"
+		color1 = "blue_dark"
+		color2 = "blue_dark"
 		instance = { position = { 0.5 0.275 }  scale = { 1.0 0.075 } }
 		instance = { position = { 0.210 0.485 }  scale = { 0.125 0.465 } }		
 		instance = { position = { 0.500 0.485 }  scale = { 0.125 0.465 } }	
@@ -21891,6 +22580,30 @@ LCZ = { # Leczyca
 		instance = { position = { 0.5 0.105 } scale = { 0.20 0.18 } }					
 	}		
 }
+LCZ_TEU = { # Leczyca - Teutonic Order (plausible, imperial eagle, no crown)
+	pattern = "pattern_vertical_split_01.dds"
+	color1 = "white"
+	color2 = "yellow"
+	color3 = "black"
+	color4 = "red"
+		
+	colored_emblem = {
+		texture = "ce_lion_and_eagle_per_pale.dds"
+		color1 = color4
+		color2 = "yellow_mid"
+		color3 = color1
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }		
+		mask = { 1 }		
+	}
+	colored_emblem = {
+		texture = "ce_lion_and_eagle_per_pale.dds"
+		color1 = color3
+		color2 = "red_secondary"
+		color3 = color1
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }			
+		mask = { 2 }			
+	}		
+}
 
 LDA = { # Landau - Modern variant otherwise the same as Lichtenberg (Moha/Dagsburg lion)
 	pattern = "pattern_solid.dds"
@@ -21924,6 +22637,18 @@ LDB = { # Landsberg
 		color1 = color2
 		color2 = color2
 		instance = { position = { 0.5 0.5 }  scale = { 1.0 1.0 } }			
+	}
+}
+
+LDI = { # Lodi
+	pattern = "pattern_solid.dds"
+	color1 = "yellow"
+	color2 = "red"
+
+	colored_emblem = {
+		texture = "ce_cross.dds"
+		color1 = color2
+		color2 = color2
 	}
 }
 
@@ -23095,7 +23820,21 @@ LUX_emperor = { # Luxembourg - Imperial eagle & escutcheon variant
 	}
 }
 
-LVA = { # Baltic formable
+LVA = { # Livonia
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "yellow"
+
+	colored_emblem = {
+		texture = "ce_griffin_holding_sword_wide.dds"
+		color1 = color2
+		color2 = color3	
+		color3 = color2
+	}	
+}
+
+LVA_pagan = { # Baltic formable
 	pattern = "pattern_solid.dds"
 	color1 = "white"
 	color2 = "black"
@@ -23634,7 +24373,7 @@ MCI = { # Muchi
 	}	
 }
 
-MCM = { # Mileach
+MCM = { # Munster
 	pattern = "pattern_solid.dds"
 	color1 = "white"
 	color2 = "red"
@@ -24982,6 +25721,21 @@ MLO_cross = { # Milan - Civic flag
 		color2 = color2		
 	}		
 }
+MLO_cross_ambrosian = { # Milan - Civic flag
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+
+	colored_emblem = {
+		texture = "ce_cross.dds"
+		color1 = color2
+		color2 = color2		
+	}		
+
+	textured_emblem = {
+		texture = "te_mlo_ambrosian_republic.dds"		
+	}
+}
 
 MLN = { # Malinalco
 	pattern = "pattern_solid.dds"
@@ -25508,13 +26262,13 @@ MOR = { # Morocco
 		texture = "ce_border_orle_thin.dds"
 		color1 = color2
 		color2 = color2
-	}	
+	}
 	colored_emblem = {
 		texture = "ce_star_08_rub_el_hizb.dds"
 		color1 = color2
 		color2 = color2
 		instance = { scale = { 0.85 0.85 } }
-	}	
+	}
 }
 
 MOS = { # Muscovy
@@ -27463,7 +28217,7 @@ NEK = { # Nekok Yaotl
 	}		
 }
 
-NEL = { # Ulddamar
+NEL = { # Nellenburg
 	pattern = "pattern_solid.dds"
 	color1 = "yellow"
 	color2 = "blue"
@@ -28291,25 +29045,14 @@ NRI = { # Nri
 	}
 } 
 
-NRK = { # Yotvingia
+NRK = { # Novogrudok
 	pattern = "pattern_solid.dds"
-	color1 = "black"
-	color2 = "blue_light"
-	color3 = "white"
+	color1 = "red"
+	color2 = "black"
 
-	colored_emblem = {
-		texture = "ce_solid.dds"
-		color1 = color2
-		color2 = color2	
-		instance = { position = { 0.5 0.175 } scale = { 1.0 0.05 } }			
-		instance = { position = { 0.5 0.825 } scale = { 1.0 0.05 } }			
-	}
-	colored_emblem = {
-		texture = "ce_sun_face_chamba.dds"
-		color1 = color3
-		color2 = color3
-		color3 = color3
-		instance = { position = { 0.5 0.5 } scale = { 0.55 0.55 } }				
+	textured_emblem = {
+		texture = "te_novogrudok_archangel.dds"
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }				
 	}
 }
 
@@ -28868,6 +29611,18 @@ NUT = { # Nutabes
 	}		
 }
 
+NVA = { # Novara
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+
+	colored_emblem = {
+		texture = "ce_cross_thin.dds"
+		color1 = color2
+		color2 = color2
+	}
+}
+
 NVK = { # Nivkh
 	pattern = "pattern_solid.dds"
 	color1 = hsv360 	{	230	45	45	} 
@@ -28894,10 +29649,52 @@ NVS = { # Novgorod-Seversk
 	}	
 }
 
-NWG = { # Kaszuby
-	pattern = "pattern_horizontal_split_01.dds"
-	color1 = "black"
-	color2 = "yellow"
+NWG = { # Naugard - Added fleurs de lis from civic arms otherwise the same as Everstein
+	pattern = "pattern_solid.dds"
+	color1 = "blue"
+	color2 = "white"
+	color3 = "red_secondary"
+	color4 = "yellow"
+
+	colored_emblem = {
+		texture = "ce_fleur_de_lis.dds"
+		color1 = color4
+		color2 = color4
+		instance = { position = { 0.10 0.00 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.30 0.00 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.50 0.00 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.70 0.00 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.90 0.00 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.00 0.20 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.20 0.20 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.80 0.20 } scale = { 0.175 0.20 } }
+		instance = { position = { 1.00 0.20 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.10 0.40 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.30 0.40 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.90 0.40 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.00 0.60 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.20 0.60 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.40 0.60 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.80 0.60 } scale = { 0.175 0.20 } }
+		instance = { position = { 1.00 0.60 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.10 0.80 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.30 0.80 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.50 0.80 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.90 0.80 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.00 1.00 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.20 1.00 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.40 1.00 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.60 1.00 } scale = { 0.175 0.20 } }
+		instance = { position = { 0.80 1.00 } scale = { 0.175 0.20 } }
+		instance = { position = { 1.00 1.00 } scale = { 0.175 0.20 } }
+	}
+	colored_emblem = {
+		texture = "ce_lion_crowned_wide.dds"
+		color1 = color2
+		color2 = color3
+		color3 = color4
+		instance = { position = { 0.5 0.51 } scale = { 1.0 1.0 } }		
+	}
 }
 
 NWU = { # Niuwu
@@ -29134,6 +29931,19 @@ OBW = { # Obwalden
 		instance = { position = { 0.5 0.5 } scale = { 1.0 -1.0 } }	
 		mask = { 2 }		
 	}	
+}
+
+OCC = { # Occitania
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "yellow"
+
+	colored_emblem = {
+		texture = "ce_cross_toulouse.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }
+	}
 }
 
 ODO = { # Odoli
@@ -29449,7 +30259,7 @@ OPL = { # Opole
 	}	
 }
 
-OPV = { # Głubczyca
+OPV = { # Opava
 	pattern = "pattern_solid.dds"
 	color1 = "white"
 	color2 = "red"
@@ -30085,6 +30895,28 @@ PAL_emperor = { # Palatinate - Imperial eagle & escutcheon variant
 	}
 }
 
+PALLAVICINO_BANK = {
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "yellow"
+	color4 = "black"
+	
+	colored_emblem = {
+		texture = "ce_checky_9_pts_chief.dds"
+		color1 = color1
+		color2 = color2	
+		color3 = color3
+	}
+	colored_emblem = {
+		texture = "ce_eagle_wide_chief.dds"
+		color1 = color4
+		color2 = color4
+		color3 = "red_mid"
+		instance = { position = { 0.5 0.169 } scale = { 0.44 0.38 } }		
+	}	
+}
+
 PAM = { # Pame/Xi'oi (Irapuato/Jiricuato)
 	pattern = "pattern_solid.dds"
 	color1 = hsv360 	{	108		45		35	} 
@@ -30350,6 +31182,19 @@ PCO = { # Parinacocha
 		texture = "te_hurin_hanan.dds"
 		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }				
 	}		
+}
+
+PCZ = { # Piacenza
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		instance = { position = { 0.50 0.50 } scale = { 0.5 0.5 } }	
+	}
 }
 
 PDB = { # Paderborn
@@ -31034,6 +31879,27 @@ PLK = { # Plock
 		instance = { position = { 0.5 0.46 } scale = { 0.25 0.3 } }					
 	}	
 }
+PLK_TEU = { # Plock - Teutonic Order (plausible, only field Argent rather than Or)
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "black"
+	color3 = "yellow_mid"
+	color4 = hsv360 	{	42	75	95	}	
+	
+	colored_emblem = {
+		texture = "ce_eagle_wide.dds"
+		color1 = color2
+		color2 = color3
+		color3 = "white"
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }				
+	}	
+	colored_emblem = {
+		texture = "ce_letter_p_bold.dds"
+		color1 = color4
+		color2 = color4
+		instance = { position = { 0.5 0.46 } scale = { 0.25 0.3 } }					
+	}	
+}
 
 PLN = { # Plauen
 	pattern = "pattern_solid.dds"
@@ -31146,6 +32012,21 @@ PMS = { # Pomesania - Dlugosz attribution
 		color2 = color3
 		color3 = color1
 		instance = { position = { 0.49 0.505 } scale = { 0.95 0.95 } }			
+	}
+}
+PMS_TEU = { # Pomesania/Marienwerder - Arms used by bishops 14th c.
+	pattern = "pattern_solid.dds"
+	color1 = "yellow"
+	color2 = "black"
+	color3 = "red_mid"
+	color4 = "white"
+
+	colored_emblem = {
+		texture = "ce_eagle_rising.dds"
+		color1 = color2
+		color2 = color3
+		color3 = color4
+		instance = { position = { 0.5 0.505 } scale = { 1.05 1.05 } }			
 	}
 }
 
@@ -31349,7 +32230,38 @@ POK = { # Polotsk - Voivodeship early
 		instance = { position = { 0.5 0.52 } scale = { 1.10 1.10 } }				
 	}
 }
+POK_lithuanian = { # Polotsk
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "black"
+	color3 = "yellow"
+	color4 = "red"
 
+	textured_emblem = {
+		texture = "te_knight_polotsk.dds"
+		instance = { position = { 0.51 0.5 } scale = { 1.05 1.05 } }
+	}
+	textured_emblem = {
+		texture = "te_knight_shield_overlay_gediminas.dds"
+		instance = { position = { 0.51 0.5 } scale = { 1.05 1.05 } }
+	}
+}
+POK_jagiellon = { # Jagiellon shield variant
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "black"
+	color3 = "yellow"
+	color4 = "red"
+
+	textured_emblem = {
+		texture = "te_knight_polotsk.dds"
+		instance = { position = { 0.51 0.5 } scale = { 1.05 1.05 } }
+	}
+	textured_emblem = {
+		texture = "te_knight_shield_overlay_jogaila.dds"
+		instance = { position = { 0.51 0.5 } scale = { 1.05 1.05 } }
+	}
+}
 
 POL = { # Poland
 	pattern = "pattern_solid.dds"
@@ -31396,6 +32308,30 @@ POM = { # Pomerania
 		color2 = color3
 		color3 = color3
 		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }			
+	}
+}
+
+
+
+PON = { # Pontus
+	pattern = "pattern_solid.dds"
+	color1 = "yellow"
+	color2 = "black"
+
+	colored_emblem = {
+		texture = "ce_frame_circle_border.dds"
+		color1 = color1
+		color2 = color2 
+		color3 = color2
+		instance = { position = { 0.5 0.5 } scale = { 0.9 0.9 } }
+	}
+
+	colored_emblem = {
+		texture = "ce_eagle_shield.dds"
+		color1 = color2
+		color2 = color2 
+		color3 = color2
+		instance = { position = { 0.5 0.52 } scale = { 0.87 0.87 } }
 	}
 }
 
@@ -31452,21 +32388,48 @@ POR = { # Portugal - 14th c. design
 		color1 = color4
 		color2 = "blue_mid"
 		color3 = color3
-		instance = { position = { 0.05 0.075 } scale = { 0.16 0.15 } }			
-		instance = { position = { 0.275 0.075 } scale = { 0.16 0.15 } }				
-		instance = { position = { 0.50 0.075 } scale = { 0.16 0.15 } }			
-		instance = { position = { 0.725 0.075 } scale = { 0.16 0.15 } }				
-		instance = { position = { 0.95 0.075 } scale = { 0.16 0.15 } }		
-		instance = { position = { 0.05 0.35 } scale = { 0.16 0.15 } }			
-		instance = { position = { 0.95 0.35 } scale = { 0.16 0.15 } }		
-		instance = { position = { 0.05 0.65 } scale = { 0.16 0.15 } }			
-		instance = { position = { 0.95 0.65 } scale = { 0.16 0.15 } }						
-		instance = { position = { 0.05 0.925 } scale = { 0.16 0.15 } }			
-		instance = { position = { 0.275 0.925 } scale = { 0.16 0.15 } }				
-		instance = { position = { 0.50 0.925 } scale = { 0.16 0.15 } }		
-		instance = { position = { 0.725 0.925 } scale = { 0.16 0.15 } }				
-		instance = { position = { 0.95 0.925 } scale = { 0.16 0.15 } }			
+		instance = { position = { 0.05 0.075 } scale = { 0.16 0.15 } }
+		instance = { position = { 0.50 0.075 } scale = { 0.16 0.15 } }
+		instance = { position = { 0.95 0.075 } scale = { 0.16 0.15 } }
+		instance = { position = { 0.05 0.5 } scale = { 0.16 0.15 } }
+		instance = { position = { 0.95 0.5 } scale = { 0.16 0.15 } }
+		instance = { position = { 0.05 0.925 } scale = { 0.16 0.15 } }
+		instance = { position = { 0.95 0.925 } scale = { 0.16 0.15 } }
 	}	
+}
+POR_muslim = {
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "blue"
+	color4 = "yellow"
+	color5 = "green"
+
+	colored_emblem = {
+		texture = "ce_border.dds"
+		color1 = color2
+		color2 = color2
+	}
+	colored_emblem = {
+		texture = "ce_crescent_decrescent_stars_03_variant.dds"
+		color1 = color3
+		color2 = color3
+		color3 = color1
+		instance = { position = { 0.5 0.5 } scale = { 0.75 0.75 } }
+	}
+	colored_emblem = {
+		texture = "ce_castle_short.dds"
+		color1 = color4
+		color2 = "blue_mid"
+		color3 = color3
+		instance = { position = { 0.05 0.075 } scale = { 0.16 0.15 } }
+		instance = { position = { 0.50 0.075 } scale = { 0.16 0.15 } }
+		instance = { position = { 0.95 0.075 } scale = { 0.16 0.15 } }
+		instance = { position = { 0.05 0.5 } scale = { 0.16 0.15 } }
+		instance = { position = { 0.95 0.5 } scale = { 0.16 0.15 } }
+		instance = { position = { 0.05 0.925 } scale = { 0.16 0.15 } }
+		instance = { position = { 0.95 0.925 } scale = { 0.16 0.15 } }
+	}
 }
 POR_renaissance = { # Portugal - Avis early - Late 14th c. design (fleurs de lis in border)
 	pattern = "pattern_solid.dds"
@@ -31486,10 +32449,10 @@ POR_renaissance = { # Portugal - Avis early - Late 14th c. design (fleurs de lis
 		color1 = color5
 		color2 = color5
 		color3 = color1
-		instance = { position = { 0.5 0.095 } scale = { 0.24 0.24 }  }
-		instance = { position = { 0.065 0.5 } rotation = -90 scale = { 0.16 0.36 }  }
-		instance = { position = { 0.5 0.905 } scale = { 0.24 -0.24 }  }					
-		instance = { position = { 0.935 0.5 } rotation = 90 scale = { 0.16 0.36 }  }		
+		instance = { position = { 0.065 0.275 } rotation = -90 scale = { 0.16 0.36 } }
+		instance = { position = { 0.065 0.725 } rotation = -90 scale = { 0.16 0.36 } }
+		instance = { position = { 0.935 0.275 } rotation = 90 scale = { 0.16 0.36 } }
+		instance = { position = { 0.935 0.725 } rotation = 90 scale = { 0.16 0.36 } }
 	}		
 	colored_emblem = {
 		texture = "ce_solid.dds"
@@ -31509,21 +32472,12 @@ POR_renaissance = { # Portugal - Avis early - Late 14th c. design (fleurs de lis
 		color1 = color4
 		color2 = "blue_secondary"
 		color3 = color3
-		instance = { position = { 0.05 0.075 } scale = { 0.16 0.16 } }			
-		instance = { position = { 0.20 0.075 } scale = { 0.16 0.16 } }				
-		instance = { position = { 0.35 0.075 } scale = { 0.16 0.16 } }				
-		instance = { position = { 0.65 0.075 } scale = { 0.16 0.16 } }				
-		instance = { position = { 0.80 0.075 } scale = { 0.16 0.16 } }				
-		instance = { position = { 0.95 0.075 } scale = { 0.16 0.16 } }		
-		instance = { position = { 0.05 0.275 } scale = { 0.16 0.16 } }			
-		instance = { position = { 0.95 0.275 } scale = { 0.16 0.16 } }		
-		instance = { position = { 0.05 0.725 } scale = { 0.16 0.16 } }			
-		instance = { position = { 0.95 0.725 } scale = { 0.16 0.16 } }				
-		instance = { position = { 0.05 0.925 } scale = { 0.16 0.16 } }			
-		instance = { position = { 0.20 0.925 } scale = { 0.16 0.16 } }				
-		instance = { position = { 0.35 0.925 } scale = { 0.16 0.16 } }	
-		instance = { position = { 0.65 0.925 } scale = { 0.16 0.16 } }
-		instance = { position = { 0.80 0.925 } scale = { 0.16 0.16 } }
+		instance = { position = { 0.05 0.075 } scale = { 0.16 0.16 } }
+		instance = { position = { 0.50 0.075 } scale = { 0.16 0.16 } }
+		instance = { position = { 0.95 0.075 } scale = { 0.16 0.16 } }
+		instance = { position = { 0.05 0.5 } scale = { 0.16 0.16 } }
+		instance = { position = { 0.95 0.5 } scale = { 0.16 0.16 } }
+		instance = { position = { 0.05 0.925 } scale = { 0.16 0.16 } }
 		instance = { position = { 0.95 0.925 } scale = { 0.16 0.16 } }
 	}
 }
@@ -31566,7 +32520,6 @@ POR_late = { # Portugal - 16th c. design - Escutcheons palewise charged with 5 r
 		instance = { position = { 0.95 0.5 }  scale = { 0.17 0.16 } }
 		instance = { position = { 0.05 0.925 }  scale = { 0.175 0.16 } }
 		instance = { position = { 0.95 0.925 }  scale = { 0.175 0.16 } }
-		instance = { position = { 0.5 0.925 }  scale = { 0.175 0.16 } }
 	}
 }
 POR_white = { # Portugal 17th c. (early version centered without armillary sphere)
@@ -31680,7 +32633,6 @@ POR_colonial_merchant = { # Portugal - Colonial Merchant flag 15th c.
 		instance = { position = { 0.95 0.5 }  scale = { 0.17 0.16 } }
 		instance = { position = { 0.05 0.925 }  scale = { 0.175 0.16 } }
 		instance = { position = { 0.95 0.925 }  scale = { 0.175 0.16 } }
-		instance = { position = { 0.5 0.925 }  scale = { 0.175 0.16 } }
 	}	
 }
 POR_merchant = { # Mix of late merchant flag with spanish design
@@ -32212,18 +33164,18 @@ PSK = { # Pskov - Feline panther same or derived from Novgorod beast (panther pa
 	}
 }
 
-PSS = { # Thunrhall
+PSS = { # Passau
 	pattern = "pattern_solid.dds"
-	color1 = "blue_light"
-	color2 = "white"
+	color1 = "white"
+	color2 = "red"
 
 	colored_emblem = {
-		texture = "ce_mountains_sky_kumyk.dds"
+		texture = "ce_wolf_rampant_wide.dds"
 		color1 = color2
 		color2 = color2
-		color3 = color2
-		instance = { position = { 0.5 0.51 } scale = { 0.85 0.85 } }		
-	}	
+		color3 = color1
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }				
+	}
 }
 
 PST = { # Pistoia - Fleurs de lis in the checky for difference (otherwise similar to Jawor, Sponheim & Croatia)
@@ -32744,7 +33696,7 @@ QTA = { # Qata
 		texture = "ce_solid.dds"
 		color1 = color3
 		color2 = color3
-		instance = { position = { 0.5 0.5] } scale = { 1.0 0.32 } }					
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.32 } }					
 	}	
 	colored_emblem = {
 		texture = "ce_crescent_decrescent.dds"
@@ -32925,10 +33877,10 @@ RAV = { # Ravenna
 
 RAW = { # Rawa
 	pattern = "pattern_solid.dds"
-	color1 = "black"
-	color2 = "white"
-	color3 = "yellow_mid"
-	color4 = "black_secondary"
+	color1 = hsv360 	{	358 	85	60	}
+	color2 = "black"
+	color3 = "yellow"
+	color4 = "white"
 	
 	colored_emblem = {
 		texture = "ce_eagle_wide.dds"
@@ -32936,7 +33888,34 @@ RAW = { # Rawa
 		color2 = color3
 		color3 = color4
 		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }				
-	}		
+	}	
+	colored_emblem = {
+		texture = "ce_letter_r_bold.dds"
+		color1 = color4 # Otherwise too similar to Plock
+		color2 = color4
+		instance = { position = { 0.5 0.46 } scale = { 0.25 0.3 } }					
+	}	
+}
+RAW_TEU = { # Rawa - Teutonic Order (plausible)
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "black"
+	color3 = "yellow_mid"
+	color4 = "white_secondary"
+	
+	colored_emblem = {
+		texture = "ce_eagle_wide.dds"
+		color1 = color2
+		color2 = color3
+		color3 = color4
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }				
+	}	
+	colored_emblem = {
+		texture = "ce_letter_r_bold.dds"
+		color1 = color4
+		color2 = color4
+		instance = { position = { 0.5 0.46 } scale = { 0.25 0.3 } }					
+	}	
 }
 
 RBG = { # Rietberg
@@ -33043,10 +34022,11 @@ REG = { # Regensburg - Bishopric
 	color2 = "white"
 
 	colored_emblem = {
-		texture = "ce_bend.dds"
-		color1 = color2
-		color2 = color2
-	}
+        texture = "ce_keys_st_peter_saltire.dds"
+        color1 = color2
+        color2 = color2
+        instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+    }
 }
 REG_principality = {  # Regensburg - Principality
 	pattern = "pattern_solid.dds"
@@ -33206,13 +34186,51 @@ RIE = { # Rieneck
 	}
 }
 
-RIG = { # Tervete
+RIG = { # Riga - 15th c.
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "yellow"
+	
+	colored_emblem = {
+		texture = "ce_keys_saltire.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.525 } scale = { 1.0 1.0 } }
+	}
+	colored_emblem = {
+		texture = "ce_cross_patty.dds"
+		color1 = color3
+		color2 = color3
+		instance = { position = { 0.5 0.21 } scale = { 0.35 0.35 } }
+	}	
+}
+RIG_TEU = { # Riga - Order tinctures
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "black"
+	color3 = "yellow_mid"
+	
+	colored_emblem = {
+		texture = "ce_keys_saltire.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.525 } scale = { 1.0 1.0 } }
+	}
+	colored_emblem = {
+		texture = "ce_cross_patty.dds"
+		color1 = color3
+		color2 = color3
+		instance = { position = { 0.5 0.21 } scale = { 0.35 0.35 } }
+	}	
+}
+RIG_hansa = { # Riga - Hanseatic flag
 	pattern = "pattern_solid.dds"
 	color1 = "black"
 	color2 = "white"
 
 	colored_emblem = {
-		texture = "ce_baltic_firecross.dds"
+		texture = "ce_cross_patty.dds"
 		color1 = color2
 		color2 = color2
 		instance = { position = { 0.5 0.5 }  scale = { 0.9 0.9 } }
@@ -33813,7 +34831,7 @@ RYU = { # Ryuku
 	}	
 }
 
-RZB = { # Alfheim
+RZB = { # Ratzeburg
 	pattern = "pattern_solid.dds"
 	color1 = "yellow"
 	color2 = "blue"
@@ -34103,6 +35121,28 @@ SAR = { # Sardinia
 		instance = { position = { 0.23 0.77 } scale = { 0.50 0.5 } }	
 		instance = { position = { 0.77 0.21 } scale = { 0.50 0.5 } }			
 	}	
+}
+SAR_arborea = {
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+	color3 = "green"
+
+	colored_emblem = {
+		texture = "ce_cross_cantoned.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+	}
+	colored_emblem = {
+		texture = "ce_tree_arborea.dds"
+		color1 = "brown"
+		color2 = color3
+		instance = { position = { 0.23 0.21 } scale = { 0.45 0.45 } }
+		instance = { position = { 0.77 0.21 } scale = { 0.45 0.45 } }
+		instance = { position = { 0.23 0.77 } scale = { 0.45 0.45 } }
+		instance = { position = { 0.77 0.77 } scale = { 0.45 0.45 } }
+	}
 }
 SAR_piedmont = { # Piedmont-Sardinia 18th c.
 	pattern = "pattern_solid.dds"
@@ -34734,6 +35774,36 @@ SDZ = { # Sieradz
 		instance = { position = { 0.5 0.105 } scale = { 0.20 0.18 } }						
 	}			
 }
+SDZ_TEU = { # Sieradz - Teutonic Order (plausible, imperial eagle, no crown)
+	pattern = "pattern_vertical_split_01.dds"
+	color1 = "yellow"
+	color2 = hsv360 	{	358 	85	60	}
+	color3 = "black"
+	color4 = "red"
+	color5 = "white"
+		
+	colored_emblem = {
+		texture = "ce_per_pale.dds"
+		color1 = color4
+		color2 = color1
+	}		
+	colored_emblem = { # Lion
+		texture = "ce_lion_and_eagle_per_pale.dds"
+		color1 = color5
+		color2 = color5
+		color3 = color4
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }		
+		mask = { 1 }		
+	}
+	colored_emblem = { # Eagle
+		texture = "ce_lion_and_eagle_per_pale.dds"
+		color1 = color3
+		color2 = "red_secondary"
+		color3 = color5
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }			
+		mask = { 2 }			
+	}			
+}
 
 SED = { # Sedang/Xo Dang
 	pattern = "pattern_solid.dds"
@@ -34802,6 +35872,23 @@ SER_firesteels = { # Serbia - Variant of byzantine tetragrammatic cross
 		instance = { position = { 0.76 0.22 } scale = { 0.525 0.45 } }
 		instance = { position = { 0.24 0.78 } scale = { -0.525 0.45 } }
 		instance = { position = { 0.76 0.78 } scale = { 0.525 0.45 } }		
+	}
+}
+
+SMC = { # Strumica
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "yellow"
+	color3 = "red"
+
+	colored_emblem = {
+		texture = "ce_bars_02.dds"
+		color1 = color2
+	}
+
+	colored_emblem = {
+		texture = "ce_bend_counter_embattled.dds"
+		color1 = color3	
 	}
 }
 
@@ -35047,7 +36134,7 @@ SHM = { # Jabal Shammar
 	}	
 }
 
-SHS = { # Yutanheim
+SHS = { # Sondershausen
 	pattern = "pattern_solid.dds"
 	color1 = "red"
 	color2 = "white"
@@ -35373,7 +36460,7 @@ SIT = { # Sion/Sitten - Medieval arms with modern red field (instead of white, h
 
 SIZ = { # Siewierz
 	pattern = "pattern_special_eagle_wide_secondary.dds"
-	color1 = rgb 	{	220 20 60	}	
+	color1 = hsv360 	{	42	80	80	}	
 	color2 = "black"
 	color3 = "white"
 	color4 = "yellow_pale"
@@ -35387,8 +36474,8 @@ SIZ = { # Siewierz
 	}		
 	colored_emblem = {
 		texture = "ce_eagle_wide.dds"
-		color1 = color3
-		color2 = color3
+		color1 = color2
+		color2 = color2
 		color3 = color3
 		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }				
 	}	
@@ -35407,7 +36494,14 @@ SIZ = { # Siewierz
 		color3 = color5
 		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }	
 		mask = { 2 }		
-	}				
+	}		
+	colored_emblem = {
+		texture = "ce_letter_s_variant_bold.dds"
+		color1 = color3
+		color2 = color3
+		color3 = color2
+		instance = { position = { 0.5 0.46 } scale = { 0.34 0.36 } }				
+	}			
 }
 
 SKE = { # Scania
@@ -35919,14 +37013,22 @@ SMB_sultanate = { # Sambas - Sultanate
 
 SMD = { # Samland
 	pattern = "pattern_solid.dds"
-	color1 = "black"
-	color2 = "white"
+	color1 = "white"
+	color2 = "red"
+	color3 = "yellow"
 
 	colored_emblem = {
-		texture = "ce_lozenge.dds"
+		texture = "ce_cross.dds"
 		color1 = color2
-		color2 = color2		
-		instance = { position = { 0.5 0.5 } scale = { 0.75 0.9 } }					
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }		
+	}
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color3
+		color2 = color3
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.067 } }	
+		instance = { position = { 0.5 0.5 } scale = { 0.045 1.0 } }			
 	}	
 }
 
@@ -36112,6 +37214,26 @@ SNT = { # Centizpac
 	textured_emblem = {
 		texture = "te_glyph_centizpac.dds"
 		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }		
+	}
+}
+
+SPINOLA = {
+	pattern = "pattern_solid.dds"
+	color1 = "yellow"
+	color2 = "red"
+	color3 = "white"
+	
+	colored_emblem = {
+		texture = "ce_spina_botte_spinola.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.25 }  scale = { 0.4 0.4 } }			
+	}
+	colored_emblem = {
+		texture = "ce_fess_checky.dds"
+		color1 = color2
+		color2 = color3
+		instance = { position = { 0.5 0.5 }  scale = { 1.0 1.0 } }			
 	}
 }
 
@@ -36339,7 +37461,77 @@ SPA_leon_cross = { # Cross of Burgundy, White Purple
 		instance = { position = { 0.5 0.5 } scale = { 1.04 1.0 } }
 	}
 }
-SPA_republic = { # 19th c. flag
+SPA_mallorca_cross = { # Cross of Burgundy, Azure-White variant (inverted for variety)
+	pattern = "pattern_solid.dds"
+	color1 = "blue"
+	color2 = "white"
+
+	colored_emblem = {
+		texture = "ce_saltire_cross_burgundy.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.04 1.0 } }
+	}
+}
+SPA_valencia_cross = { # Cross of Burgundy, White-Azure variant (Mallorca/Valencia)
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "blue"
+
+	colored_emblem = {
+		texture = "ce_saltire_cross_burgundy.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.04 1.0 } }
+	}
+}
+SPA_galicia_cross = { # Cross of Burgundy, Azure-Or variant (Galicia)
+	pattern = "pattern_solid.dds"
+	color1 = "blue"
+	color2 = "yellow"
+
+	colored_emblem = {
+		texture = "ce_saltire_cross_burgundy.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.04 1.0 } }
+	}
+}
+SPA_andorra_cross = { # Cross of Burgundy, Gules-Or variant (Andorra)
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "yellow"
+
+	colored_emblem = {
+		texture = "ce_saltire_cross_burgundy.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.04 1.0 } }
+	}
+}
+SPA_republic = {
+	pattern = "pattern_solid.dds"
+	color1 = "yellow"
+	color2 = "red"
+	color3 = "white"
+
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color2
+		color2 = color2
+		instance = { scale = { 1.0 0.25 } position = { 0.5 0.125 } }
+		instance = { scale = { 1.0 0.25 } position = { 0.5 0.875 } }
+	}
+	textured_emblem = {
+		texture = "te_coa_spain_round_shield.dds"
+		instance = { position = { 0.3 0.5 } scale = { 0.5 0.5 } }		
+	}	
+	textured_emblem = {
+		texture = "te_coa_spain_round_shield.dds"
+		instance = { position = { 0.3 0.5 } scale = { 0.5 0.5 } }		
+	}		
+}
+SPA_republic_crowned = { # 19th c. flag
 	pattern = "pattern_solid.dds"
 	color1 = "yellow"
 	color2 = "red"
@@ -37275,57 +38467,37 @@ SWA = { # Swabia
 }
 
 SWB = { # Saxe-Wittenberg
-	pattern = "pattern_special_eagle_escutcheon_heart_40.dds"
-	color1 = "yellow"
-	color2 = "black"
-	color3 = "red_secondary"
-	color4 = hsv360 	{	0	0	10	}
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "yellow"
+	color3 = "green"
+	color4 = "white"
+	color5 = "red_mid"
 
 	colored_emblem = {
-		texture = "ce_solid.dds"
+		texture = "ce_barry_10.dds"
 		color1 = color1
-		color2 = color1
+		color2 = color2
+		instance = { position = { 0.25 0.5 } scale = { 0.5 1.0 } }				
 	}
 	colored_emblem = {
-		texture = "ce_circle.dds"
-		color1 = hsv360 	{	42	65	60	}
-		color2 = hsv360 	{	42	65	60	}
-		instance = { position = { 0.390 0.147 } scale = { 0.35 0.35 }  }
-		instance = { position = { 0.610 0.147 } scale = { 0.35 0.35 }  }
-	}
-	colored_emblem = {
-		texture = "ce_circle.dds"
-		color1 = "yellow_pale"
-		color2 = "yellow_pale"
-		instance = { position = { 0.390 0.147 } scale = { 0.30 0.30 }  }
-		instance = { position = { 0.610 0.147 } scale = { 0.30 0.30 }  }
-	}
-	colored_emblem = {
-		texture = "ce_eagle_doubleheaded_wide.dds"
-		color1 = color2
+		texture = "ce_bend_crancelin_saxony.dds"
+		color1 = color3
 		color2 = color3
-		color3 = "white_secondary"
-		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
-	}
-	colored_emblem = {
-		texture = "ce_barry_10_shield.dds"
-		color1 = "black_secondary"
-		color2 = "yellow"
-		instance = { position = { 0.5 0.512 } scale = { 0.40 0.40 } } # default for emperor escutcheon
-		mask = { 2 }
-	}
-	colored_emblem = {
-		texture = "ce_bend_crancelin_saxony.dds" # TODO shield variant (a bit distorted)
-		color1 = "green"
-		color2 = "green"
-		instance = { position = { 0.56 0.56 } rotation = 2.5 scale = { 0.325 0.5 } }
-		mask = { 2 }
-	}
+		instance = { position = { 0.30 0.525 } rotation = 10 scale = { 0.75 1.0 } }				
+	}	
 	colored_emblem = {
 		texture = "ce_solid.dds"
 		color1 = color4
 		color2 = color4
-		mask = { 3 }
+		instance = { position = { 0.75 0.75 } scale = { 0.5 0.5 } }				
+	}	
+	colored_emblem = {
+		texture = "ce_sword_in_bend_long.dds"
+		color1 = color5
+		color2 = color5
+		instance = { position = { 0.76 0.52 } rotation = 10 scale = { 1.0 1.0 } }		
+		instance = { position = { 0.74 0.52 } rotation = -10 scale = { -1.0 1.0 } }				
 	}		
 }
 
@@ -37633,8 +38805,8 @@ SXI = { # Shuixi
 
 SXM = { # Samogitia - Lithuanian
 	pattern = "pattern_solid.dds"
-	color1 = green
-	color2 = yellow
+	color1 = hsv360 	{	358 	80	50	}
+	color2 = hsv360 	{	26 	42	48	}
 
 	colored_emblem = {
 		texture = "ce_bear_passant.dds"
@@ -38306,16 +39478,127 @@ TET = { # Tétouan
 
 TEU = { # Teutonic Order - State & Grandmaster
 	pattern = "pattern_solid.dds"
-	color1 = "black"
-	color2 = "red"
+	color1 = "white"
+	color2 = "black"
 	color3 = "yellow"
 	color4 = "red_mid"
 
 	colored_emblem = {
-		texture = "ce_fess.dds"
+		texture = "ce_cross_teutonic_order.dds"
+		color1 = color2
+		color2 = color3
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }			
+	}
+	colored_emblem = {
+		texture = "ce_shield_frame_thin.dds"
+		color1 = color3
+		color2 = color2
+		instance = { position = { 0.5 0.522 } scale = { 0.56 0.53 } }		
+	}
+	colored_emblem = {
+		texture = "ce_eagle.dds"
+		color1 = color2
+		color2 = color4
+		color3 = color1
+		instance = { position = { 0.5 0.5 } scale = { 0.45 0.45 } }	
+	}
+}
+TEU_simple = { # Teutonic Order - Simple form used to represent the teutonic possessions and other offices
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "black"
+
+	colored_emblem = {
+		texture = "ce_cross.dds"
 		color1 = color2
 		color2 = color2
-	}	
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+	}
+}
+TEU_merchant = { # North german merchant flag type
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "black"
+	color3 = "yellow"
+	color4 = "red_secondary"
+
+	colored_emblem = {
+		texture = "ce_bars_02.dds"
+		color1 = color2
+		color2 = color2
+	}
+	colored_emblem = {
+		texture = "ce_shield_frame_thin.dds"
+		color1 = color3
+		color2 = color2
+		instance = { position = { 0.33 0.5 } scale = { 0.61 0.61 } }
+	}
+	colored_emblem = {
+		texture = "ce_eagle.dds"
+		color1 = color2
+		color2 = color4
+		color3 = color1
+		instance = { position = { 0.33 0.475 } scale = { 0.49 0.51 } }
+	}
+}
+TEU_merchant_late = { # Late colour scheme
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "black"
+	color3 = "red_light"
+
+	colored_emblem = {
+		texture = "ce_bars_02.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.1 } }
+	}
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color1
+		color2 = color1
+		instance = { position = { 0.33 0.5 } scale = { 0.325 0.50 } }
+	}
+	colored_emblem = {
+		texture = "ce_eagle_canton.dds"
+		color1 = color2
+		color2 = color3
+		color3 = color1
+		instance = { position = { 0.33 0.5 } scale = { 0.54 0.52 } }
+	}
+}
+TEU_marienburg = { # Marienburg
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "white"
+	color3 = "red_mid"
+
+	colored_emblem = {
+		texture = "ce_cross.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }
+	}
+	colored_emblem = {
+		texture = "ce_solid.dds"
+		color1 = color3
+		color2 = color3
+		instance = { position = { 0.5 0.5 } scale = { 1.0 0.075 } }
+		instance = { position = { 0.5 0.5 } scale = { 0.05 1.0 } }
+	}
+}
+TEU_tricolor = { # Teutonic Order - Simple tricolor
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = "white"
+	color3 = "yellow"
+
+	colored_emblem = {
+		texture = "ce_tricolor_horizontal.dds"
+		color1 = color1
+		color2 = color2
+		color3 = color3
+	}
 }
 
 TEY = { # Teypana
@@ -38533,7 +39816,38 @@ MEDICI = {
 		instance = { position = { 0.65 0.34 } scale = { 0.4 0.4 } }
 		instance = { position = { 0.36 0.61 } scale = { 0.4 0.4 } }
 		instance = { position = { 0.64 0.61 } scale = { 0.4 0.4 } }
-	}	
+	}
+}
+
+MENDES = { # House of Mendes
+	pattern = "pattern_quarterly_flag.dds"
+	color1 = "red"
+	color2 = "yellow"
+	color3 = "white"
+	color4 = "blue"
+
+	colored_emblem = {
+		texture = "ce_tower.dds"
+		color1 = color3
+		color2 = color3
+		color3 = "grey_dark"
+		instance = { position = { 0.20 0.29 } scale = { 0.33 0.34 } }
+		instance = { position = { 0.70 0.79 } scale = { 0.33 0.34 } }
+	}
+	colored_emblem = {
+		texture = "ce_lion_rampant_wide.dds"
+		color1 = color3
+		color2 = color3
+		instance = { position = { 0.32 0.30 } scale = { 0.33 0.40 } }
+		instance = { position = { 0.82 0.80 } scale = { 0.33 0.40 } }
+	}
+	colored_emblem = {
+		texture = "ce_fleur_de_lis.dds"
+		color1 = color4
+		color2 = color4
+		instance = { position = { 0.75 0.25 } scale = { 0.42 0.42 } }
+		instance = { position = { 0.25 0.75 } scale = { 0.42 0.42 } }
+	}
 }
 
 THO_late = { # Thomond (late variant)
@@ -39716,6 +41030,34 @@ TRF = { # Taraf
 	}	
 }
 
+KAY = { # Kel Ayr — indigo tagelmust + white Agadez cross (the cross is Kel Ayr's own symbol)
+	pattern = "pattern_solid.dds"
+	color1 = hsv360 { 245 65 42 }
+	color2 = "white"
+
+	colored_emblem = {
+		texture = "ce_tuareg_cross_agadez.dds"
+		color1 = color2
+		color2 = color2
+		color3 = color1
+		instance = { position = { 0.5 0.5 } scale = { 0.8 0.8 } }
+	}
+}
+
+TRG = { # Tuareg — unified confederation, black + gold Agadez cross (imperial identity, distinct from KAY's indigo+white and AHG's yellow+black)
+	pattern = "pattern_solid.dds"
+	color1 = "black"
+	color2 = hsv360 { 45 75 88 }
+
+	colored_emblem = {
+		texture = "ce_tuareg_cross_agadez.dds"
+		color1 = color2
+		color2 = color2
+		color3 = color1
+		instance = { position = { 0.5 0.5 } scale = { 0.8 0.8 } }
+	}
+}
+
 TRH = { # Torghut Oirats
 	pattern = "pattern_solid.dds"
 	color1 = hsv360 	{	40	75	88	}
@@ -40301,6 +41643,19 @@ TUN_morocco = { # Tunis - Morocco variant
 		color1 = color2
 		color2 = color2
 		instance = { position = { 0.15 0.5 } scale = { 0.3 1.0 } }
+	}
+}
+
+BIJ = {
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "blue"
+
+	colored_emblem = {
+		texture = "ce_crescent_decrescent.dds"
+		color1 = color2
+		color2 = color2
+		instance = { position = { 0.35 0.5 } scale = { 0.85 0.85 } }
 	}
 }
 
@@ -41942,6 +43297,18 @@ VOL = { # Volhynia
 	}
 }
 
+VRC = { # Vercelli
+	pattern = "pattern_solid.dds"
+	color1 = "white"
+	color2 = "red"
+
+	colored_emblem = {
+		texture = "ce_cross_thin.dds"
+		color1 = color2
+		color2 = color2
+	}
+}
+
 VRD = { # Verden
 	pattern = "pattern_solid.dds"
 	color1 = "white"
@@ -42518,7 +43885,7 @@ WIE = { # Wied
 	}	
 }
 
-WLD = { # Lucko
+WLD = { # Waldsassen
 	pattern = "pattern_solid.dds"
 	color1 = "yellow"
 	color2 = "blue"
@@ -44003,7 +45370,7 @@ ZAB = { # Zab
 		color1 = color2
 		color2 = color3
 		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }				
-	}					
+	}
 }
 
 ZAC = { # Zacatecs (Tlacuitlapan)
@@ -44014,7 +45381,7 @@ ZAC = { # Zacatecs (Tlacuitlapan)
 	textured_emblem = {
 		texture = "te_glyph_tlacuitlapan.dds"
 		instance = { position = { 0.5 0.5 } scale = { 0.95 0.95 } }				
-	}			
+	}
 }
 
 ZAG = { # Zagan
@@ -44323,9 +45690,9 @@ ZIB = { # Zi'b
 
 ZIE = { # Ziebice/Münsterberg - (earlier would be Or/Gules-Sable but later variant is more distinctive)
 	pattern = "pattern_vertical_split_01.dds"
-	color1 = "green"
+	color1 = "white"
 	color2 = "blue"
-	color3 = "white"
+	color3 = "red_mid"
 	
 	colored_emblem = {
 		texture = "ce_solid.dds"
@@ -44333,12 +45700,27 @@ ZIE = { # Ziebice/Münsterberg - (earlier would be Or/Gules-Sable but later vari
 		color2 = color1		
 	}		
 	colored_emblem = {
-		texture = "ce_horse_salient_variant.dds"
+		texture = "ce_eagle_wide.dds"
+		color1 = color2
+		color2 = color2
+		color3 = color1
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }	
+		mask = { 1 }
+	}	
+	colored_emblem = {
+		texture = "ce_eagle_wide.dds"
 		color1 = color3
 		color2 = color3
-		color3 = color3
-		instance = { position = { 0.5 0.5 } scale = { 1.05 1.05 } }		
+		color3 = color1
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }			
+		mask = { 2 }		
 	}		
+	colored_emblem = {
+		texture = "ce_eagle_crescent_simple.dds"
+		color1 = color1
+		color2 = color1
+		instance = { position = { 0.5 0.5 } scale = { 1.0 1.0 } }				
+	}			
 }
 
 ZIG = { # Ziegenhain
@@ -44915,5 +46297,106 @@ TUR_scenario = { # TUR - for playstyle picking
 		color1 = color2
 		color2 = color2
 		instance = { position = { 0.5 0.5 } scale = { 0.85 0.85 } }	
+	}
+}
+
+ZTA = { # Zeta
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	colored_emblem = {
+		texture = "ce_wolf_head.dds"
+		color1 = color2
+		color2 = color2
+		color3 = color3
+		instance = { position = { 0.5 0.505 } scale = { 0.95 0.95 } }		
+	}
+}
+
+HUM = { # Hum
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "black"
+	
+	colored_emblem = {
+		texture = "ce_bends_04.dds"
+		color1 = color2
+		color2 = color2
+		color3 = color2
+		instance = { position = { 0.5 0.505 } scale = { 0.95 0.95 } }		
+	}
+}
+
+MOE = { # Morea
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "yellow"
+	
+	colored_emblem = {
+		texture = "ce_eagle_doubleheaded_crowned_wide.dds"
+		color1 = color3
+		color2 = color3
+		color3 = color3
+		instance = { position = { 0.5 0.505 } scale = { 0.95 0.95 } }		
+	}
+}
+
+KVN = { # Karvuna
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "white"
+	color3 = "yellow"
+	
+	colored_emblem = {
+		texture = "ce_eagle_doubleheaded_wide.dds"
+		color1 = color3
+		color2 = color3
+		color3 = color3
+		instance = { position = { 0.5 0.505 } scale = { 0.95 0.95 } }		
+	}
+}
+
+VID = { # Vidin
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "green"
+	color3 = "yellow"
+	
+	colored_emblem = {
+		texture = "ce_barry_08.dds"
+		color1 = color3
+		color2 = color2
+		color3 = color3
+		instance = { position = { 0.5 0.505 } scale = { 0.95 0.95 } }		
+	}
+}
+
+SVN = { # Slavonia
+	pattern = "pattern_solid.dds"
+	color1 = "red"
+	color2 = "brown"
+	color3 = "yellow"
+	color4 = "white"
+	color5 = "black"
+	
+	colored_emblem = {
+		texture = "ce_star_06.dds"
+		color1 = color3
+		color2 = color2
+		color3 = color3
+		instance = { position = { 0.50 0.20 } scale = { 0.4 0.4 } }	
+		instance = { position = { 0.50 0.80 } scale = { 0.4 0.4 } }
+	}
+	
+	colored_emblem = {
+		texture = "ce_laying_marten.dds" #Should be a Marten
+		color1 = color2
+		color2 = color4
+		color3 = color5
+		instance = { position = { 0.50 0.50 } scale = { 1 0.5 } }	
 	}
 }
