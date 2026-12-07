@@ -3879,32 +3879,28 @@ countries = {
 	}
 
 	GWR = { # Gower Marcher Lordship
-		include = "catholic_monarchy_english_lordship_welsh_marcher_lord"
 		own_control_core = {
 			swansea
 		}
 		capital = swansea
 
 		government = {
-			ruler_term = { character = eng_john_mowbray start_date = 1331.1.1 regnal_number = 1 }
-			ruler = eng_john_mowbray
+			ruler = random
 		}
 		tolerated_cultures = { welsh }
 	}
 
 	GMG = { # Glamorgan Marcher Lordship
-		include = "catholic_monarchy_english_lordship_welsh_marcher_lord"
 		own_control_core = {
 			cardiff caerphilly neath newport monmouth gloucester ewyas
 		}
 		capital = cardiff
 
 		government = {
-			ruler_term = { character = eng_hugh_le_despenser start_date = 1337.1.1 regnal_number = 1 }
 			reforms = {
 				celtic_traditions_reform
 			}
-			ruler = eng_hugh_le_despenser
+			ruler = random
 		}
 
 		tolerated_cultures = { welsh }
@@ -3951,11 +3947,10 @@ countries = {
 		capital = brecknock
 
 		government = {
-			ruler_term = { character = eng_humphrey_de_bohun_6th_earl_of_hereford start_date = 1336.1.20 regnal_number = 1 }
 			reforms = {
 				celtic_traditions_reform
 			}
-			ruler = eng_humphrey_de_bohun_6th_earl_of_hereford
+			ruler = random
 		}
 		tolerated_cultures = { welsh }
 	}
@@ -4167,7 +4162,6 @@ countries = {
 		our_cores_conquered_by_others = {
 
 		}
-		include = "catholic_monarchy_welsh_releasable"
 		country_rank = rank_kingdom
 		capital = cardigan
 		government = {
@@ -4182,7 +4176,6 @@ countries = {
 			montgomery machynlleth builth brecknock radnor ludlow wigmore hereford
 			llangollen oswestry
 		}
-		include = "catholic_monarchy_welsh_releasable"
 		country_rank = rank_kingdom
 		capital = montgomery
 		government = {
@@ -4249,14 +4242,11 @@ countries = {
 		}
 		government = {
 			heir_selection = cognatic_primogeniture
-			ruler_term = { character = moy_john_randolph start_date = 1333.8.9 regnal_number = 1 }
-			ruler = moy_john_randolph
+			ruler = random
 		}
-		include = "catholic_monarchy_scottish_earldom"
 		include = "expl_northern_europe"
 		capital = elgin
 		accepted_cultures = { highland }
-		court_language = norman_dialect
 	}
 
 	GLY = { # Galloway
@@ -4555,16 +4545,14 @@ countries = {
 		government = {
 			type = monarchy
 			heir_selection = cognatic_primogeniture
-			ruler = ros_william_5th_earl
-			ruler_term = { character = ros_william_5th_earl start_date = 1336.5.17 }
+			ruler = random
 
 			reforms = {
 				celtic_traditions_reform
 			}
 		}
-		include = "catholic_monarchy_scottish_earldom"
 		capital = dingwall
-		accepted_cultures = { scottish }
+		accepted_cultures = { orkiz_culture }
 	}
 	CLA = {
 		own_control_core = {
