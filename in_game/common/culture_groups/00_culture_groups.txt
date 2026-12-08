@@ -26,8 +26,7 @@ mystical_group = {
 
 illyrian_group = {
 }
-
-#########
+# avoid naming the same as Cultures and Languages
 
 amazigh_group = {
 	country_modifier = {
@@ -39,6 +38,17 @@ amazigh_group = {
 }
 
 andean_group = {
+	goods_demand_modifier = {
+		wine = 0.5
+		liquor = 0.5
+		beer = 2
+		medicaments = 4
+		goods_gold = 2
+		tobacco = 0.1
+		potato = 4
+		maize = 0.25
+		wild_game = 2
+	}
 }
 
 arabian_group = {
@@ -54,6 +64,16 @@ austronesian_group = {
 }
 
 baltic_group = {
+	goods_demand_modifier = {
+		wine = 1.2
+		liquor = 0.8
+		beer = 0.8
+		millet = 2
+		wheat = 0.8
+		legumes = 1.2
+		wild_game = 1.2
+		livestock = 0.8
+	}
 }
 
 bohemian_group = {
@@ -72,6 +92,9 @@ celtic_group = {
 }
 
 chinese_group = {
+}
+
+chukotko_kamchatkan_group = {
 }
 
 confucian_group = {
@@ -98,7 +121,10 @@ german_group = {
 swiss_group = {
 }
 
-greek_group = {
+greek_group = { # Roman group
+	goods_demand_modifier = {
+		olives = 1.2
+	}
 }
 
 haudenosaunee_group = {
@@ -111,9 +137,15 @@ hungarian_group = {
 }
 
 iberian_group = {
+	goods_demand_modifier = {
+		olives = 1.2
+	}
 }
 
 indian_group = {
+}
+
+romani_group = { # Indic Diaspora
 }
 
 indo_aryan_group = {
@@ -123,9 +155,17 @@ iranian_group = {
 }
 
 italian_group = {
+	goods_demand_modifier = {
+		olives = 1.2
+	}
 }
 
 japanese_group = {
+	goods_demand_modifier = {
+		wine = 0.5
+		liquor = 2
+		beer = 0
+	}
 }
 
 jewish_group = {
@@ -138,6 +178,16 @@ lithuanian_group = {
 }
 
 maghrebi_group = {
+	goods_demand_modifier = {
+		tea = 2
+		saffron = 1.2
+		millet = 1.5
+		wheat = 0.8
+		legumes = 1.2
+		livestock = 1.2
+		olives = 1.2
+		fruit = 1.1
+	}
 }
 
 micronesian_group= {
@@ -153,6 +203,9 @@ nepali_group = {
 }
 
 netherlandish_group = {
+}
+
+ob_ugric_group = {
 }
 
 polish_group = {
@@ -171,6 +224,9 @@ romanian_group = {
 }
 
 russian_group = {
+}
+
+samoyedic_group = {
 }
 
 scandinavian_group = {
@@ -198,6 +254,9 @@ turkic_group = {
 }
 
 west_african_group = {
+}
+
+yukaghir_group = {
 }
 
 malagasy_group = {
@@ -467,6 +526,10 @@ quechuan_group = {
 quingnam_group = {
 }
 
+rhaetian_group = {
+	
+}
+
 salishan_group = {
 }
 
@@ -579,4 +642,79 @@ zuni_group = {
 }
 
 steppe_group = {
+}
+
+hmong_mien_group = {
+}
+
+papuan_group = {
+}
+
+atlantic_group = {
+}
+
+kru_group = {
+}
+
+kwa_group = {
+}
+
+volta_niger_group = {
+}
+
+bantu_group = {
+}
+
+central_african_group = {
+}
+
+nilotic_group = {
+}
+
+nilosahelian_group = {
+}
+
+cushitic_group = {
+}
+
+khoisan_group = {
+}
+
+permic_group = {
+}
+
+mordvinic_group = {
+}
+
+pama_nyungan_group = {
+}
+
+australian_group = {
+}
+
+east_african_coast_group = {
+}
+
+great_lakes_kingdoms_group = {
+}
+
+east_african_nomad_group = {
+}
+
+nguni_group = {
+}
+
+sotho_tswana_group = {
+}
+
+shona_group = {
+}
+
+kongo_group = {
+}
+
+luba_group = {
+}
+
+chokwe_group = {
 }

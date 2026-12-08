@@ -1,13 +1,11 @@
-{
-	"name" : "Ashes of Eternity",
-	"id" : "",
-	"version" : "",
-	"supported_game_version" : "",
-	"short_description" : "Ashes of Eternity",
-	"tags" : [],
-	"picture" : "thumbnail.png",
-	"relationships" : [],
-	"game_custom_data" : {
-		"multiplayer_synchronized" : true
+﻿{
+	"name":	"The Old Tale",
+	"id":	"theoldtale",
+	"version":	"0.1",
+	"supported_game_version":	"1.4",
+	"short_description":	"O widzicie jaki on jest, moda znowu robi knur jeden",
+	"tags":	["Alternative history", "Culture & Art", "Events", "Flags", "Gameplay", "Religion"],
+	"relationships":	[],
+	"game_custom_data":	{
 	}
 }

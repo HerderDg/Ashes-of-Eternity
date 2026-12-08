@@ -26,6 +26,9 @@ dwarven_faith = {
 	color = map_TIB
 	convert_slaves_at_start = no
 	allow_slaves_of_same_group = no		
+	clergy_goods_demand_modifier = {
+		beer = 10
+	}
 }
 
 animist_faith = {
@@ -46,7 +49,9 @@ christian = {
 	color = religion_catholic
 	allow_slaves_of_same_group = no
 	convert_slaves_at_start = no
-
+	clergy_goods_demand_modifier = {
+		wine = 10
+	}
 }
 
 buddhist = {
@@ -60,6 +65,11 @@ muslim = {
 	convert_slaves_at_start = yes
 	modifier = {
 		allow_rgo_slave_demand = yes
+	}
+	goods_demand_modifier = {
+		wine = 0
+		beer = 0
+		liquor = 0
 	}
 }
 
@@ -96,6 +106,9 @@ yazidi_group = {
 israelite_group = {
 	color = map_ISR
 	allow_slaves_of_same_group = no
+	clergy_goods_demand_modifier = {
+		wine = 10
+	}
 }
 
 folk_african_group = {
@@ -225,6 +238,10 @@ folk_peruvian_group = {
 	convert_slaves_at_start = yes
 	modifier = {
 		allow_rgo_slave_demand = yes
+	}
+	clergy_goods_demand_modifier = {
+		medicaments = 2
+		livestock = 1.5
 	}
 }
 

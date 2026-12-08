@@ -15,7 +15,10 @@ diplomacy_manager = {
 	opinion = { first = PAP second = FRA type = opinion_mildly_displeased }
 	opinion = { first = FRA second = PAP type = opinion_mildly_displeased }
 
-	opinion = { first = BOH second = SIZ type = opinion_bad_monarch }
+	opinion = { first = NAP second = FRA type = opinion_good_relations }
+	opinion = { first = FRA second = NAP type = opinion_good_relations }
+
+	opinion = { first = BOH second = NAP type = opinion_bad_monarch }
 
 	opinion = { first = SAL second = NAP type = opinion_supportive_monarch }
 
@@ -46,8 +49,8 @@ diplomacy_manager = {
 	opinion = { first = HUN second = VEN type = border_aggression }
 
 	#Historical Friends
-	#opinion = { first = POL second = LIT type = opinion_historical_friend_POL_LIT }
-	#opinion = { first = LIT second = POL type = opinion_historical_friend_POL_LIT }
+	opinion = { first = POL second = LIT type = opinion_historical_friend_POL_LIT }
+	opinion = { first = LIT second = POL type = opinion_historical_friend_POL_LIT }
 	opinion = { first = TEU second = LIV type = opinion_historical_friend_TEU_LIV }
 
 	#Andes 

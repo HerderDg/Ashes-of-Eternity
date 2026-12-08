@@ -38,14 +38,78 @@
 		localization_key = subunit_type_army_infantry_varangians_greek
 		trigger = {
 			culture.language = language:greek_language
-			sub_unit_type = unit_type:a_varangians 
+			sub_unit_type = unit_type:a_varangians
 		}
-	}	
-
+	}
 	text = {
 		localization_key = subunit_type_army_infantry_varangians
 		trigger = {
-			sub_unit_type = unit_type:a_varangians 
+			sub_unit_type = unit_type:a_varangians
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_infantry_varangians_2_greek
+		trigger = {
+			culture.language = language:greek_language
+			sub_unit_type = unit_type:a_varangians_2
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_infantry_varangians_2
+		trigger = {
+			sub_unit_type = unit_type:a_varangians_2
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_infantry_varangians_3_greek
+		trigger = {
+			culture.language = language:greek_language
+			sub_unit_type = unit_type:a_varangians_3
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_infantry_varangians_3
+		trigger = {
+			sub_unit_type = unit_type:a_varangians_3
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_infantry_varangians_4_greek
+		trigger = {
+			culture.language = language:greek_language
+			sub_unit_type = unit_type:a_varangians_4
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_infantry_varangians_4
+		trigger = {
+			sub_unit_type = unit_type:a_varangians_4
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_infantry_varangians_5_greek
+		trigger = {
+			culture.language = language:greek_language
+			sub_unit_type = unit_type:a_varangians_5
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_infantry_varangians_5
+		trigger = {
+			sub_unit_type = unit_type:a_varangians_5
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_infantry_varangians_6_greek
+		trigger = {
+			culture.language = language:greek_language
+			sub_unit_type = unit_type:a_varangians_6
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_infantry_varangians_6
+		trigger = {
+			sub_unit_type = unit_type:a_varangians_6
 		}
 	}
 	text = {
@@ -153,6 +217,13 @@
 		}
 	}
 	text = {
+		localization_key = subunit_type_army_infantry_levies_basque
+		trigger = {
+			is_levy = yes
+			culture.language = language:basque_language
+		}
+	}
+	text = {
 		localization_key = subunit_type_army_infantry_levies_spanish
 		trigger = {
 			is_levy = yes
@@ -167,6 +238,27 @@
 		trigger = {
 			is_levy = yes
 			culture.language = language:english_language
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_infantry_levies_maghrebi_dialect
+		trigger = {
+			is_levy = yes
+			culture.dialect = dialect:maghrebi_dialect
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_infantry_levies_arabic
+		trigger = {
+			is_levy = yes
+			culture.language = language:arabic_language
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_infantry_levies_tamazight
+		trigger = {
+			is_levy = yes
+			culture.language = language:tamazight_language
 		}
 	}
 	text = {
@@ -423,12 +515,36 @@
 	}
 	
 	text = {
+		localization_key = subunit_type_army_infantry_neapolitan_dialect
+		trigger = {
+			culture.dialect = dialect:neapolitan_dialect
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_infantry_sicilian_dialect
+		trigger = {
+			culture.dialect = dialect:sicilian_dialect
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_infantry_sardinian_dialect
+		trigger = {
+			culture.dialect = dialect:sardinian_dialect
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_infantry_rhaetian_dialect
+		trigger = {
+			culture.dialect = dialect:rhaetian_dialect
+		}
+	}
+	text = {
 		localization_key = subunit_type_army_infantry_north_italian
 		trigger = {
 			culture.language = language:north_italian_language
 		}
 	}
-	
+
 	text = {
 		localization_key = subunit_type_army_infantry_south_italian
 		trigger = {
@@ -475,6 +591,27 @@
 		localization_key = subunit_type_army_infantry_welsh
 		trigger = {
 			culture.language = language:brythonic_language # welsh
+		}
+	}
+
+	text = {
+		localization_key = subunit_type_army_infantry_maghrebi_dialect
+		trigger = {
+			culture.dialect = dialect:maghrebi_dialect
+		}
+	}
+
+	text = {
+		localization_key = subunit_type_army_infantry_arabic
+		trigger = {
+			culture.language = language:arabic_language
+		}
+	}
+
+	text = {
+		localization_key = subunit_type_army_infantry_tamazight
+		trigger = {
+			culture.language = language:tamazight_language
 		}
 	}
 
@@ -637,6 +774,13 @@ subunit_type_army_cavalry = {
 		}
 	}
 	text = {
+		localization_key = subunit_type_army_cavalry_knights_basque
+		trigger = {
+			culture.language = language:basque_language
+			sub_unit_called_knights_trigger = yes
+		}
+	}
+	text = {
 		localization_key = subunit_type_army_cavalry_knights_spanish
 		trigger = {
 			culture.language = language:spanish_language
@@ -658,9 +802,58 @@ subunit_type_army_cavalry = {
 		}
 	}
 	text = {
+		localization_key = subunit_type_army_cavalry_knights_arabic
+		trigger = {
+			culture.language = language:arabic_language
+			sub_unit_called_knights_trigger = yes
+		}
+	}
+	text = {
 		localization_key = subunit_type_army_cavalry_knights
 		trigger = {
 			sub_unit_called_knights_trigger = yes
+		}
+	}
+
+	text = {
+		localization_key = subunit_type_army_cavalry_camelry_maghrebi
+		trigger = {
+			culture.dialect = dialect:maghrebi_dialect
+			sub_unit_called_camelry_trigger = yes
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_cavalry_camelry_arabic
+		trigger = {
+			culture.language = language:arabic_language
+			sub_unit_called_camelry_trigger = yes
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_cavalry_camelry_tamazight
+		trigger = {
+			culture.language = language:tamazight_language
+			sub_unit_called_camelry_trigger = yes
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_cavalry_camelry_basque
+		trigger = {
+			culture.language = language:basque_language
+			sub_unit_called_camelry_trigger = yes
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_cavalry_camelry_spanish
+		trigger = {
+			culture.language = language:spanish_language
+			sub_unit_called_camelry_trigger = yes
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_cavalry_camelry
+		trigger = {
+			sub_unit_called_camelry_trigger = yes
 		}
 	}
 
@@ -845,6 +1038,13 @@ subunit_type_army_cavalry = {
 	}
 	
 	text = {
+		localization_key = subunit_type_army_cavalry_basque
+		trigger = {
+			culture.language = language:basque_language
+		}
+	}
+
+	text = {
 		localization_key = subunit_type_army_cavalry_spanish
 		trigger = {
 			culture.language = language:spanish_language
@@ -862,12 +1062,22 @@ subunit_type_army_cavalry = {
 	}
 	
 	text = {
+		localization_key = subunit_type_army_cavalry_neapolitan_dialect
+		trigger = {
+			OR = {
+				culture.dialect = dialect:neapolitan_dialect
+				culture.dialect = dialect:sicilian_dialect
+				culture.dialect = dialect:sardinian_dialect
+			}
+		}
+	}
+	text = {
 		localization_key = subunit_type_army_cavalry_north_italian
 		trigger = {
 			culture.language = language:north_italian_language
 		}
 	}
-	
+
 	text = {
 		localization_key = subunit_type_army_cavalry_south_italian
 		trigger = {
@@ -907,6 +1117,20 @@ subunit_type_army_cavalry = {
 		localization_key = subunit_type_army_cavalry_welsh
 		trigger = {
 			culture.language = language:brythonic_language # welsh
+		}
+	}
+
+	text = {
+		localization_key = subunit_type_army_cavalry_arabic
+		trigger = {
+			culture.language = language:arabic_language
+		}
+	}
+
+	text = {
+		localization_key = subunit_type_army_cavalry_tamazight
+		trigger = {
+			culture.language = language:tamazight_language
 		}
 	}
 
@@ -1089,6 +1313,13 @@ subunit_type_army_artillery = {
 	}
 	
 	text = {
+		localization_key = subunit_type_army_artillery_basque
+		trigger = {
+			culture.language = language:basque_language
+		}
+	}
+
+	text = {
 		localization_key = subunit_type_army_artillery_spanish
 		trigger = {
 			culture.language = language:spanish_language
@@ -1106,12 +1337,24 @@ subunit_type_army_artillery = {
 	}
 	
 	text = {
+		localization_key = subunit_type_army_artillery_sicilian_dialect
+		trigger = {
+			culture.dialect = dialect:sicilian_dialect
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_artillery_rhaetian_dialect
+		trigger = {
+			culture.dialect = dialect:rhaetian_dialect
+		}
+	}
+	text = {
 		localization_key = subunit_type_army_artillery_north_italian
 		trigger = {
 			culture.language = language:north_italian_language
 		}
 	}
-	
+
 	text = {
 		localization_key = subunit_type_army_artillery_south_italian
 		trigger = {
@@ -1158,6 +1401,27 @@ subunit_type_army_artillery = {
 		localization_key = subunit_type_army_artillery_english
 		trigger = {
 			culture.language = language:english_language
+		}
+	}
+
+	text = {
+		localization_key = subunit_type_army_artillery_maghrebi_dialect
+		trigger = {
+			culture.dialect = dialect:maghrebi_dialect
+		}
+	}
+
+	text = {
+		localization_key = subunit_type_army_artillery_arabic
+		trigger = {
+			culture.language = language:arabic_language
+		}
+	}
+
+	text = {
+		localization_key = subunit_type_army_artillery_tamazight
+		trigger = {
+			culture.language = language:tamazight_language
 		}
 	}
 
@@ -1326,6 +1590,13 @@ subunit_type_army_auxiliary = {
 	}
 	
 	text = {
+		localization_key = subunit_type_army_auxiliary_basque
+		trigger = {
+			culture.language = language:basque_language
+		}
+	}
+
+	text = {
 		localization_key = subunit_type_army_auxiliary_spanish
 		trigger = {
 			OR = {
@@ -1352,12 +1623,30 @@ subunit_type_army_auxiliary = {
 	}
 	
 	text = {
+		localization_key = subunit_type_army_auxiliary_neapolitan_dialect
+		trigger = {
+			culture.dialect = dialect:neapolitan_dialect
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_auxiliary_sardinian_dialect
+		trigger = {
+			culture.dialect = dialect:sardinian_dialect
+		}
+	}
+	text = {
+		localization_key = subunit_type_army_auxiliary_rhaetian_dialect
+		trigger = {
+			culture.dialect = dialect:rhaetian_dialect
+		}
+	}
+	text = {
 		localization_key = subunit_type_army_auxiliary_north_italian
 		trigger = {
 			culture.language = language:north_italian_language
 		}
 	}
-	
+
 	text = {
 		localization_key = subunit_type_army_auxiliary_south_italian
 		trigger = {
@@ -1383,6 +1672,27 @@ subunit_type_army_auxiliary = {
 		localization_key = subunit_type_army_auxiliary_english
 		trigger = {
 			culture.language = language:english_language
+		}
+	}
+
+	text = {
+		localization_key = subunit_type_army_auxiliary_maghrebi_dialect
+		trigger = {
+			culture.dialect = dialect:maghrebi_dialect
+		}
+	}
+
+	text = {
+		localization_key = subunit_type_army_auxiliary_arabic
+		trigger = {
+			culture.language = language:arabic_language
+		}
+	}
+
+	text = {
+		localization_key = subunit_type_army_auxiliary_tamazight
+		trigger = {
+			culture.language = language:tamazight_language
 		}
 	}
 

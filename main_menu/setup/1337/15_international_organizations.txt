@@ -413,7 +413,7 @@ international_organization_manager = {
 		type = guelphs_io
 		creation_date = 1125.5.23
 		members = {
-			NAP PAP BLG PEA FLO ASD FER CNV CHX MND TTN IMO RAV FAE RIM ANC CMR PRA COT PTG SIE GUB MTA PES PAD ATI
+			NAP PAP BLG PEA FLO ASD FER CNV CHX MND TTN IMO RAV FAE RIM ANC CMR PRA COT PTG SIE GUB MTA PES ATI
 		}
 		leader = NAP
 	}
@@ -421,7 +421,7 @@ international_organization_manager = {
 		type = ghibellines_io
 		creation_date = 1125.5.23
 		members = {
-			MLO PIS PAV VER URB GEN ATI SAL PAR LUC CES UBV MAN MFA VLT FRM LCA CRR
+			MLO PIS PAV VER URB GEN ATI SAL PAR LUC CES UBV MAN MFA VLT FRM LCA CRR PAD
 		}
 		leader = MLO
 	}
@@ -558,6 +558,9 @@ international_organization_manager = {
 			accept_person_tenet
 			accept_prosopon_tenet
 			allow_christological_debates_tenet
+			allow_double_sabbath_tenet
+			cooperation_between_patriarchs_tenet
+			caesaropapism_tenet
 		}
 	}
 
@@ -577,6 +580,9 @@ international_organization_manager = {
 			accept_person_tenet
 			accept_prosopon_tenet
 			allow_christological_debates_tenet
+			allow_double_sabbath_tenet
+			cooperation_between_patriarchs_tenet
+			independent_authorities_tenet
 		}
 	}
 
@@ -596,6 +602,9 @@ international_organization_manager = {
 			accept_person_tenet
 			accept_prosopon_tenet
 			allow_christological_debates_tenet
+			allow_double_sabbath_tenet
+			cooperation_between_patriarchs_tenet
+			independent_authorities_tenet
 		}
 	}
 
@@ -615,6 +624,9 @@ international_organization_manager = {
 			accept_person_tenet
 			accept_prosopon_tenet
 			allow_christological_debates_tenet
+			allow_double_sabbath_tenet
+			cooperation_between_patriarchs_tenet
+			independent_authorities_tenet
 		}
 	}
 
@@ -635,6 +647,8 @@ international_organization_manager = {
 			accept_prosopon_tenet
 			allow_christological_debates_tenet
 			allow_double_sabbath_tenet
+			independent_acting_patriarchs_tenet
+			independent_authorities_tenet
 		}
 	}
 
@@ -655,6 +669,8 @@ international_organization_manager = {
 			accept_prosopon_tenet
 			allow_christological_debates_tenet
 			allow_double_sabbath_tenet
+			independent_acting_patriarchs_tenet
+			independent_authorities_tenet
 		}
 	}
 
@@ -675,6 +691,8 @@ international_organization_manager = {
 			accept_prosopon_tenet
 			allow_christological_debates_tenet
 			allow_double_sabbath_tenet
+			independent_acting_patriarchs_tenet
+			independent_authorities_tenet
 		}
 	}
 
@@ -695,6 +713,8 @@ international_organization_manager = {
 			accept_prosopon_tenet
 			allow_christological_debates_tenet
 			allow_double_sabbath_tenet
+			independent_acting_patriarchs_tenet
+			independent_authorities_tenet
 		}
 	}
 
@@ -715,6 +735,8 @@ international_organization_manager = {
 			accept_prosopon_tenet
 			allow_christological_debates_tenet
 			allow_double_sabbath_tenet
+			independent_acting_patriarchs_tenet
+			independent_authorities_tenet
 		}
 	}
 
